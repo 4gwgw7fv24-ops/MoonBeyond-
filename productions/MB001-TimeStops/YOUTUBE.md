@@ -22,4 +22,4 @@ Proposal only. Nothing has been published.
 >
 > #Shorts #Physics #TimeDilation
 
-**Thumbnail frame:** 38.02 s, his face flattened against nothing, with the caption "Good luck". File: `previews/MB001_V5_thumbnail.jpg`.
+**Thumbnail frame:** 38.0 s, his face flattened against nothing, with the caption "Good luck". File: `previews/MB001_V5_thumbnail.jpg`.
