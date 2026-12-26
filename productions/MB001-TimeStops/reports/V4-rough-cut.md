@@ -30,7 +30,7 @@ Storyboard: `storyboard/STORYBOARD-V4.md`. Licences: `licences/ASSET-LIBRARY.md`
 | Joint limits, backwards knees, wrists, left and right hands, limbs coming apart, sliding feet: all 1,800 frames | Pass |
 | Jitter, all 1,800 frames | **Fails on 5 frame samples**: small hand or foot wobbles at 13.6, 25.1, 33.6 and 56.0 s, at most about 1% of his height |
 | Voice above music and effects (at least 9 dB), all 26 lines | Pass, lowest 10.8 dB |
-| Loudness | -14.7 LUFS, true peak -1.8 dB |
+| Loudness | -14.7 LUFS, true peak -1.5 dB in the finished file |
 | Pictures | Contact sheets through the whole film, plus closer runs of frames on selected actions |
 
 **Not tested.** I cannot hear, and I have not watched it play in real time. Whether the jokes land, the voice sits well and the pace feels right is your call. The jitter check is told to ignore cuts and three deliberate hits (the alarm slap, the wall, the fall).
