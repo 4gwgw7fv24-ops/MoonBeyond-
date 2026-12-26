@@ -3,3 +3,11 @@ __pycache__/
 *.exr
 *.log
 .remotion/
+# rebuilt by build.sh and sound.sh
+productions/*/previews/*.html
+productions/*/previews/*.wav
+productions/*/previews/*.picture.mp4
+productions/*/audio/stems/opening/*.wav
+productions/*/audio/stems/light/*.wav
+productions/*/audio/stems/performance/*.wav
+productions/*/audio/stems/wall/*.wav

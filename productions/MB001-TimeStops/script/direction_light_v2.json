@@ -1,0 +1,42 @@
+{
+ "duration": 10,
+ "note": "Owner script lines, WP002 section 09, word for word.",
+ "voices": {
+  "am_puck": {
+   "lift": 0.0
+  },
+  "am_michael": {
+   "lift": 0.6,
+   "pace": 1.05
+  },
+  "am_fenrir": {
+   "lift": -0.5,
+   "pace": 0.98
+  }
+ },
+ "lines": [
+  {
+   "t": 0.45,
+   "gap": 0.5,
+   "len": 2.9,
+   "max": 4.35,
+   "text": "Normally, light bounces off objects and enters your eyes.",
+   "say": [
+    "Normally, light bounces off objects and enters your eyes."
+   ],
+   "pause": 0.45
+  },
+  {
+   "t": 4.64,
+   "gap": 0.3,
+   "len": 2.7,
+   "max": 4.050000000000001,
+   "text": "Freeze those photons, and no new light reaches you.",
+   "say": [
+    "Freeze those photons, and no new light reaches you.",
+    "Freeze those photons... and no new light reaches you."
+   ],
+   "pause": 0.45
+  }
+ ]
+}

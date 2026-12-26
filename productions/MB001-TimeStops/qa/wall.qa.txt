@@ -1,0 +1,12 @@
+PASS  1080x1920                          1080x1920
+PASS  H.264 yuv420p                      h264 yuv420p
+PASS  30 fps constant                    30/1
+PASS  frame count                        300 (want 300)
+PASS  AAC 48 kHz stereo                  aac 48000 2ch
+PASS  audio/video length differ < 60 ms  +0.000 s
+PASS  decodes without errors             clean
+PASS  loudness -16..-13 LUFS             -15.0
+PASS  true peak <= -1 dBTP               -1.2
+PASS  no unplanned black                 none
+PASS  picture never stalls >= 0.5 s      none
+11/11 passed

@@ -1,8 +1,9 @@
 /* TEST 2, immovable air. Side view for the run and the hit; then the camera is on the other side of the air he hit. */
 const G2 = 1560, WX = 836;
-const c2 = actor({ x: 330, y: G2, s: 1.72, seed: 9, fL: -26, fR: 24, dL: .7, dR: 1, xf: t => t < 2.24 ? 330 : t < 2.86 ? lerp(330, 836 - 160, pow((t - 2.24) / .62, 1.3)) : lerp(836 - 160, 836 - 84, E.out(clamp((t - 2.86) / .06))), init: { yaw: .75, hyaw: .1 } }); c2.noAuto().blink(.55);
+const c2 = actor({ x: 330, y: G2, s: 1.72, seed: 9, fL: -26, fR: 24, dL: .7, dR: 1, xf: t => t < 2.24 ? 330 : t < 2.86 ? lerp(330, 836 - 198, pow((t - 2.24) / .62, 1.3)) : lerp(836 - 198, 836 - 84, E.out(clamp((t - 2.86) / .06))), init: { yaw: .75, hyaw: .1 } }); c2.noAuto().blink(.55);
 c2.face(0, 'smug').look(0, 0, 0).hand('L', -.5, -54, 104, 'genggam', .1, { z: 1, r: -.5 }).hand('R', -.5, 50, 104, 'genggam', .1, { z: .5, r: .5 });
 /* he looks at us, then at where he is going */
+/* limbers up from the first frame: neck left, neck right, shoulders */ c2.k('hr', [.02, -.15, .16], [.26, .15, .18], [.5, 0, .16]).k('py', [.02, -3, .14], [.2, 1, .12], [.34, -3, .12], [.5, 1, .14]).k('chest', [.04, .03, .16], [.28, -.03, .18], [.5, 0, .14]);
 c2.turn(.72, .95, 0, 1).face(.86, 'determined', .16).k('baL', [1.0, .36, .1]).k('baR', [1.0, .36, .1]);
 /* anticipation: foot scrapes back, weight goes back and down, a second little dig */
 c2.foot('L', 1.12, 1.5, -92, { h: 5, dir: .85, r: .38 }).k('py', [1.12, -30, .34], [1.86, -22, .1], [1.98, -38, .16]).k('px', [1.12, -26, .36], [1.98, -36, .16]).k('chest', [1.14, .3, .34], [1.98, .38, .16]).k('hip', [1.14, .08, .3]);
@@ -54,8 +55,7 @@ function front2(t) {
   if (away) { const q = seg(t, CAPT[1], CAPT[2], E.in), hd = CONAN_PT.head, y0 = 3080 - (196 + 128 + 13) * 6.2 - 84 * HK * 6.2, y1 = p.y + (hd[1] - 84 * HK) * p.s; at(lerp(540, p.x + hd[0] * p.s, q), t < CAPT[1] ? y0 + max(0, sin((t - 6.7) * 40)) * (t > 6.7 ? 3 : 0) : lerp(y0, y1, q), .04 * (1 - q), p.s * HK, () => { ctx.translate(0, 84); cap({}, n => HD[n][0], 0, 1); }); }
   /* the contact sheen: this is the only thing that tells you there is a surface */
   if (pr > .1) { ctx.globalAlpha = .34 * pr; for (const [x, w] of [[120, 70], [230, 24], [820, 110]]) fill(ptsPoly([[x, 200], [x + w, 200], [x + w - 420, 1750], [x - 420, 1750]]), '#FFFFFF'); ctx.globalAlpha = 1; }
-  for (const T0 of [8.36, 8.6]) { const q = (t - T0) / .5; if (q > 0 && q < 1) { const w = CONAN_PT.whR; ctx.globalAlpha = 1 - q; line(ell(w[0] + cos(CONAN_PT.aR) * 300, w[1] + sin(CONAN_PT.aR) * 300, 24 + q * 110), '#FFFFFF', 9 * (1 - q) + 1); ctx.globalAlpha = 1; } }
+  for (const T0 of [8.36, 8.6]) { const q = (t - T0) / .5; if (q > 0 && q < 1) { const w = CONAN_PT.whR; ctx.globalAlpha = 1 - q; line(ell(w[0] + cos(CONAN_PT.aR) * 300 + 100, w[1] + sin(CONAN_PT.aR) * 300 - 90, 24 + q * 110), '#FFFFFF', 9 * (1 - q) + 1); ctx.globalAlpha = 1; } }
   if (t < 3.42) { ctx.globalAlpha = 1 - inv(3.3, 3.42, t); rect2(0, 0, W, H, '#FFFFFF'); ctx.globalAlpha = 1; }
 }
-const ptsPoly = p => { const P = ptsLine(p); P.closePath(); return P; };
 function test2(t) { t < 3.3 ? side2(t) : front2(t); vignette(.14); }

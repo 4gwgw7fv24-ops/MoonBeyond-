@@ -30,3 +30,16 @@ How each source was checked:
 - "At absolute zero time stops": false.
 - "Astronauts have stopped time" or "scientists stopped light, so time can stop": misleading.
 - "2 mm raindrops fall at 6.5 m/s": plausible, but I found no table I could check, so no number appears on screen.
+
+# Work package 002 additions
+
+| Claim | What the evidence says | Source | Check |
+|---|---|---|---|
+| A fast traveller comes home younger | The twin who stays in one inertial frame ages more; the turnaround is what makes the two histories different | [NASA, Ask an Astrophysicist](https://imagine.gsfc.nasa.gov/ask_astro/relativity.html); [Einstein-Online, the travelling twins](https://www.einstein-online.info/en/spotlight/twins/) | B |
+| Moving clocks really do lose time | Caesium clocks flown round the world in 1971 differed from clocks on the ground as predicted (speed and gravity both contribute) | [HyperPhysics, Hafele-Keating](http://hyperphysics.phy-astr.gsu.edu/hbase/Relativ/airtim.html) | B |
+| The eye forms an upside-down image on the retina | Cornea and lens act together as one converging lens and give a real, inverted image | [OpenStax, The Eye](https://openstax.org/books/university-physics-volume-3/pages/2-5-the-eye) | B |
+| We see the colours an object reflects | Surfaces absorb some wavelengths and reflect others | [OpenStax, the visual system](https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-1-an-overview-of-the-visual-system) | B |
+
+**One year against ten.** The ratio of times is 1 / sqrt(1 - v^2/c^2) = 10, so v = sqrt(0.99) c = **0.99499 c**. Assumes a round trip at constant speed, time spent speeding up and turning ignored, gravity ignored.
+
+**Drawing choices in the light test.** Photons are drawn as little waves, far fewer and far larger than real. Red and green rays mark the bottom and top of the apple so the flip can be followed. Most of the focusing happens at the cornea; only the lens is labelled. The dark shot is lit for the audience and says so ("what we see").
