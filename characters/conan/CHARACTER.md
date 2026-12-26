@@ -37,10 +37,15 @@ Rules learnt the hard way:
 - From behind, give `fL: 26, fR: -24` or his legs cross.
 - `capY` above 3 or `capR` above .12 shows the bed hair by itself.
 
+## Added in V6
+
+- Thumbs now fold in front of the palm. Before V6 they folded behind it, which is why fists and grips looked wrong.
+- He holds things: see Grips in `engine/SYSTEMS.md`.
+- `v08/press.js`: the face-on-glass drawing, front and side.
+
 ## Known limits
 
 - `tiltView` bends the finished drawing in strips. Good for shots under about a second and a half; it is not a true drawing from above.
-- The strong side squash is one shape. A second, wider "face on glass" front view would sell it more.
 - Fabric folds are drawn, not simulated.
 
 Art that would lift him further: `productions/MB001-TimeStops/CHATGPT-ART-REQUESTS.md`.

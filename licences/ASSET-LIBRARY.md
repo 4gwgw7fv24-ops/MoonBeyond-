@@ -29,20 +29,29 @@ No new outside asset, library or service was added for V4. From the table above,
 | Bricolage Grotesque (captions, labels) | SIL OFL | none in the film |
 | Natural Earth coastlines (the globe) | Public domain | none |
 | Conan, sets, props, effects, every note and sound effect | Original, made here in code | none |
-| Conan's design and the emblem on his jumper | Owner-supplied artwork | **Owner to confirm, see below** |
+| Conan's design and the emblem on his jumper | Owner-supplied artwork | Created by the owner with ChatGPT, see below |
 
 Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
 
 **V5 adds no outside asset.** The photon, molecules, airliner, atomic clock, trophies and calendar are original drawings. The atomic clock carries no maker's name. The two motion-capture takes, the voice, the font and the globe data are the same as V4. The credit line is in `productions/MB001-TimeStops/YOUTUBE.md`.
 
-Remotion is **not** used in V4 or V5, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
+**V6 adds no outside asset.** Same voice, font, globe and motion-capture takes as V5. New props (magnifying glass, straw, crumbs) and the compression face are original drawings.
+
+Remotion is **not** used in V4, V5 or V6, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 
-| Item | What is known | Open question for the owner |
-|---|---|---|
-| Main character reference design (V05 sheet) | **Confirmed by the owner:** developed through ChatGPT-assisted creative direction by the owner | **Pending:** which plan and terms applied when it was made, and whether they allow commercial use. Copyright in AI-assisted art is unsettled and may be weak |
-| MoonEnterprises emblem | **Confirmed by the owner:** supplied by the owner | **Pending:** how it was made, and the rights in it. A trademark search has not been done |
+| Item | How it was made (stated by the owner, December 2026) | Terms | Still open |
+|---|---|---|---|
+| Main character reference design (V05 sheet) | Created by the owner using ChatGPT. The owner is a ChatGPT Pro subscriber | OpenAI's consumer terms, as reported in search results: the user owns the output, and OpenAI assigns to the user any rights it has in it. Commercial use is not excluded | See the four points below |
+| MoonEnterprises emblem | Created by the owner using ChatGPT. The owner is a ChatGPT Pro subscriber | Same | Same, and a trademark search has not been done |
+
+1. The terms were read through search results, not on OpenAI's site, which is blocked here: [terms of use](https://openai.com/policies/row-terms-of-use/), [EU terms](https://openai.com/policies/eu-terms-of-use/revisions/2024-12-11/). Check the version in force on the day each image was made.
+2. The same terms say output may not be unique: someone else could receive something similar.
+3. Do not describe the artwork as made by a person without AI. YouTube may also ask about altered or synthetic content.
+4. Copyright in AI-made pictures is unsettled in most countries and may be weak. The film's own drawing, animation, story and sound are original work made in code here.
+
+Keep the ChatGPT conversations, export dates and Pro receipts. They are the proof.
 
 Ownership has **not** been legally verified by anyone here. Keep the original files, dates and tool receipts.
 

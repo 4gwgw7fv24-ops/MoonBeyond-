@@ -6,6 +6,9 @@ Everything is a pure function of time: the same second always draws the same fra
 |---|---|---|
 | Character rig, poses, hands, faces, costumes, walk and run | `characters/<name>/` | See that character's sheet |
 | **V3 character engine** | `engine/stage/rig3.js motion3.js toon3.js kit3.js` + `characters/<name>/v07/` | One solid body, joint limits, real motion or keyed acting, drawn flat in ink. Start from `hero(pose, state)`. Guide: `characters/conan/v07/GUIDE.md` |
+| **Grips** | `engine/stage/grip3.js` | Bends each finger until it touches the object, thumb opposite. `GRIP.handle() bar() straw() ring() brim()`; `reach` and `aim` bring the hand to the object, `held` keeps the object in the hand, `touch` says where skin meets it |
+| Squashed faces | `characters/conan/v08/press.js` | `PRESS.face` a drawn face pressed on glass: each eye, brow and the jaw set separately. `PRESS.pads` pale patches where palms press |
+| Eye to brain, working | `headCut3` in `productions/MB001-TimeStops/v6/film/35_headcut.js` | Photon paths, retina, nerve and picture in one chain. Stop the photons and it runs out in order |
 | Motion baker | `engine/motion/mocap.py` + a `takes.json` | Name takes and seconds; it blends them, plants the feet and fits them to the body |
 | Costumes for V3 | `characters/conan/v07/costume_suit.py` | A list of formulas over the same skeleton |
 | One body, many people | `s.recolor = { jump: '#D9A02A' }` in `hero` | Recolours clothes, hair and skin |
@@ -21,8 +24,8 @@ Everything is a pure function of time: the same second always draws the same fra
 | Impacts | `dust debris cracks flash burst speedLines` | Each takes the time of the hit |
 | Science drawing | `ray molecule tagBox`, `yearClock` and `headCut` in the MB001 scenes | Arrowed light, two-atom molecules, labels, one-turn-per-year clocks, the eye-to-brain cutaway |
 | **Science kit** | `engine/stage/teach.js` | `TEACH.define` the card a new word gets, `TEACH.stamp` real or thought experiment, `TEACH.lens` a magnifying glass, `TEACH.photon`, `TEACH.atoms`. Illustrations without faces, by rule |
-| Stopped time | `frozen(a)`, `stopWave(x, y, t, t0)` in `productions/MB001-TimeStops/v5/film/00_base.js` | Everything stopped turns blue, he keeps his colours; the stop spreads as a ripple |
-| One edit table | `productions/MB001-TimeStops/v5/edit.json`, read by `film/99_film.js` and `audio/score/v5.py` | Move a shot once: picture, sound and checks all follow. Also sets caption height per shot |
+| Stopped time | `frozen(a)`, `stopWave(x, y, t, t0)` in `productions/MB001-TimeStops/v6/film/00_base.js` | Everything stopped turns blue, he keeps his colours; the stop spreads as a ripple |
+| One edit table | `productions/MB001-TimeStops/v6/edit.json`, read by `film/99_film.js` and `audio/score/v6.py` | Move a shot once: picture, sound and checks all follow. Also sets caption height per shot |
 | Map and globe | `productions/MB001-TimeStops/scenes/earth.js`, `cityTop` in `dilation.js` | Street to planet in one move |
 | Bystanders | `person({...})` in `world.js` | Any age, build, skin, hair and clothes from one call |
 | Props | `apple coffee houseplant` in `world.js`; `mug book laptop phone pizza` in the MB001 scenes | |

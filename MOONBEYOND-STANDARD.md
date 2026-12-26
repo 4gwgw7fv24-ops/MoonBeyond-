@@ -50,7 +50,7 @@ Leave silence around the big jokes.
 | Which fact will they repeat to someone tomorrow? | |
 | Could a curious 12 year old retell it? Would a 35 year old feel talked down to? | |
 
-The finished example for MB001 is in `productions/MB001-TimeStops/storyboard/STORYBOARD-V5.md`.
+The finished example for MB001 is in `productions/MB001-TimeStops/storyboard/STORYBOARD-V6.md`.
 
 ## Checks before the owner sees it
 
