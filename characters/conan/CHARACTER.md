@@ -1,42 +1,42 @@
-# CONAN (MB-CHAR-001)
+# CONAN (MB-CHAR-001) V06
 
-Approved look: **V05**, `references/MB-CHAR-001_V05_model-sheet.png`. The sheet says MILES; the owner has renamed him **CONAN**. The name is internal: never say it or show it in a film.
+Approved look: **V05**, `references/MB-CHAR-001_V05_model-sheet.png`. V06 keeps that identity and adds what the films need. The sheet says MILES; the owner renamed him **CONAN**. The name is internal: never say it or show it in a film.
 
-**Fixed:** slim young adult, bright blue eyes, thick dark brows, dark brown hair with a small curl under the cap, clean-shaven. Black cap facing forwards, black crew jumper with the MoonEnterprises emblem on his left chest, charcoal trousers, black trainers with charcoal soles. No hoodies, white trainers, other hats or other eye colours.
+**Fixed:** slim young adult, bright blue eyes, thick dark brows, dark brown hair with a small curl under the cap, clean-shaven. Black cap facing forwards, black crew jumper with the MoonEnterprises emblem on his left chest, charcoal trousers, black trainers with charcoal soles. Bed hair with the cap off (owner approved). No hoodies, white trainers, other hats or other eye colours.
 
-**Personality:** curious, sarcastic, lazy, overconfident, unlucky. Default arc: confidence, curiosity, suspicion, confusion, realisation, panic, defeat, wonder. He never speaks. His running joke is a look to camera when the narrator mentions danger. Use it sparingly.
+**Personality:** curious, sarcastic, lazy, overconfident, unlucky. He never speaks. He slowly works out that the narrator knows what is coming.
 
 ## Files
 
 | | |
 |---|---|
-| `rig/conan.js` | The drawing: vector shapes traced from V05 as two matched views (front and three-quarter), blended and mirrored by one turn value. The emblem is drawn from `branding/moonenterprises/emblem.svg` measurements and is never mirrored |
-| `rig/act.js` | The acting: say what he does and when; springs do the in-betweens. Eyes move first, then face, head, body |
-| `rig/sheets.js` | Draws the four library sheets below from the live rig |
-| `expressions/expressions.jpg` | 16 expressions |
-| `hands/hands.jpg` | 8 hand shapes |
-| `poses/poses.jpg` | 12 key poses |
-| `references/rig_turnaround.jpg` | The views the rig can hold |
+| `rig/conan.js` | Front and three-quarter drawing, body, limbs, hands |
+| `rig/views.js` | Side, rear three-quarter and back; costumes; helmet; `tiltView` for low and high cameras |
+| `rig/poses.js` | Named whole-body poses and the object hands |
+| `rig/act.js` | Acting: say what and when, springs do the in-betweens. Eyes, brows, head, torso, hands, weight, settle |
+| `rig/sheets.js` | Draws the library sheets from the live rig |
+| `expressions/expressions.jpg` | 28 expressions |
+| `hands/hands.jpg` | 12 hand shapes |
+| `poses/poses.jpg` | 17 poses, walk and run |
+| `references/rig_turnaround.jpg`, `rig_spacesuit_capoff.jpg` | Five views, suit in all five, bed hair in three |
 
 ```js
-const him = actor({ x: 540, y: 1500, s: 2 });
-him.face(1.0, 'smug').look(1.4, .8, 0).turn(1.5, .7).hand('R', 2.0, 66, -56, 'jepit', .2, { z: 2 }).cap(2.3, 4);
-him.walk(3, 5, 900).drop('R', 3).blink(2.6);
-const pose = him.build(0, 6);          // then, per frame: conan(pose(t))
+const him = actor({ x: 540, y: 1500, s: 2, init: { yaw: .6 } });
+him.face(1, 'falseConfidence').look(1.4, .8, 0).face360(1.6, 2);      // yaw 0 front, 1 three-quarter, 2 side, 3 rear three-quarter, 4 back
+him.pose(2.2, 'crouch', .2).pose(2.8, 'jump', .1, { face: 'delighted' });
+him.gait(3.4, 5, 1200, { run: 1 });                                   // feet are placed by distance, so they cannot slide
+const pose = him.build(0, 6);                                         // per frame: conan(pose(t))
+conan({ ...pose(t), costume: 'suit', helm: 1 });                      // spacesuit, helmet on
 ```
-Moves available: `face look turn hand drop grab blink cap foot walk`, plus `k(channel, [time, value, duration])` for anything else. Feet stay glued to the ground until told to step.
+Rules learnt the hard way:
+- A `foot()` target is measured from where the actor started. After a long `gait`, start a new actor for the next beat.
+- From behind, give `fL: 26, fR: -24` or his legs cross.
+- `capY` above 3 or `capR` above .12 shows the bed hair by itself.
 
-## Where the rig differs from V05
+## Known limits
 
-- No true side view or back view yet. V05 shows both; the rig currently stops at three-quarter.
-- Outline is a little heavier and folds are simpler, so he reads on a phone.
-- **Bed hair (cap off) is my invention.** V05 never shows him without the cap. It needs the owner's approval or replacement art.
+- `tiltView` bends the finished drawing in strips. Good for shots under about a second and a half; it is not a true drawing from above.
+- The strong side squash is one shape. A second, wider "face on glass" front view would sell it more.
+- Fabric folds are drawn, not simulated.
 
-## Art that would help (for ChatGPT)
-
-All: same character, same line weight and flat cel shading as V05, plain front light, **transparent PNG**, full figure 3000 px tall, 100 px clear margin, no text, no shadow on the ground.
-
-1. **Cap off**: head and shoulders, front and three-quarter, 2048 x 2048. Slightly messy dark brown hair, same curl at the forehead.
-2. **Spacesuit** (scene 8): full body, front and three-quarter, helmet as a separate image. Original design, no agency logos, emblem on left chest.
-3. **Side and back views** of V05 at full height, one per image. The sheet versions are only about 390 px tall.
-4. **Arms**: V05 crossed-arms pose at full height, front view.
+Art that would lift him further: `productions/MB001-TimeStops/CHATGPT-ART-REQUESTS.md`.

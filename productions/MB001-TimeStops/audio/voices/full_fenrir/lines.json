@@ -1,0 +1,432 @@
+{
+ "duration": 51.82,
+ "note": "Owner's master script, WP002 section 09, word for word.",
+ "lines": [
+  {
+   "t": 0.1,
+   "gap": 0,
+   "len": 1.45,
+   "max": 1.6,
+   "text": "What if you could stop time?",
+   "say": [
+    "What if you could stop time?",
+    "What if, you could stop time?",
+    "What if you could *stop* time?"
+   ],
+   "lift": 0.3,
+   "take": "What if, you could stop time?",
+   "tried": 9,
+   "spread": 12.0,
+   "end": 1.406
+  },
+  {
+   "t": 1.766,
+   "gap": 0.45,
+   "len": 1.0,
+   "max": 1.3,
+   "text": "Unlimited sleep.",
+   "say": [
+    "Unlimited sleep!",
+    "Unlimited sleep.",
+    "Unlimited... sleep."
+   ],
+   "lift": 0.5,
+   "take": "Unlimited sleep!",
+   "tried": 9,
+   "spread": 11.8,
+   "end": 2.674
+  },
+  {
+   "t": 2.85,
+   "gap": 0.22,
+   "len": 0.85,
+   "max": 1.1,
+   "text": "No deadlines.",
+   "say": [
+    "No deadlines!",
+    "No deadlines."
+   ],
+   "lift": 0.5,
+   "take": "No deadlines!",
+   "tried": 6,
+   "spread": 12.0,
+   "end": 3.661
+  },
+  {
+   "t": 3.885,
+   "gap": 0.28,
+   "len": 2.35,
+   "max": 2.75,
+   "text": "And technically... you'd never be late again.",
+   "say": [
+    "And technically, you'd never be late again.",
+    "And technically... you'd never be late again!",
+    "And technically: you'd never be late again."
+   ],
+   "pause": 0.5,
+   "lift": 0.3,
+   "take": "And technically... you'd never be late again!",
+   "tried": 9,
+   "spread": 12.0,
+   "end": 6.135
+  },
+  {
+   "t": 6.375,
+   "gap": 0.3,
+   "len": 1.25,
+   "max": 1.5,
+   "text": "Sounds incredible, right?",
+   "say": [
+    "Sounds incredible, right?",
+    "Sounds *incredible*, right?",
+    "Sounds incredible! Right?"
+   ],
+   "lift": 0.7,
+   "take": "Sounds incredible, right?",
+   "tried": 9,
+   "spread": 11.3,
+   "end": 7.547
+  },
+  {
+   "t": 7.883,
+   "gap": 0.42,
+   "len": 1.6,
+   "max": 1.9,
+   "text": "Well, there's one tiny problem.",
+   "say": [
+    "Well, there's one tiny problem.",
+    "Well... there's one tiny problem.",
+    "Well, there's one, tiny problem."
+   ],
+   "pace": 0.95,
+   "pause": 0.4,
+   "take": "Well, there's one, tiny problem.",
+   "tried": 9,
+   "spread": 10.9,
+   "end": 9.451
+  },
+  {
+   "t": 9.931,
+   "gap": 0.6,
+   "len": 0.75,
+   "max": 1.0,
+   "text": "Physics.",
+   "say": [
+    "Physics.",
+    "Physics!"
+   ],
+   "pace": 0.88,
+   "lift": -0.8,
+   "take": "Physics.",
+   "tried": 6,
+   "spread": 3.3,
+   "end": 10.602
+  },
+  {
+   "t": 10.962,
+   "gap": 0.45,
+   "len": 2.0,
+   "max": 3.0,
+   "text": "Let's say everything except you freezes.",
+   "say": [
+    "Let's say everything except you freezes."
+   ],
+   "pause": 0.45,
+   "take": "Let's say everything except you freezes.",
+   "tried": 3,
+   "spread": 10.8,
+   "end": 12.949
+  },
+  {
+   "t": 13.189,
+   "gap": 0.3,
+   "len": 0.95,
+   "max": 1.4249999999999998,
+   "text": "Including light.",
+   "say": [
+    "Including light."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "Including light.",
+   "tried": 3,
+   "spread": 8.6,
+   "end": 14.126
+  },
+  {
+   "t": 14.686,
+   "gap": 0.7,
+   "len": 0.95,
+   "max": 1.4249999999999998,
+   "text": "Congratulations.",
+   "say": [
+    "Congratulations."
+   ],
+   "pause": 0.45,
+   "lift": -0.4,
+   "take": "Congratulations.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 15.704
+  },
+  {
+   "t": 15.904,
+   "gap": 0.25,
+   "len": 0.75,
+   "max": 1.125,
+   "text": "You're blind.",
+   "say": [
+    "You're blind.",
+    "You're blind!"
+   ],
+   "pause": 0.45,
+   "pace": 0.93,
+   "lift": -0.7,
+   "take": "You're blind.",
+   "tried": 6,
+   "spread": 11.8,
+   "end": 16.684
+  },
+  {
+   "t": 17.084,
+   "gap": 0.5,
+   "len": 2.9,
+   "max": 4.35,
+   "text": "Normally, light bounces off objects and enters your eyes.",
+   "say": [
+    "Normally, light bounces off objects and enters your eyes."
+   ],
+   "pause": 0.45,
+   "take": "Normally, light bounces off objects and enters your eyes.",
+   "tried": 3,
+   "spread": 11.6,
+   "end": 19.934
+  },
+  {
+   "t": 20.174,
+   "gap": 0.3,
+   "len": 2.7,
+   "max": 4.050000000000001,
+   "text": "Freeze those photons, and no new light reaches you.",
+   "say": [
+    "Freeze those photons, and no new light reaches you."
+   ],
+   "pause": 0.45,
+   "take": "Freeze those photons, and no new light reaches you.",
+   "tried": 3,
+   "spread": 11.4,
+   "end": 22.829
+  },
+  {
+   "t": 23.189,
+   "gap": 0.45,
+   "len": 1.9,
+   "max": 2.8499999999999996,
+   "text": "But hey, at least you can still breathe.",
+   "say": [
+    "But hey, at least you can still breathe."
+   ],
+   "pause": 0.45,
+   "lift": 0.6,
+   "take": "But hey, at least you can still breathe.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 24.833
+  },
+  {
+   "t": 25.193,
+   "gap": 0.45,
+   "len": 0.4,
+   "max": 0.6000000000000001,
+   "text": "Oh.",
+   "say": [
+    "Oh.",
+    "Oh!"
+   ],
+   "pause": 0.45,
+   "pace": 0.9,
+   "take": "Oh.",
+   "tried": 6,
+   "spread": 5.0,
+   "end": 25.691
+  },
+  {
+   "t": 25.931,
+   "gap": 0.3,
+   "len": 0.5,
+   "max": 0.75,
+   "text": "Wait.",
+   "say": [
+    "Wait.",
+    "Wait!"
+   ],
+   "pause": 0.45,
+   "pace": 0.9,
+   "lift": -0.4,
+   "take": "Wait!",
+   "tried": 6,
+   "spread": 4.6,
+   "end": 26.461
+  },
+  {
+   "t": 26.781,
+   "gap": 0.4,
+   "len": 3.8,
+   "max": 5.699999999999999,
+   "text": "If the air molecules around you can't move, you can't pull them into your lungs.",
+   "say": [
+    "If the air molecules around you can't move, you can't pull them into your lungs."
+   ],
+   "pause": 0.45,
+   "take": "If the air molecules around you can't move, you can't pull them into your lungs.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 30.457
+  },
+  {
+   "t": 30.777,
+   "gap": 0.4,
+   "len": 0.7,
+   "max": 1.0499999999999998,
+   "text": "And walking?",
+   "say": [
+    "And walking?",
+    "And walking?"
+   ],
+   "pause": 0.45,
+   "lift": 0.4,
+   "take": "And walking?",
+   "tried": 6,
+   "spread": 12.0,
+   "end": 31.461
+  },
+  {
+   "t": 31.621,
+   "gap": 0.2,
+   "len": 3.0,
+   "max": 4.5,
+   "text": "Good luck pushing through air that refuses to get out of your way.",
+   "say": [
+    "Good luck pushing through air that refuses to get out of your way."
+   ],
+   "pause": 0.45,
+   "take": "Good luck pushing through air that refuses to get out of your way.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 34.795
+  },
+  {
+   "t": 35.275,
+   "gap": 0.6,
+   "len": 2.2,
+   "max": 3.3000000000000003,
+   "text": "But here's where reality gets even stranger.",
+   "say": [
+    "But here's where reality gets even stranger."
+   ],
+   "pause": 0.45,
+   "pace": 0.96,
+   "take": "But here's where reality gets even stranger.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 37.516
+  },
+  {
+   "t": 37.796,
+   "gap": 0.35,
+   "len": 4.8,
+   "max": 7.199999999999999,
+   "text": "Travel fast enough through space, and you can actually age more slowly than people back on Earth.",
+   "say": [
+    "Travel fast enough through space, and you can actually age more slowly than people back on Earth."
+   ],
+   "pause": 0.45,
+   "take": "Travel fast enough through space, and you can actually age more slowly than people back on Earth.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 42.572
+  },
+  {
+   "t": 42.892,
+   "gap": 0.4,
+   "len": 1.8,
+   "max": 2.7,
+   "text": "You could experience a single year.",
+   "say": [
+    "You could experience a single year."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "You could experience a single year.",
+   "tried": 3,
+   "spread": 11.7,
+   "end": 44.668
+  },
+  {
+   "t": 44.948,
+   "gap": 0.35,
+   "len": 1.7,
+   "max": 2.55,
+   "text": "While ten years pass back home.",
+   "say": [
+    "While ten years pass back home."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "While ten years pass back home.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 46.631
+  },
+  {
+   "t": 47.031,
+   "gap": 0.5,
+   "len": 1.3,
+   "max": 1.9500000000000002,
+   "text": "So, can you stop time?",
+   "say": [
+    "So, can you stop time?"
+   ],
+   "pause": 0.45,
+   "take": "So, can you stop time?",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 48.299
+  },
+  {
+   "t": 48.579,
+   "gap": 0.35,
+   "len": 0.45,
+   "max": 0.675,
+   "text": "No.",
+   "say": [
+    "No.",
+    "No!"
+   ],
+   "pause": 0.45,
+   "pace": 0.9,
+   "lift": -0.5,
+   "take": "No!",
+   "tried": 6,
+   "spread": 5.8,
+   "end": 49.109
+  },
+  {
+   "t": 49.389,
+   "gap": 0.35,
+   "len": 2.2,
+   "max": 3.3000000000000003,
+   "text": "But you can take a shortcut into the future.",
+   "say": [
+    "But you can take a shortcut into the future."
+   ],
+   "pause": 0.45,
+   "lift": 0.3,
+   "take": "But you can take a shortcut into the future.",
+   "tried": 3,
+   "spread": 10.6,
+   "end": 51.569
+  }
+ ],
+ "voice": "am_fenrir"
+}

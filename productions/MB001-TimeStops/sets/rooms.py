@@ -15,7 +15,7 @@ def bedroom(P):
     for a in ((wx - 26, wy - 26, 26, wh + 52), (wx + ww, wy - 26, 26, wh + 52), (wx - 26, wy - 26, ww + 52, 26), (wx + ww / 2 - 7, wy, 14, wh), (wx, wy + wh * .48, ww, 12)): B(*a, '#FFF6E2', -26, 20, 3)
     B(wx - 60, wy + wh, ww + 120, 30, '#FFF6E2', -90, 0, 5)
     # moon poster, framed emblem print, calendar with a date he has been ignoring
-    B(96, 300, 250, 330, '#6E4632', -26, 0, 4); B(114, 318, 214, 294, '#1C2A48', -28, -20); P.disc(221, -430, 74, '#F3EBD2', -32, -26); [P.disc(221 + a, -430 + b, r, '#D9CDAE', -34, -30) for a, b, r in ((-24, 22, 17), (26, -16, 22), (-14, -34, 11), (32, 32, 9))]; P.text('BEYOND', 221, -566, 50, '#F2B63C', -30, 3, 180); [P.disc(130 + (i * 67) % 184, -334 - (i * 41) % 60, 3, '#FFFFFF', -31, -28, 8) for i in range(8)]
+    B(96, 300, 250, 330, '#6E4632', -26, 0, 4); B(114, 318, 214, 294, '#1C2A48', -28, -20); P.disc(221, -430, 74, '#F3EBD2', -32, -26); [P.disc(221 + a, -430 + b, r, '#D9CDAE', -34, -30) for a, b, r in ((-24, 22, 17), (26, -16, 22), (-14, -34, 11), (32, 32, 9))]; P.text('MOONBEYOND', 221, -566, 50, '#F2B63C', -30, 3, 180); [P.disc(130 + (i * 67) % 184, -334 - (i * 41) % 60, 3, '#FFFFFF', -31, -28, 8) for i in range(8)]
     B(1300, 330, 190, 250, '#FFFDF5', -8, 0); B(1300, 330, 190, 58, '#D8503E', -12, 0); P.text('MONDAY', 1395, -360, 40, '#FFFFFF', -14, 2, 150)
     [B(1318 + (i % 5) * 32, 408 + (i // 5) * 38, 22, 24, '#E6DCC8', -10, -7) for i in range(20)]; P.tube([(1395 + 30 * math.cos(t), -14, -500 + 26 * math.sin(t)) for t in [math.tau * i / 14 for i in range(15)]], 3.5, '#D8302E'); P.text('DUE!', 1395, -548, 34, '#D8302E', -12, 2)
     # shelf over the bed
@@ -26,11 +26,11 @@ def bedroom(P):
     for x, L, r, c in ((318, 70, 17, '#C98A5A'), (372, 120, 24, '#E8B25A'), (430, 66, 26, '#4E93B8'), (486, 130, 19, '#D8603E'), (552, 86, 38, '#D9A878'), (610, 150, 27, '#C9B27A')): P.tube([(x, -150, 40), (x, -150, 40 - L)], 1.6, '#5A4632'); P.ball(x, -150, 40 - L - r, r, c)
     P.mesh([(610 + a * math.cos(t), -150 + a * .5 * math.sin(t), -137 + a * .3 * math.sin(t)) for a in (36, 48) for t in [math.tau * i / 30 for i in range(30)]], [(i, (i + 1) % 30, 30 + (i + 1) % 30, 30 + i) for i in range(30)], '#E8D8A8')
     # telescope on its tripod, pointed at the wall
-    for x in (1090, 1168, 1250): P.tube([(1168, -90, -800), (x, -90 - 40 * (x == 1168), -1640)], 9, '#6E4632')
-    P.ball(1168, -90, -790, 24, '#3A3F4E')
+    for x in (1270, 1348, 1430): P.tube([(1348, -90, -800), (x, -90 - 40 * (x == 1348), -1640)], 9, '#6E4632')
+    P.ball(1348, -90, -790, 24, '#3A3F4E')
     def cyl(a, b, r0, r1, c): d = Vector((b[0] - a[0], 0, b[1] - a[1])); L = d.length; d.normalize(); n = Vector((-d.z, 0, d.x)); y = Vector((0, 1, 0)); v = [Vector((p[0], -90, p[1])) + (n * math.cos(t) + y * math.sin(t)) * r for p, r in ((a, r0), (b, r1)) for t in [math.tau * i / 28 for i in range(28)]]; o = P.mesh([tuple(q) for q in v], [(i, (i + 1) % 28, 28 + (i + 1) % 28, 28 + i) for i in range(28)] + [tuple(range(28))[::-1], tuple(range(28, 56))], c); [setattr(q, 'use_smooth', len(q.vertices) == 4) for q in o.data.polygons]
     from mathutils import Vector
-    cyl((1066, -850), (1262, -720), 27, 34, '#F4F1E8'); cyl((1244, -732), (1292, -700), 42, 42, '#2F6E8C'); cyl((1030, -874), (1070, -848), 14, 18, '#2F6E8C')
+    cyl((1246, -850), (1442, -720), 27, 34, '#F4F1E8'); cyl((1424, -732), (1472, -700), 42, 42, '#2F6E8C'); cyl((1210, -874), (1250, -848), 14, 18, '#2F6E8C')
     # desk corner: volcano that is due today, lamp, papers, unopened letters
     B(1560, 1130, 760, 34, '#A9683F', -190, 0, 5); B(1590, 1164, 700, 90, '#8F5636', -170, 0, 3); [B(x, 1184, 200, 50, '#A9683F', -178, -168, 4) and P.ball(x + 100, -184, -1209, 9, '#F2C14E') for x in (1620, 1850, 2070)]; [B(x, 1254, 34, 400, '#8F5636', -160, -120, 3) for x in (1590, 2256)]
     P.lathe(1800, -100, [(110, -1130), (84, -1080), (52, -1010), (34, -970), (26, -974)], '#8A6248'); P.lathe(1800, -100, [(38, -984), (30, -962), (10, -966)], '#E8503A'); [P.tube([(1800 + a * 30, -136, -972), (1800 + a * 46, -160, -1020), (1800 + a * 60, -178, -1050 - 10 * abs(a))], 8, '#E8503A') for a in (-1, .2, 1.1)]; P.poly([(1700, -1128), (1700, -1086), (1770, -1086), (1770, -1128)], '#FFFDF5', -206, -203); P.text('MY PROJEC', 1735, -1108, 22, '#D8302E', -208, 1, 60)

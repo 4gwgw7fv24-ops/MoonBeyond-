@@ -1,0 +1,39 @@
+{
+ "duration": 9.5,
+ "note": "recut from full_fenrir",
+ "voice": "am_fenrir",
+ "lines": [
+  {
+   "t": 0.3,
+   "gap": 0.4,
+   "len": 0.7,
+   "max": 1.0499999999999998,
+   "text": "And walking?",
+   "say": [
+    "And walking?",
+    "And walking?"
+   ],
+   "pause": 0.45,
+   "lift": 0.4,
+   "take": "And walking?",
+   "tried": 6,
+   "spread": 12.0,
+   "end": 0.984
+  },
+  {
+   "t": 1.24,
+   "gap": 0.2,
+   "len": 3.0,
+   "max": 4.5,
+   "text": "Good luck pushing through air that refuses to get out of your way.",
+   "say": [
+    "Good luck pushing through air that refuses to get out of your way."
+   ],
+   "pause": 0.45,
+   "take": "Good luck pushing through air that refuses to get out of your way.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 4.414
+  }
+ ]
+}

@@ -33,3 +33,18 @@ Every result below comes from a run in this session. "Discovered" means a fresh 
 ## Reviewed and left out
 
 After Effects bridge, gallery and sample characters (bang-motion); paid text-to-speech, installer, examples and third-party mascot (hand-drawn-explainer). Each folder's `UPSTREAM.md` has the full list.
+
+# Stage V2: what was really used in the five previews
+
+| Resource | Used | What it did |
+|---|---|---|
+| bang-motion (MIT) | **yes, in all five** | Canvas engine core, frame and MP4 tools, contact sheets, jump check, base hand shapes |
+| moonbeyond-engine (own) | **yes, in all five** | Rig, stage, captions, sound, voice and QA tools |
+| Blender through its `bpy` package | **yes, in four and in the reel's sets** | `engine/blender/plate.py`: lit, inked set pieces for bedroom, street and spacecraft |
+| world-atlas 2.0.2, Natural Earth | **yes, in Time Dilation** | Real coastlines on the globe |
+| OpenStax book sources on GitHub (CC BY) | **read only** | Science checking. Nothing copied into the film |
+| remotion-motion-graphics (MIT) | no | Reviewed. Its spring and layering advice was already in the engine; a second renderer would split the pipeline |
+| vox-explainer (MIT) | no | Its paper-collage look would fight the approved cartoon look |
+| hand-drawn-explainer (Apache-2.0) | no | Whiteboard drawing suits a calmer film |
+| Anything2Explainer | no, **excluded** | No commercial licence |
+| Paint MV | no, **on hold** | Upstream licence unresolved |

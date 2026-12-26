@@ -2,7 +2,7 @@
 import sys,json,re,soundfile as sf,sherpa_onnx,difflib
 vo,lines,out,d=sys.argv[1:]
 r=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=d+'/encoder.int8.onnx',decoder=d+'/decoder.int8.onnx',joiner=d+'/joiner.int8.onnx',tokens=d+'/tokens.txt',model_type='nemo_transducer',num_threads=4)
-x,fs=sf.read(vo,dtype='float32',always_2d=True); x=x.mean(1).copy(); L=json.load(open(lines))['lines']; W=[]; NUM=dict(zip('0123456789','zero one two three four five six seven eight nine'.split())); n=lambda s:(lambda w:NUM.get(w,w))(re.sub(r"[^a-z0-9']",'',s.lower()))
+x,fs=sf.read(vo,dtype='float32',always_2d=True); x=x.mean(1).copy(); L=json.load(open(lines))['lines']; W=[]; NUM=dict(zip('0 1 2 3 4 5 6 7 8 9 10'.split(),'zero one two three four five six seven eight nine ten'.split())); n=lambda s:(lambda w:NUM.get(w,w))(re.sub(r"[^a-z0-9']",'',s.lower()))
 for l in L:
     a=max(0,l['t']-.1); seg=x[int(a*fs):int((l['end']+.15)*fs)]; s=r.create_stream(); s.accept_waveform(fs,seg); r.decode_stream(s); R=s.result
     hyp=[]

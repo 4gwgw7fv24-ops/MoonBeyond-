@@ -7,7 +7,4 @@ __pycache__/
 productions/*/previews/*.html
 productions/*/previews/*.wav
 productions/*/previews/*.picture.mp4
-productions/*/audio/stems/opening/*.wav
-productions/*/audio/stems/light/*.wav
-productions/*/audio/stems/performance/*.wav
-productions/*/audio/stems/wall/*.wav
+productions/*/audio/stems/*/*.wav

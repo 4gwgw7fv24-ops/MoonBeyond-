@@ -1,5 +1,5 @@
 """Cartoon sound kit for MoonBeyond: original effects, ambience and light comic music, synthesised from scratch (numpy only; no samples, nothing to license).
-usage: cartoon.py score.py DIR     score.py is a cue sheet written with the helpers below; DIR receives music.wav, ambience.wav and sfx.wav (48 kHz, 24-bit, stereo, unducked)"""
+usage: cartoon.py score.py DIR     score.py is a cue sheet written with the helpers below; DIR receives one stem per bus used: music, ambience, foley, movement, impacts, transitions, science (48 kHz, 24-bit, stereo, unducked)"""
 import os, sys, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 SR = 48000; R = np.random.default_rng(11); db = lambda d: 10 ** (d / 20); tm = lambda d: np.arange(max(1, int(d * SR))) / SR; nrm = lambda x: x / (np.abs(x).max() + 1e-9); TAU = 2 * np.pi
@@ -38,8 +38,9 @@ def clar(n, d, vib=.006): fr = note(n); t = tm(d); p = sweep(fr * (1 + vib * np.
 def snap(): t = tm(.09); return nrm(f(noise(len(t)), 1300, 3600) * np.exp(-t * 62) + .5 * np.sin(TAU * 1750 * t) * np.exp(-t * 110))
 def shaker(): t = tm(.07); return nrm(f(noise(len(t)), 5500, 14000) * np.sin(np.pi * t / .07) ** 2)
 # --- mixer
+BUSES = ('music', 'ambience', 'foley', 'movement', 'impacts', 'transitions', 'science', 'sfx')   # 'sfx' is the old catch-all; new cue sheets name a bus, and narration is the eighth stem (mix.py)
 class Mix:
-    def __init__(s, d): s.d = d; s.N = int(d * SR); s.B = {k: [np.zeros((s.N + 6 * SR, 2)), np.zeros((s.N + 6 * SR, 2))] for k in ('music', 'ambience', 'sfx')}
+    def __init__(s, d): s.d = d; s.N = int(d * SR); s.B = {k: [np.zeros((s.N + 6 * SR, 2)), np.zeros((s.N + 6 * SR, 2))] for k in BUSES}
     def put(s, x, t, g=-14, pan=0., rev=.12, bus='sfx'):
         a = np.stack([x * np.cos((pan + 1) * np.pi / 4), x * np.sin((pan + 1) * np.pi / 4)], 1) if x.ndim == 1 else x; i = int(round(t * SR))
         if i < 0: a, i = a[-i:], 0
@@ -60,5 +61,7 @@ class Mix:
         s.put(x, t0, g, rev=.14, bus='music')
     def save(s, out):
         os.makedirs(out, exist_ok=True); t = tm(1.5); ir = np.stack([f(noise(len(t)), 250, 6500) * np.exp(-t * 4.6) for _ in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0))
-        for k, (dry, w) in s.B.items(): x = dry[:s.N] + np.stack([fftconvolve(w[:s.N, c], ir[:, c])[:s.N] for c in (0, 1)], 1); e = int(.05 * SR); x[-e:] *= np.linspace(1, 0, e)[:, None]; sf.write(f'{out}/{k}.wav', x, SR, subtype='PCM_24'); print(f'  {k:9s} peak {20 * np.log10(np.abs(x).max() + 1e-9):6.1f} dB')
+        for k, (dry, w) in s.B.items():
+            if not np.abs(dry).max() > 0: os.path.exists(f'{out}/{k}.wav') and os.remove(f'{out}/{k}.wav'); continue
+            x = dry[:s.N] + np.stack([fftconvolve(w[:s.N, c], ir[:, c])[:s.N] for c in (0, 1)], 1); e = int(.05 * SR); x[-e:] *= np.linspace(1, 0, e)[:, None]; sf.write(f'{out}/{k}.wav', x, SR, subtype='PCM_24'); print(f'  {k:11s} peak {20 * np.log10(np.abs(x).max() + 1e-9):6.1f} dB')
 if __name__ == '__main__': g = dict(globals()); exec(compile(open(sys.argv[1]).read(), sys.argv[1], 'exec'), g); g['M'].save(sys.argv[2])

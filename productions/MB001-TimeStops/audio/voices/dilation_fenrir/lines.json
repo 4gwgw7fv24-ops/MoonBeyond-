@@ -1,0 +1,70 @@
+{
+ "duration": 15,
+ "note": "recut from full_fenrir",
+ "voice": "am_fenrir",
+ "lines": [
+  {
+   "t": 0.35,
+   "gap": 0.6,
+   "len": 2.2,
+   "max": 3.3000000000000003,
+   "text": "But here's where reality gets even stranger.",
+   "say": [
+    "But here's where reality gets even stranger."
+   ],
+   "pause": 0.45,
+   "pace": 0.96,
+   "take": "But here's where reality gets even stranger.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 2.591
+  },
+  {
+   "t": 4.55,
+   "gap": 0.35,
+   "len": 4.8,
+   "max": 7.199999999999999,
+   "text": "Travel fast enough through space, and you can actually age more slowly than people back on Earth.",
+   "say": [
+    "Travel fast enough through space, and you can actually age more slowly than people back on Earth."
+   ],
+   "pause": 0.45,
+   "take": "Travel fast enough through space, and you can actually age more slowly than people back on Earth.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 9.326
+  },
+  {
+   "t": 9.75,
+   "gap": 0.4,
+   "len": 1.8,
+   "max": 2.7,
+   "text": "You could experience a single year.",
+   "say": [
+    "You could experience a single year."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "You could experience a single year.",
+   "tried": 3,
+   "spread": 11.7,
+   "end": 11.526
+  },
+  {
+   "t": 11.95,
+   "gap": 0.35,
+   "len": 1.7,
+   "max": 2.55,
+   "text": "While ten years pass back home.",
+   "say": [
+    "While ten years pass back home."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "While ten years pass back home.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 13.633
+  }
+ ]
+}

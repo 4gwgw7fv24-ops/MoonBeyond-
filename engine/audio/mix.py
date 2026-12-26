@@ -1,12 +1,12 @@
 """Lay any narration over the music and effects stems. This is the only audio step to repeat when a voice changes.
-usage: mix.py vo.wav lines.json DIR out.wav      DIR holds music.wav, sfx.wav and (optional) ambience.wav from stems.py or cartoon.py; '-' '-' for no voice; narration.wav at mix level is added there
+usage: mix.py vo.wav lines.json DIR out.wav      DIR holds the stems (any of music, ambience, foley, movement, impacts, transitions, science, or the older sfx) from stems.py or cartoon.py; '-' '-' for no voice; narration.wav at mix level is added there
 Ducks music and effects under the voice, masters to about -14.5 LUFS with true peak below -1.2 dB, and reports how far the voice sits above the bed.
 """
 import os, sys, json, re, subprocess, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, sosfiltfilt
 SR = 48000; vo_p, lines_p, STEMS, out = sys.argv[1:5]; db = lambda d: 10 ** (d / 20)
 f = lambda x, lo, hi, o=2: sosfilt(butter(o, [lo, hi], 'band', fs=SR, output='sos'), x)
-sfx = sum(sf.read(f'{STEMS}/{k}.wav')[0] for k in ('music', 'sfx', 'ambience') if os.path.exists(f'{STEMS}/{k}.wav')); N = len(sfx)
+sfx = sum(sf.read(f'{STEMS}/{k}.wav')[0] for k in ('music', 'ambience', 'foley', 'movement', 'impacts', 'transitions', 'science', 'sfx') if os.path.exists(f'{STEMS}/{k}.wav')); N = len(sfx)
 # --- narration + ducking
 vo, sr = (np.zeros(N), SR) if vo_p == '-' else sf.read(vo_p); assert sr == SR; vo = vo if vo.ndim == 1 else vo.mean(1); v = np.zeros(N); v[:min(N, len(vo))] = vo[:N]
 voiced = np.abs(v).max() > 0; env = sosfiltfilt(butter(1, 5, 'low', fs=SR, output='sos'), np.abs(v)); g = np.ones(N) if not voiced else 1 - .52 * np.clip(env / (np.percentile(env[env > env.max() * .1], 50) + 1e-9), 0, 1)
