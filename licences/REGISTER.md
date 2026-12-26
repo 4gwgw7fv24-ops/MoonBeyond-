@@ -47,7 +47,7 @@ Drop the voice credit once the final voice replaces it. Replacing the car would 
 | puppeteer-core | 24.34.0 | Apache-2.0 | drives the installed Chromium |
 | topojson-client, d3-geo | 3.1.0, 3.1.2 | ISC | build step for the globe |
 | NumPy, SciPy, Pillow, OpenCV, soundfile, OpenEXR | see `engine/README.md` | BSD-3-Clause and others, BSD, MIT-CMU, Apache-2.0, BSD-3-Clause, BSD-3-Clause | OpenEXR's package names no licence; BSD-3-Clause is from memory |
-| PyAV | not installed | n/a | the hand-drawn skill lists it, but our test render used its FFmpeg fallback |
+| PyAV | 18.1.1 | BSD-3-Clause | media checker of the hand-drawn skill |
 | FFmpeg with libx264 | system build | GPL build | tool |
 
 Remotion's install also brings `@remotion/elevenlabs` and `@remotion/openai-whisper` as sub-packages. The first is a helper for a paid service. Neither is imported or called.

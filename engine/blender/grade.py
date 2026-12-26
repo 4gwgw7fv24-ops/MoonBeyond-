@@ -18,7 +18,7 @@ def dev(i):
         s = t - TF
         if 0 <= s < .5:                                      # the front leaves the lens at the speed of sound, bending what it passes
             d = 2 + 330 * s * .55; b = np.exp(-(((np.log(z + 1) - np.log(d + 1)) / .20) ** 2)) * (1 - s / .5); m = b * 26; n = rad + 1e-3
-            c = cv2.remap(c, xx + ux / n * m, yy + uy / n * m, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); c += (b[..., None] * np.float32([.35, .62, 1.]) * .55 * (1 - s / .5)); c *= 1 + 2.2 * np.exp(-s * 26)
+            c = cv2.remap(c,np.asarray(xx + ux / n * m,np.float32),np.asarray(yy + uy / n * m,np.float32),cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); c += (b[..., None] * np.float32([.35, .62, 1.]) * .55 * (1 - s / .5)); c *= 1 + 2.2 * np.exp(-s * 26)
         q = cv2.resize(c, (W // 4, H // 4), interpolation=cv2.INTER_AREA); br = q * sm((q.max(-1, keepdims=True) - .8) / 1.6); br = np.minimum(br, 14); bl = .055 * G(br, 2.5) + .045 * G(br, 9) + .035 * G(br, 28); st = cv2.GaussianBlur(br, (0, 0), 40, sigmaY=.8) * np.float32([.5, .75, 1.]) * .05
         c = c + cv2.resize(bl + st, (W, H), interpolation=cv2.INTER_CUBIC); c = np.maximum(c, 0) * (1.18 if live else 1.32) * vig; r, g, b = c[..., 0], c[..., 1], c[..., 2]; L = (c @ np.float32([.25, .65, .10]))[..., None]
         amber = sm((r - 1.55 * b) / (r + .02) * 2.0) * sm((r - g * 1.12) / (r + .02) * 7); amber = G(amber.astype(np.float32), 1.5)[..., None]

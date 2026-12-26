@@ -19,7 +19,7 @@ Node 22, FFmpeg and Chromium must be present. Nothing here calls a paid service.
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
-pip install bpy==5.3.1 numpy scipy pillow opencv-python-headless OpenEXR soundfile sherpa-onnx
+pip install bpy==5.3.1 numpy scipy pillow opencv-python-headless OpenEXR soundfile sherpa-onnx "av>=14,<19"
 python3 -m venv .venv-tts && .venv-tts/bin/pip install piper-tts==1.9.2 sherpa-onnx soundfile scipy   # narration only
 (cd engine/stage && npm ci --ignore-scripts); (cd engine/remotion && npm ci)
 ```

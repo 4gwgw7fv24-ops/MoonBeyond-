@@ -80,7 +80,7 @@ const Eye: React.FC<{ t: number }> = ({ t }) => {
     {/* strips of light: they arrive, then simply stop, short of the pupil */}
     <svg width={1080} height={1920} style={{ position: "absolute", overflow: "visible" }}>{Array.from({ length: 7 }, (_, i) => { const a = -Math.PI / 2 + (i - 3) * 0.15, R0 = 760, end = 290 + random("e" + i) * 70, head = mix(R0, end, go), dead = t >= stop; return <g key={i} transform={`translate(548,955) rotate(${(a * 180) / Math.PI})`}>{Array.from({ length: 12 }, (_, k) => head + k * 76 < 640 && head + k * 76 > 0 && <rect key={k} x={head + k * 76} y={-15} width={52} height={30} fill="rgba(15,15,20,.25)" transform="translate(5,9)" />)}{Array.from({ length: 12 }, (_, k) => head + k * 76 < 640 && head + k * 76 > 0 && <rect key={k + 20} x={head + k * 76} y={-15 + (random(`${i}-${k}`) - 0.5) * 5} width={52} height={30} fill={dead ? C.off : "#FFF3B8"} stroke={C.ink} strokeWidth={3} />)}</g>; })}</svg>
   </AbsoluteFill>
-    <Chip t={t} at={11.8} x={290} y={1290} size={72}>NO NEW LIGHT</Chip>
+    <Chip t={t} at={11.44} x={290} y={1290} size={72}>NO NEW LIGHT</Chip>
     {S.map(([d, i, at]) => { const p = seg(t, at, at + 0.14); return t >= at ? <Torn key={i} x={(d as number) * (1 - p) * 1250 - 80} y={-60 + (i as number) * 390} w={1240} h={480} seed={"n" + i} fill={C.black} edge="#2A2C31" r={(i as number) % 2 ? 1.2 : -1} z={80 + (i as number)} /> : null; })}
   </>;
 };

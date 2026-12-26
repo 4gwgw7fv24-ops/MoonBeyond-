@@ -1,16 +1,16 @@
-"""Temporary narration: Piper (offline) + VCTK Edinburgh speaker, phrase by phrase, then forced word timings.
+"""Temporary narration: Piper (offline) + a VCTK corpus speaker, phrase by phrase, then forced word timings.
 usage: narrate.py script.json outdir --model en_GB-vctk-medium.onnx
 script.json: {"speaker":"p272","pitch":0.95,"length":1.05,"duration":13.5,"lines":[{"t":0.15,"text":"..."}]}
 Word times come from the phoneme alignments of the synthesiser when present, otherwise from energy-weighted syllables.
 """
 import json, sys, argparse, warnings, re
 warnings.filterwarnings('ignore')
-import numpy as np, soundfile as sf
+import numpy as np, soundfile as sf, os
 from scipy import signal
 try: from piper_tts import PiperVoice, SynthesisConfig
 except ImportError: from piper import PiperVoice, SynthesisConfig
 a=argparse.ArgumentParser(); a.add_argument('script'); a.add_argument('out'); a.add_argument('--model',required=True); a.add_argument('--asr',help='Parakeet folder: records several takes per line and keeps the first one recognised word for word'); a=a.parse_args()
-S=json.load(open(a.script)); v=PiperVoice.load(a.model); sid=v.config.speaker_id_map[S['speaker']]
+os.makedirs(a.out,exist_ok=True); S=json.load(open(a.script)); v=PiperVoice.load(a.model); sid=v.config.speaker_id_map[S['speaker']]
 FS=48000; N=int(S['duration']*FS); mix=np.zeros(N); words=[]
 def syl(w): return max(1,len(re.findall(r'[aeiouy]+',re.sub(r'e$','',w.lower()))))
 rec=None
