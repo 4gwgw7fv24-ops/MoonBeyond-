@@ -2,6 +2,8 @@
 
 Original cinematic science and thought experiments by MoonEnterprises.
 
+**Read first:** [`MOONBEYOND-STANDARD.md`](MOONBEYOND-STANDARD.md), the permanent creative and educational rules.
+
 ## MB001 — What If Time Stopped for Everyone Except You?
 
 - 60-second vertical Short, 1080 × 1920, 30 fps.

@@ -1,0 +1,456 @@
+{
+ "voice": "am_fenrir",
+ "duration": 60,
+ "note": "recut from fn0, fn1, vold, v4_fenrir",
+ "lines": [
+  {
+   "t": 0.3,
+   "gap": 0.3,
+   "len": 1.4,
+   "max": 1.75,
+   "text": "What if you could stop time?",
+   "say": [
+    "What if, you could stop time?"
+   ],
+   "lift": 0.3,
+   "pause": 0.55,
+   "take": "What if, you could stop time?",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 1.698
+  },
+  {
+   "t": 2.4,
+   "gap": 0.3,
+   "len": 0.92,
+   "max": 1.15,
+   "text": "Unlimited sleep.",
+   "say": [
+    "Unlimited sleep!"
+   ],
+   "lift": 0.5,
+   "pause": 0.55,
+   "take": "Unlimited sleep!",
+   "tried": 3,
+   "spread": 11.9,
+   "end": 3.306
+  },
+  {
+   "t": 3.5,
+   "gap": 0.3,
+   "len": 0.84,
+   "max": 1.05,
+   "text": "No deadlines.",
+   "say": [
+    "No deadlines!"
+   ],
+   "lift": 0.5,
+   "pause": 0.55,
+   "take": "No deadlines!",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 4.342
+  },
+  {
+   "t": 4.6,
+   "gap": 0.28,
+   "len": 2.35,
+   "max": 2.75,
+   "text": "And technically... you'd never be late again.",
+   "say": [
+    "And technically, you'd never be late again.",
+    "And technically... you'd never be late again!",
+    "And technically: you'd never be late again."
+   ],
+   "pause": 0.5,
+   "lift": 0.3,
+   "take": "And technically... you'd never be late again!",
+   "tried": 9,
+   "spread": 12.0,
+   "end": 6.85
+  },
+  {
+   "t": 7.1,
+   "gap": 0.3,
+   "len": 1.6,
+   "max": 2.0,
+   "text": "Well, there's one tiny problem.",
+   "say": [
+    "Well, there's one, tiny problem."
+   ],
+   "lift": 0,
+   "pause": 0.55,
+   "take": "Well, there's one, tiny problem.",
+   "tried": 3,
+   "spread": 10.9,
+   "end": 8.668
+  },
+  {
+   "t": 9.0,
+   "gap": 0.3,
+   "len": 0.65,
+   "max": 0.81,
+   "text": "Physics.",
+   "say": [
+    "Physics!"
+   ],
+   "lift": -0.2,
+   "pause": 0.55,
+   "take": "Physics!",
+   "tried": 3,
+   "spread": 3.3,
+   "end": 9.615
+  },
+  {
+   "t": 9.9,
+   "gap": 0.3,
+   "len": 2.0,
+   "max": 2.5,
+   "text": "Let's say everything except you freezes.",
+   "say": [
+    "Let's say everything except you freezes."
+   ],
+   "lift": 0,
+   "pause": 0.55,
+   "take": "Let's say everything except you freezes.",
+   "tried": 3,
+   "spread": 11.1,
+   "end": 11.936
+  },
+  {
+   "t": 12.05,
+   "gap": 0.3,
+   "len": 0.95,
+   "max": 1.4249999999999998,
+   "text": "Including light.",
+   "say": [
+    "Including light."
+   ],
+   "pause": 0.45,
+   "pace": 0.95,
+   "take": "Including light.",
+   "tried": 3,
+   "spread": 8.6,
+   "end": 12.987
+  },
+  {
+   "t": 13.2,
+   "gap": 0.3,
+   "len": 1.0,
+   "max": 1.25,
+   "text": "Congratulations.",
+   "say": [
+    "Congratulations!"
+   ],
+   "lift": 0.4,
+   "pause": 0.55,
+   "take": "Congratulations!",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 14.198
+  },
+  {
+   "t": 14.5,
+   "gap": 0.25,
+   "len": 0.75,
+   "max": 1.125,
+   "text": "You're blind.",
+   "say": [
+    "You're blind.",
+    "You're blind!"
+   ],
+   "pause": 0.45,
+   "pace": 0.93,
+   "lift": -0.7,
+   "take": "You're blind.",
+   "tried": 6,
+   "spread": 11.8,
+   "end": 15.28
+  },
+  {
+   "t": 15.7,
+   "gap": 0.3,
+   "len": 2.8,
+   "max": 3.5,
+   "text": "Light is made of tiny packets, called photons.",
+   "say": [
+    "Light is made of tiny packets, called photons.",
+    "Light is made of tiny packets called photons!"
+   ],
+   "lift": 0.2,
+   "pause": 0.55,
+   "take": "Light is made of tiny packets, called photons.",
+   "tried": 6,
+   "spread": 12.0,
+   "end": 18.413
+  },
+  {
+   "text": "They bounce off an object, enter your eyes, and your brain builds the picture.",
+   "say": [
+    "They bounce off an object, enter your eyes, and your brain builds the picture.",
+    "They bounce off an object... enter your eyes... and your brain builds the picture."
+   ],
+   "len": 3.7,
+   "max": 4.625,
+   "lift": 0.1,
+   "pause": 0.55,
+   "gap": 0.3,
+   "take": "They bounce off an object, enter your eyes, and your brain builds the picture.",
+   "tried": 6,
+   "spread": 10.1,
+   "t": 18.55,
+   "end": 22.388
+  },
+  {
+   "t": 22.6,
+   "gap": 0.3,
+   "len": 2.7,
+   "max": 4.050000000000001,
+   "text": "Freeze those photons, and no new light reaches you.",
+   "say": [
+    "Freeze those photons, and no new light reaches you."
+   ],
+   "pause": 0.45,
+   "take": "Freeze those photons, and no new light reaches you.",
+   "tried": 3,
+   "spread": 11.4,
+   "end": 25.255
+  },
+  {
+   "t": 25.45,
+   "gap": 0.3,
+   "len": 1.7,
+   "max": 2.12,
+   "text": "But hey, at least you can still breathe.",
+   "say": [
+    "But hey, at least you can still breathe!",
+    "But hey, at least you can still breathe."
+   ],
+   "lift": 0.4,
+   "pause": 0.55,
+   "take": "But hey, at least you can still breathe.",
+   "tried": 6,
+   "spread": 12.0,
+   "end": 27.162
+  },
+  {
+   "t": 27.45,
+   "gap": 0.3,
+   "len": 0.5,
+   "max": 0.62,
+   "text": "Oh.",
+   "say": [
+    "Oh.",
+    "Oh!"
+   ],
+   "lift": 0,
+   "pause": 0.55,
+   "take": "Oh.",
+   "tried": 6,
+   "spread": 5.2,
+   "end": 27.947
+  },
+  {
+   "t": 28.2,
+   "gap": 0.3,
+   "len": 0.5,
+   "max": 0.62,
+   "text": "Wait.",
+   "say": [
+    "Wait!",
+    "Wait."
+   ],
+   "lift": 0,
+   "pause": 0.55,
+   "take": "Wait!",
+   "tried": 6,
+   "spread": 4.6,
+   "end": 28.719
+  },
+  {
+   "text": "Air is made of molecules. Atoms, bonded together.",
+   "say": [
+    "Air is made of molecules. Atoms, bonded together.",
+    "Air is made of molecules... atoms, bonded together."
+   ],
+   "len": 2.8,
+   "max": 3.5,
+   "lift": 0.1,
+   "pause": 0.55,
+   "gap": 0.3,
+   "take": "Air is made of molecules. Atoms, bonded together.",
+   "tried": 6,
+   "spread": 9.1,
+   "t": 29.0,
+   "end": 31.853
+  },
+  {
+   "text": "If they can't move, you can't pull them into your lungs.",
+   "say": [
+    "If they can't move, you can't pull them into your lungs.",
+    "If they can't move... you can't pull them into your lungs."
+   ],
+   "len": 2.7,
+   "max": 3.375,
+   "lift": 0.1,
+   "pause": 0.55,
+   "gap": 0.3,
+   "take": "If they can't move... you can't pull them into your lungs.",
+   "tried": 6,
+   "spread": 12.0,
+   "t": 32.05,
+   "end": 34.815
+  },
+  {
+   "t": 35.0,
+   "gap": 0.3,
+   "len": 0.75,
+   "max": 0.94,
+   "text": "And walking?",
+   "say": [
+    "And walking?"
+   ],
+   "lift": 0.3,
+   "pause": 0.55,
+   "take": "And walking?",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 35.732
+  },
+  {
+   "t": 37.8,
+   "gap": 0.2,
+   "len": 3.0,
+   "max": 4.5,
+   "text": "Good luck pushing through air that refuses to get out of your way.",
+   "say": [
+    "Good luck pushing through air that refuses to get out of your way."
+   ],
+   "pause": 0.45,
+   "take": "Good luck pushing through air that refuses to get out of your way.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 40.974
+  },
+  {
+   "t": 41.25,
+   "gap": 0.6,
+   "len": 2.2,
+   "max": 3.3000000000000003,
+   "text": "But here's where reality gets even stranger.",
+   "say": [
+    "But here's where reality gets even stranger."
+   ],
+   "pause": 0.45,
+   "pace": 0.96,
+   "take": "But here's where reality gets even stranger.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 43.491
+  },
+  {
+   "text": "Travel near light speed, and less time passes for you than on Earth.",
+   "say": [
+    "Travel near light speed, and less time passes for you, than on Earth.",
+    "Travel near light speed... and less time passes for you than on Earth."
+   ],
+   "len": 3.7,
+   "max": 4.625,
+   "lift": 0.1,
+   "pause": 0.55,
+   "gap": 0.3,
+   "take": "Travel near light speed, and less time passes for you, than on Earth.",
+   "tried": 6,
+   "spread": 12.0,
+   "t": 43.7,
+   "end": 47.484
+  },
+  {
+   "text": "That's time dilation. We've measured it, with clocks on airplanes.",
+   "say": [
+    "That's time dilation. We've measured it. With clocks, on airplanes.",
+    "That's time dilation. We've measured it, with clocks on airplanes!"
+   ],
+   "len": 3.7,
+   "max": 4.625,
+   "lift": 0.1,
+   "pause": 0.55,
+   "gap": 0.3,
+   "accept": [
+    "That's time dilation. We measured it with clocks on airplanes"
+   ],
+   "take": "That's time dilation. We've measured it, with clocks on airplanes!",
+   "tried": 6,
+   "spread": 12.0,
+   "t": 47.7,
+   "end": 51.265
+  },
+  {
+   "t": 51.45,
+   "gap": 0.3,
+   "len": 2.8,
+   "max": 3.5,
+   "text": "One year for you could be ten years back home.",
+   "say": [
+    "One year for you, could be ten years back home!",
+    "One year for you, could be ten years back home."
+   ],
+   "lift": 0.1,
+   "pause": 0.55,
+   "take": "One year for you, could be ten years back home!",
+   "tried": 6,
+   "spread": 10.0,
+   "end": 53.78
+  },
+  {
+   "t": 54.5,
+   "gap": 0.3,
+   "len": 1.3,
+   "max": 1.62,
+   "text": "So, can you stop time?",
+   "say": [
+    "So, can you stop time?"
+   ],
+   "lift": 0.3,
+   "pause": 0.55,
+   "take": "So, can you stop time?",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 55.762
+  },
+  {
+   "t": 56.0,
+   "gap": 0.3,
+   "len": 0.5,
+   "max": 0.62,
+   "text": "No.",
+   "say": [
+    "No!",
+    "No."
+   ],
+   "lift": 0,
+   "pause": 0.55,
+   "take": "No.",
+   "tried": 6,
+   "spread": 5.7,
+   "end": 56.513
+  },
+  {
+   "t": 56.75,
+   "gap": 0.3,
+   "len": 2.2,
+   "max": 2.75,
+   "text": "But you can take a shortcut into the future.",
+   "say": [
+    "But you can take a shortcut into the future!",
+    "But you can take a shortcut into the future."
+   ],
+   "lift": 0.3,
+   "pause": 0.55,
+   "take": "But you can take a shortcut into the future.",
+   "tried": 6,
+   "spread": 10.6,
+   "end": 59.026
+  }
+ ]
+}

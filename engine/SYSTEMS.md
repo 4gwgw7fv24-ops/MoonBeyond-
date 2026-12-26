@@ -11,6 +11,7 @@ Everything is a pure function of time: the same second always draws the same fra
 | One body, many people | `s.recolor = { jump: '#D9A02A' }` in `hero` | Recolours clothes, hair and skin |
 | Motion gates | `engine/qa/gates3.mjs` | Joints, wrists, handedness, separation, foot sliding, jitter, on every frame |
 | Hair and cap gate | `engine/qa/cap3.mjs` | 584 head poses and faces; fails if any hair shows through |
+| Edge gate | `engine/qa/edges.py` | Finds black strips where the camera sees past a set |
 | Window glass that reflects | `engine/blender/glass.py` | Mask plate for reflections that slide as the camera moves |
 | Fast renderer | `engine/stage/render3.mjs` | Several browsers at once, 30 fps |
 | Soft background | `soften(px)` in `kit3.js` | One cheap blur of everything drawn so far |
@@ -19,6 +20,9 @@ Everything is a pure function of time: the same second always draws the same fra
 | Light | `castShadow contact lit GRADE.morning GRADE.frozen` | Contact and cast shadows, rim light, whole-frame mood |
 | Impacts | `dust debris cracks flash burst speedLines` | Each takes the time of the hit |
 | Science drawing | `ray molecule tagBox`, `yearClock` and `headCut` in the MB001 scenes | Arrowed light, two-atom molecules, labels, one-turn-per-year clocks, the eye-to-brain cutaway |
+| **Science kit** | `engine/stage/teach.js` | `TEACH.define` the card a new word gets, `TEACH.stamp` real or thought experiment, `TEACH.lens` a magnifying glass, `TEACH.photon`, `TEACH.atoms`. Illustrations without faces, by rule |
+| Stopped time | `frozen(a)`, `stopWave(x, y, t, t0)` in `productions/MB001-TimeStops/v5/film/00_base.js` | Everything stopped turns blue, he keeps his colours; the stop spreads as a ripple |
+| One edit table | `productions/MB001-TimeStops/v5/edit.json`, read by `film/99_film.js` and `audio/score/v5.py` | Move a shot once: picture, sound and checks all follow. Also sets caption height per shot |
 | Map and globe | `productions/MB001-TimeStops/scenes/earth.js`, `cityTop` in `dilation.js` | Street to planet in one move |
 | Bystanders | `person({...})` in `world.js` | Any age, build, skin, hair and clothes from one call |
 | Props | `apple coffee houseplant` in `world.js`; `mug book laptop phone pizza` in the MB001 scenes | |
@@ -27,9 +31,18 @@ Everything is a pure function of time: the same second always draws the same fra
 | Sound | `engine/audio/cartoon.py` + a cue sheet | Up to seven stems: music, ambience, foley, movement, impacts, transitions, science. `mix.py` adds narration as the eighth, ducks and masters |
 | Build and check | `build.sh`, `sound.sh`, `engine/qa/qa.py` | Scene to checked MP4 |
 
+## Making the next episode
+
+1. Fill in the sheet in `MOONBEYOND-STANDARD.md`, then write the script.
+2. Direct the voice (`perform.py`), place the lines (`recut.py`), time the words (`words.py`).
+3. Fill `edit.json`. Draw each scene as a function of time.
+4. `build.sh still` to look, `gate` and `cap` to check, `sound`, then `film`.
+5. Fill in the quality report. Stop for the owner.
+
 ## Layout rules for Shorts
 
 - Captions at y 1520 to 1600. Nothing that must be read below 1600 or above 130: the app covers it.
+- Caption height is set per shot in `edit.json`: move the caption, never the joke.
 - Nothing important right of x 930 between y 900 and 1500: the like and share buttons sit there.
 
 ## A second channel

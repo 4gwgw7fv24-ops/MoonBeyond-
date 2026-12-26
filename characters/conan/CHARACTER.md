@@ -1,5 +1,7 @@
 # CONAN (MB-CHAR-001)
 
+> **"Conan" is an internal production name only.** It must never appear on screen, in captions, titles, descriptions, thumbnails or file metadata. In public he is YOU, HUMAN or PLAYER 1.
+
 **Current build: V08** (`v08/`), on V07's skeleton. How to use him: `v07/GUIDE.md`. His home: `home/README.md`. The notes below describe the V06 drawings; V08 still uses their face painter and expressions.
 
 Approved look: **V05**, `references/MB-CHAR-001_V05_model-sheet.png`. V06 keeps that identity and adds what the films need. The sheet says MILES; the owner renamed him **CONAN**. The name is internal: never say it or show it in a film.

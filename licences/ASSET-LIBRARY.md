@@ -33,14 +33,16 @@ No new outside asset, library or service was added for V4. From the table above,
 
 Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
 
-Remotion is **not** used in V4, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
+**V5 adds no outside asset.** The photon, molecules, airliner, atomic clock, trophies and calendar are original drawings. The atomic clock carries no maker's name. The two motion-capture takes, the voice, the font and the globe data are the same as V4. The credit line is in `productions/MB001-TimeStops/YOUTUBE.md`.
+
+Remotion is **not** used in V4 or V5, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 
 | Item | What is known | Open question for the owner |
 |---|---|---|
-| Conan V05 character sheet | Supplied by Mooney as an image in this project | How was it made? If an AI image tool made it, which one, and do its terms on that plan give commercial rights? Copyright in purely AI-generated art is unsettled and may be weak |
-| MoonEnterprises logo | Supplied by Mooney as an image in this project | Same question. A trademark search has not been done |
+| Main character reference design (V05 sheet) | **Confirmed by the owner:** developed through ChatGPT-assisted creative direction by the owner | **Pending:** which plan and terms applied when it was made, and whether they allow commercial use. Copyright in AI-assisted art is unsettled and may be weak |
+| MoonEnterprises emblem | **Confirmed by the owner:** supplied by the owner | **Pending:** how it was made, and the rights in it. A trademark search has not been done |
 
 Ownership has **not** been legally verified by anyone here. Keep the original files, dates and tool receipts.
 

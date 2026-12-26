@@ -1,0 +1,113 @@
+{
+ "duration": 60,
+ "lines": [
+  {
+   "t": 0.3,
+   "match": "What if you could stop time?"
+  },
+  {
+   "t": 2.4,
+   "match": "Unlimited sleep."
+  },
+  {
+   "t": 3.5,
+   "match": "No deadlines."
+  },
+  {
+   "t": 4.6,
+   "match": "And technically... you'd never be late again."
+  },
+  {
+   "t": 7.1,
+   "match": "Well, there's one tiny problem."
+  },
+  {
+   "t": 9.0,
+   "match": "Physics."
+  },
+  {
+   "t": 9.9,
+   "match": "Let's say everything except you freezes."
+  },
+  {
+   "t": 12.05,
+   "match": "Including light."
+  },
+  {
+   "t": 13.2,
+   "match": "Congratulations."
+  },
+  {
+   "t": 14.5,
+   "match": "You're blind."
+  },
+  {
+   "t": 15.7,
+   "match": "Light is made of tiny packets, called photons."
+  },
+  {
+   "t": 18.55,
+   "match": "They bounce off an object, enter your eyes, and your brain builds the picture."
+  },
+  {
+   "t": 22.6,
+   "match": "Freeze those photons, and no new light reaches you."
+  },
+  {
+   "t": 25.45,
+   "match": "But hey, at least you can still breathe."
+  },
+  {
+   "t": 27.45,
+   "match": "Oh."
+  },
+  {
+   "t": 28.2,
+   "match": "Wait."
+  },
+  {
+   "t": 29.0,
+   "match": "Air is made of molecules. Atoms, bonded together."
+  },
+  {
+   "t": 32.05,
+   "match": "If they can't move, you can't pull them into your lungs."
+  },
+  {
+   "t": 35.0,
+   "match": "And walking?"
+  },
+  {
+   "t": 37.8,
+   "match": "Good luck pushing through air that refuses to get out of your way."
+  },
+  {
+   "t": 41.25,
+   "match": "But here's where reality gets even stranger."
+  },
+  {
+   "t": 43.7,
+   "match": "Travel near light speed, and less time passes for you than on Earth."
+  },
+  {
+   "t": 47.7,
+   "match": "That's time dilation. We've measured it, with clocks on airplanes."
+  },
+  {
+   "t": 51.45,
+   "match": "One year for you could be ten years back home."
+  },
+  {
+   "t": 54.5,
+   "match": "So, can you stop time?"
+  },
+  {
+   "t": 56.0,
+   "match": "No."
+  },
+  {
+   "t": 56.75,
+   "match": "But you can take a shortcut into the future."
+  }
+ ]
+}

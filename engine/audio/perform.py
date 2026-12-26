@@ -32,12 +32,14 @@ for L in S['lines']:
         if a.takes and best: break
         for k in (.94, 1., 1.06):
             r = T.generate(say, sid=sid, speed=L.get('pace', 1) * V.get('pace', 1) * a.tempo * k); fs = r.sample_rate; x = trim(np.array(r.samples, 'float32'), fs); n += 1; q = pitch(x, fs); st = 12 * np.log2(q / np.median(q)); spread = min(12, np.percentile(st, 92) - np.percentile(st, 8)); d = dead(x, fs)
-            if norm(heard(x, fs)) != norm(L['text']) or d > L.get('pause', .3): continue
+            hd = heard(x, fs)
+            if norm(hd) not in {norm(q) for q in [L['text'], *L.get('accept', [])]} or d > L.get('pause', .3): print(f'  rejected ({len(x) / fs:.2f}s, pause {d:.2f}s) heard: {hd!r}'); continue
             sc = spread - 9 * abs(np.log(len(x) / fs / (L['len'] / a.tempo))) - 40 * max(0, len(x) / fs - L.get('max', 9))
             if best is None or sc > best[0]: best = (sc, x, spread, d, say, k)
-    assert best, 'no clean take: ' + L['text']
+    if best is None: print('NO CLEAN TAKE:', L['text']); L['missing'] = 1; continue
     x = best[1]; p = 2 ** ((L.get('lift', 0) + V.get('lift', 0)) / 12); up, dn = 20000, round(10000 * p); g_ = gcd(up, dn); x = signal.resample_poly(x, up // g_, dn // g_); x = x * .16 / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * 10 ** (L.get('gain', 0) / 20)
     x *= np.minimum(1, np.minimum(np.arange(len(x)), np.arange(len(x))[::-1]) / 300); clips.append(x); L.update(take=best[4], tried=n, spread=round(float(best[2]), 1)); print(f"{len(x) / FS:.2f}s  pitch spread {best[2]:4.1f} st  longest gap {best[3]:.2f}s  {best[4]}", flush=True)
+MISS = [L['text'] for L in S['lines'] if L.pop('missing', 0)]; S['lines'] = [L for L in S['lines'] if L['text'] not in MISS]   # the good lines are still written; the script then exits with an error
 t = .1
 for L, x in zip(S['lines'], clips): L['t'] = round(t + L['gap'] * a.gaps, 3) if a.flow else L['t']; L['end'] = round(L['t'] + len(x) / FS, 3); t = L['end']
 D = round(t + .25, 2) if a.flow else S['duration']; m = np.zeros(int(D * FS) + FS)
@@ -47,3 +49,4 @@ def eq(x, f, g, q): A = 10 ** (g / 40); w = 2 * np.pi * f / FS; al = np.sin(w) /
 m = signal.sosfilt(signal.butter(4, 70, 'hp', fs=FS, output='sos'), m); m = eq(eq(eq(m, 160, 1.5, .8), 380, -1.5, 1), 4200, 2, .8)
 e = np.sqrt(signal.sosfiltfilt(signal.butter(2, 10, fs=FS, output='sos'), m ** 2).clip(1e-9)); m *= np.where(e > .09, (e / .09) ** -.35, 1); m *= .8 / np.abs(m).max()
 os.makedirs(a.out, exist_ok=True); sf.write(a.out + '/vo.wav', m, FS, subtype='PCM_24'); S.pop('voices'); S.update(voice=a.voice, duration=D); json.dump(S, open(a.out + '/lines.json', 'w'), indent=1); print(a.voice, 'total', D, 's')
+if MISS: raise SystemExit(f'{len(MISS)} line(s) without a clean take: {MISS}')

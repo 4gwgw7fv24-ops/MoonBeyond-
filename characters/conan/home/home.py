@@ -2,7 +2,7 @@
    home(P) = today. home10(P) = the same room ten years later (dust, sun-bleach, one poster giving up). Everything that moves lives in home.js, at the anchors listed there.
    Canvas pixels, z = -y. Wall meets floor at y 1668. Left to right: bed and fossils | window, telescope | chess | guitar and amp | robotics bench."""
 from mathutils import Vector
-OLD = 0
+OLD = LAB = 0
 def lum(c, k, d='#C2B59B'):
     a, b = [[int(q[i:i + 2], 16) for i in (1, 3, 5)] for q in (c, d)]; return '#%02X%02X%02X' % tuple(round(x + (y - x) * k) for x, y in zip(a, b))
 def build(P, old=0):
@@ -36,7 +36,7 @@ def build(P, old=0):
     # ---- left wall: moon print, eclipse diagram, fossil shelf
     frame(-270, 300, 250, 330, bg='#1C2A48'); disc(-145, 430, 74, '#F3EBD2', -32, -26); [disc(-145 + a, 430 - b, r, '#D9CDAE', -34, -30) for a, b, r in ((-24, 22, 17), (26, -16, 22), (-14, -34, 11), (32, 32, 9))]; text('MOONBEYOND', -145, 566, 50, '#F2B63C', -30, 186)
     frame(30, 330, 330, 210, '#8A5A3C', '#FFFDF5'); disc(94, 424, 38, '#F2B63C', -34, -28); disc(212, 424, 15, '#8C93A8', -34, -28); disc(310, 424, 27, '#4E93B8', -34, -28); P.quiet(); poly([(94, 386), (212, 409), (310, 414), (310, 434), (212, 439), (94, 462)], '#FFE9A8', -30, -27.5); P.quiet(0); text('ECLIPSE: SOMEBODY IS STANDING IN MY LIGHT', 195, 508, 20, '#3A2F38', -30, 290)
-    frame(60, 575, 270, 130, '#3A3F4E', '#FFFDF5', 10); text('DEAR CONAN,', 195, 606, 24, '#2F5D86', -30, 200); text('PLEASE STOP CALLING.', 195, 640, 24, '#3A2F38', -30, 230); text('- SPACE', 240, 674, 22, '#3A2F38', -30, 100)
+    frame(60, 575, 270, 130, '#3A3F4E', '#FFFDF5', 10); text('DEAR HUMAN,', 195, 606, 24, '#2F5D86', -30, 200); text('PLEASE STOP CALLING.', 195, 640, 24, '#3A2F38', -30, 230); text('- SPACE', 240, 674, 22, '#3A2F38', -30, 100)
     shelf(-270, 860, 760); c = '#D9A878'                                      # ammonite, trilobite, dinosaur skull, moon rock
     P.hold += 1; P.i += 1
     for k in range(14): t0 = k * .9; tube([(-206 + (8 + 3.1 * t) * math.cos(t), -50, 806 - (8 + 3.1 * t) * math.sin(t)) for t in [t0 + j * .3 for j in range(4)]], 6 + k * .55, [c, '#C08E60'][k % 2])
@@ -52,8 +52,9 @@ def build(P, old=0):
     B(1086, 300, 150, 470, '#6E4632', -44, 0, 8); B(1102, 470, 118, 284, '#3A2530', -46, -40, 4); poly([(1076, 304), (1161, 252), (1246, 304)], '#8A5A3C', -52, 0, 4); disc(1161, 386, 64, '#2B2430', -52, -40, bevel=2); disc(1161, 386, 55, '#FFF8E6', -56, -48)
     P.hold += 1; [disc(1161 + 44 * math.sin(math.tau * i / 12), 386 - 44 * math.cos(math.tau * i / 12), 3.4, '#2B2430', -58, -54, n=10) for i in range(12)]; P.hold -= 1; P.i += 1
     # ---- telescope, looking out of the window
-    for x in (1090, 1168, 1250): tube([(1168, -150, 1000), (x, -150 - 40 * (x == 1168), 1668 + 20 * (x == 1168))], 9, '#8A5A3C')
-    tube([(1128, -150, 1330), (1212, -150, 1330)], 5, '#6E4632'); ball(1168, -150, 990, 24, '#3A3F4E'); cyl((1260, 1050), (1050, 904), 27, 36, '#F4F1E8', -150); cyl((1072, 920), (1010, 876), 45, 45, '#2F6E8C', -150); cyl((1300, 1078), (1256, 1047), 14, 19, '#2F6E8C', -150); cyl((1226, 1000), (1140, 940), 10, 10, '#D8503E', -190)
+    if not LAB:
+     for x in (1090, 1168, 1250): tube([(1168, -150, 1000), (x, -150 - 40 * (x == 1168), 1668 + 20 * (x == 1168))], 9, '#8A5A3C')
+     tube([(1128, -150, 1330), (1212, -150, 1330)], 5, '#6E4632'); ball(1168, -150, 990, 24, '#3A3F4E'); cyl((1260, 1050), (1050, 904), 27, 36, '#F4F1E8', -150); cyl((1072, 920), (1010, 876), 45, 45, '#2F6E8C', -150); cyl((1300, 1078), (1256, 1047), 14, 19, '#2F6E8C', -150); cyl((1226, 1000), (1140, 940), 10, 10, '#D8503E', -190)
     # ---- the bed, side on, head at the left. Frame, mattress and pillow; the duvet and the owner are alive
     w = P.mat(A('#A9683F'), 'wood', sc=1.6); w2 = P.mat(A('#8F5636'), 'wood', sc=1.6)
     F = lambda x, w=0: 550 - x - w                              # head at the right, next to the bedside table
@@ -104,3 +105,5 @@ def home10(P): return build(P, 1)
 def near(P, old): build(P, old); return 470, 1130, -1660, -700, 2.1                                                   # the corner by the pillow, sharp enough for close-ups
 def homenear(P): return near(P, 0)
 def homenear10(P): return near(P, 1)
+def homelab(P):
+    global LAB; LAB = 1; build(P, 0); return 740, 1760, -1890, -320, 1.5                                                  # chess table with the telescope moved aside: a clear wall for demonstrations
