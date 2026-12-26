@@ -1,0 +1,7 @@
+# V3 reel B, 13.8 s: one uncut shot. Every step sits on a real footfall of the take (CLIPS7.tourB.plants). No voice.
+M = Mix(13.8); q = lambda bus: (lambda x, t, g=-14, pan=0., rev=.12: M.put(x, t, g, pan, rev, bus)); F, V, I, T, X, U, A = map(q, ("foley", "movement", "impacts", "transitions", "science", "music", "ambience"))
+W = [(36, (76, None)), (43, (None, 79)), (40, (81, 79)), (43, (None, 76)), (45, (74, None)), (40, (76, 72)), (43, (None, 74)), (47, (71, None)), (36, (72, 76)), (43, (None, 79)), (41, (81, None)), (45, (84, 81)), (43, (79, None)), (47, (None, 74)), (36, (72, None)), (43, (76, 79))]
+M.bed(0, 13.8, 200, 1800, -45, .2, .4, .02); M.tune(0, .3, W * 2, -15, t1=7.2); M.tune(12.55, .3, [(36, (84, 79))] + [(43, (None, 76)), (36, (72, None)), (None, (None, None))], -13)
+[V(step(1 + .08 * (i % 2)), t, g) for i, (t, g) in enumerate(((2.7, -20), (3.47, -20), (4.17, -19), (4.7, -18), (4.97, -17), (5.47, -15), (5.78, -15), (6.1, -14), (6.47, -14), (6.78, -14), (7.0, -14)))]
+[V(cloth(.12), t, -28) for t in (2.6, 3.4, 4.1, 5.4, 6.0, 6.4)]; V(scuff(.42), 7.27, -12); V(squeak(.26, 760, 520, 60), 7.34, -20); V(scuff(.3), 7.67, -15); V(step(), 7.8, -17); V(step(), 8.3, -21); V(step(), 8.77, -22); V(step(), 9.43, -22); V(cloth(.24), 9.2, -24)
+V(slide(300, 200, .3, 0), 10.4, -26); V(cloth(.2), 10.75, -20); V(whoosh(.4, 250, 2200), 10.98, -17); V(slide(380, 900, .24, 0), 11.0, -23); I(thud(80), 11.58, -9); V(cloth(.2), 11.62, -19); V(slide(500, 260, .4, 0), 12.0, -27); F(pop(560), 12.98, -16); X(chime((79, 84, 88), .8), 13.0, -22)

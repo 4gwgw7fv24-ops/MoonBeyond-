@@ -106,9 +106,12 @@ def bake_take(B, spec, D):
             if len(p) and len(n_): u = ease((i - p[-1]) / (n_[0] - p[-1])); dx[i] = dx[p[-1]] * (1 - u) + dx[n_[0]] * u; dy[i] = dy[p[-1]] * (1 - u) + dy[n_[0]] * u
             elif len(p): u = ease(min(1, (i - p[-1]) / 10)); dx[i] = dx[p[-1]] * (1 - u); dy[i] = dy[p[-1]] * (1 - u)
             elif len(n_): u = ease(min(1, (n_[0] - i) / 10)); dx[i] = dx[n_[0]] * (1 - u); dy[i] = dy[n_[0]] * (1 - u)
-        T = toe + dx; F2 = Ro.from_rotvec(np.stack([np.zeros(N), dy, np.zeros(N)], 1)) * Fq; e = F2.as_euler('YXZ')    # yaw, pitch, roll: soles flatten on the floor
+        T = toe + dx
+        for a, b in runs(W == 0):                                          # a travelling foot clears the ground, it never skims it
+            if a > 0 and b < N and b - a > 3: far = np.hypot(*(T[b][[0, 2]] - T[a - 1][[0, 2]])); u = (np.arange(a, b) - a + 1) / (b - a + 1); T[a:b, 1] = np.maximum(T[a:b, 1], ty + min(8, far * .16) * np.sin(np.pi * u) ** .8)
+        F2 = Ro.from_rotvec(np.stack([np.zeros(N), dy, np.zeros(N)], 1)) * Fq; e = F2.as_euler('YXZ')    # yaw, pitch, roll: soles flatten on the floor
         pl = gs(W, 1.2); hgt = np.clip((T[:, 1] - ty) / 14, 0, 1); pit = e[:, 1]; pit = np.where(pit < 0, pit * np.clip(hgt * 1.0 + .0 + (1 - pl) * .75 + .1, 0, 1), pit); rol = e[:, 2] * (1 - .8 * pl)
-        F3 = Ro.from_euler('YXZ', np.stack([e[:, 0], pit, rol], 1)); A_ = T + F3.apply(off); heel = A_ + F3.apply([0, -B.P['foot' + s][1], -20.]); lift = np.maximum(0, -heel[:, 1]); A_[:, 1] += gs(lift, .6); tl = -np.clip(pit, 0, 1.0) * pl; feet[s] = (A_, hemi(F3.as_quat()), tl, o['C'])
+        F3 = Ro.from_euler('YXZ', np.stack([e[:, 0], pit, rol], 1)); A_ = T + F3.apply(off); heel = A_ + F3.apply([0, -B.P['foot' + s][1], -20.]); lift = np.maximum(0, -heel[:, 1]); A_[:, 1] += gs(lift, .6); tl = -np.clip(pit, 0, 1.0) * pl; A_ = gs(A_, 1.3, axis=0) * (1 - pl[:, None]) + A_ * pl[:, None]; feet[s] = (A_, hemi(F3.as_quat()), tl, o['C'])
     # hips never ask a leg to be longer than it is; keep a soft knee
     hj = {s: P['leg' + s] - root for s in 'LR'}; mx = B.leg * .992; drop = np.zeros(N)
     for s in 'LR':
