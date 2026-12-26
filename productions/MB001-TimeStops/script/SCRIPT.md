@@ -33,4 +33,4 @@ The first 13.5 s are recorded (temporary voice) and timed to the word in `../aud
 
 ## Voice
 
-The prototypes use a **temporary synthetic voice**: speaker p252 of the VCTK corpus (CC BY 4.0) through the free Piper engine. My recollection of the corpus notes is that p252 is a Scottish man from Edinburgh; I could not open the notes to confirm. It is a stand-in for timing, not the final MoonBeyond voice. A natural Central Belt read is still needed.
+The prototypes use a **temporary synthetic voice**: speaker p252 of the VCTK corpus (CC BY 4.0) through the free Piper engine. The corpus's own speaker list gives p252 as a Scottish man from Edinburgh, so the accent is Central Belt. The delivery is still synthetic: it is a stand-in for timing, not the final MoonBeyond voice. A natural human read is still needed.

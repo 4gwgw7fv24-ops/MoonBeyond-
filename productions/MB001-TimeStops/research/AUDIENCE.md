@@ -1,6 +1,6 @@
 # MB001: audience and competitor notes
 
-**Limits.** YouTube itself is blocked from this session, so I have watched none of these videos here and read no view counts at source. Figures below are third-party snapshots seen in search results. No private retention data was available, and none is implied.
+**Limits.** YouTube served its pages only behind a sign-in check, which I did not try to get around. I confirmed titles and channels through its public title lookup, but have watched none of these videos and have no view counts at source. Figures below are third-party snapshots seen in search results. No private retention data was available, and none is implied.
 
 | Evidence | Figure | Origin | Confidence |
 |---|---|---|---|
@@ -8,9 +8,9 @@
 | Kurzgesagt: illustrated science | about 25.8 M subscribers, 4.0 B views | same list | low, one source |
 | What If: hypothetical science | about 9.0 M subscribers, 1.78 B views, 1,729 videos (29 Nov 2026) | vidIQ snapshot | low, one source |
 | Philosophy Tube, "What If Time Stopped?" | about 128 K views | search extract | low |
-| **Short: "What If Time Stopped for Everyone Except You?"** | exists; views unknown | [youtube.com/shorts/F7xi5PVIam0](https://www.youtube.com/shorts/F7xi5PVIam0) | title only |
-| **Short: "What If Time Stopped… But You Went Blind?!"** | exists; views unknown | [youtube.com/shorts/6_b61dTQxzk](https://www.youtube.com/shorts/6_b61dTQxzk) | title only |
-| Short: "What If Time Stopped for 1 Second?" | exists; views unknown | [youtube.com/shorts/loV1Aqsf0U8](https://www.youtube.com/shorts/loV1Aqsf0U8) | title only |
+| **Short: "What If Time Stopped for Everyone Except You?"**, by ZynxoShorts | exists; views unknown | [youtube.com/shorts/F7xi5PVIam0](https://www.youtube.com/shorts/F7xi5PVIam0) | title only |
+| **Short: "What If Time Stopped… But You Went Blind?!"**, by PhysicsUnlimited | exists; views unknown | [youtube.com/shorts/6_b61dTQxzk](https://www.youtube.com/shorts/6_b61dTQxzk) | title only |
+| Short: "What If Time Stopped for 1 Second?", by Historae Media | exists; views unknown | [youtube.com/shorts/loV1Aqsf0U8](https://www.youtube.com/shorts/loV1Aqsf0U8) | title only |
 
 ## What I take from it (judgement, not data)
 

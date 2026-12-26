@@ -1,7 +1,7 @@
 # MB001: science file
 
 How each source was checked:
-**A** = I read the source text or its abstract. **B** = I saw it only through search-engine extracts, because this session's network blocks the site. Open every B source before final picture lock.
+**A** = I read the source text or its abstract. **B** = I saw it only through search-engine extracts. Open every B source before final picture lock.
 
 ## Established science used in the film
 
@@ -10,11 +10,11 @@ How each source was checked:
 | Seeing needs light to keep arriving | Vision starts when a photoreceptor molecule absorbs a photon, which leads to a neural response | Lodowski, Angel & Palczewski 2009, [doi:10.1111/j.1751-1097.2008.00516.x](https://doi.org/10.1111/j.1751-1097.2008.00516.x) (via PubMed) | A |
 | Air molecules move at about 500 m/s | Nitrogen at 20 °C has an rms speed of 511 m/s | OpenStax College Physics, "Kinetic Theory", module m42217 (textbook source on GitHub) | A |
 | Moving molecules carry sound | Same module: sound at about 340 m/s depends on molecular speed | as above | A |
-| A clock 33 cm higher ticks faster | Two optical clocks showed time dilation from a height change of less than 1 m | Chou, Hume, Rosenband & Wineland, Science 329, 1630 (2010), [doi:10.1126/science.1192720](https://doi.org/10.1126/science.1192720) (via PubMed) | A for "less than 1 metre"; **B for the figure 33 cm** (NIST news page) |
+| A clock 33 cm higher ticks faster | NIST: the effect was measured at "33 centimeters, or about 1 foot"; the paper's abstract says "less than 1 meter" | Chou, Hume, Rosenband & Wineland, Science 329, 1630 (2010), [doi:10.1126/science.1192720](https://doi.org/10.1126/science.1192720) (via PubMed) | A, both the abstract and the [NIST news page](https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal) |
 | The effect has been seen across about a millimetre | Frequency gradient consistent with gravitational redshift inside one millimetre-scale sample | Bothwell et al., Nature 602, 420 (2022), [doi:10.1038/s41586-021-04349-7](https://doi.org/10.1038/s41586-021-04349-7) (via PubMed) | A |
 | Your head ages faster than your feet when you stand | Direct consequence of the two results above. The difference is far too small to feel | inference from the above | A |
 | Eight billion people | World population has passed 8 billion | UN population pages | B |
-| Raindrops are round or bun-shaped, not teardrops | Small drops are round; air flattens the underside of larger ones into a bun shape | NASA GPM, [Are raindrops really shaped like teardrops?](https://gpm.nasa.gov/resources/faq/are-raindrops-really-shaped-teardrops) | B |
+| Raindrops are round or flattened, not teardrops | They start as round droplets; air resistance flattens them as they grow, "to resemble tiny M&M candy" | NASA GPM, [Are raindrops really shaped like teardrops?](https://gpm.nasa.gov/resources/faq/are-raindrops-really-shaped-teardrops) | A |
 
 ## Fiction and consequences (never presented as fact)
 
