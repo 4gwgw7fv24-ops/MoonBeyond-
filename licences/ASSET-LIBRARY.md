@@ -14,9 +14,26 @@ One table for everything a MoonEnterprises film may draw on. Nothing goes into a
 | Kokoro, voice Fenrir | Local | Apache-2.0 | Yes | none for the audio |
 | Bricolage Grotesque | Local font file | Content, SIL OFL | Yes | licence beside the font |
 | Natural Earth coastlines | world-atlas 2.0.2 | Public domain data, ISC package | Yes | note in `scenes/earth.js` |
-| Conan V07, spacesuit, bystanders, street, spaceship, props, effects, music, sound | Made here in code | Original | Yes | none |
+| Conan V07 and V08, his bedroom, the V4 street, spacesuit, bystanders, street, spaceship, props, effects, music, sound | Made here in code | Original | Yes | none |
 
 Reusable by any channel (MoonBeyond or MoonChronicles): everything above except Conan, his voice and MB001's own sets.
+
+## What the V4 rough cut actually contains
+
+No new outside asset, library or service was added for V4. From the table above, the film uses:
+
+| In the film | Licence | Duty |
+|---|---|---|
+| CMU motion capture: takes 02_01 (walk) and 127_04 + 09_01 (run into the wall) | Free for commercial use, see row above | **Put the credit line in the video description** |
+| Kokoro voice, Fenrir | Apache-2.0 | none for the audio |
+| Bricolage Grotesque (captions, labels) | SIL OFL | none in the film |
+| Natural Earth coastlines (the globe) | Public domain | none |
+| Conan, sets, props, effects, every note and sound effect | Original, made here in code | none |
+| Conan's design and the emblem on his jumper | Owner-supplied artwork | **Owner to confirm, see below** |
+
+Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
+
+Remotion is **not** used in V4, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 

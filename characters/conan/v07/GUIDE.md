@@ -31,3 +31,19 @@ Finger shapes: relaxed, flat, open, fist, point, thumb, pinch, grip, hold, press
     PY=python bash productions/MB001-TimeStops/v3/build.sh cap         # hair through the cap, 584 head poses
 
 Then look at it frame by frame. The gates find broken anatomy; they cannot tell whether a performance is any good.
+
+## V08: the current build
+
+Same skeleton, so every movement, costume and pose above still fits. Load `v08/model.js`, `v07/suit.js`, `v07/look.js`, `v08/look.js`, then `v07/clips.js`, `engine/stage/life3.js` and `v08/poses.js` (order as in `productions/MB001-TimeStops/v4/build.sh`).
+
+| New | Where | What it gives |
+|---|---|---|
+| Refined body | `v08/model.py` | Head 8.5% larger, short soft neck, sloping shoulders, tapered waist, cloth folds, fuller hair, tapered fingers |
+| `L3.follow` | `engine/stage/life3.js` | Cloth and hair that trail and settle |
+| `L3.squash`, `L3.settle`, `L3.fingers`, `L3.eyesOn` | same | Squash and stretch, recovery wobble, independent fingers, eyes that aim at a thing |
+| `perform(t, fn, s, o)` | same | Draws a performance with all of the above on. `fn` is his pose at any time |
+| `POSE.sit`, `crouch`, `shrug`, `hips`, `crossed` | `v08/poses.js` | Reusable poses. Spread one and change what you need |
+| `p.capW` | `engine/stage/rig3.js` | Leaves his cap somewhere in the world while he walks away from it |
+
+    bash productions/MB001-TimeStops/v4/build.sh gate     # skeleton checks over the whole film
+    bash productions/MB001-TimeStops/v4/build.sh cap      # hair through the cap, 584 head poses

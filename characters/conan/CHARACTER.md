@@ -1,10 +1,12 @@
-# CONAN (MB-CHAR-001) V06
+# CONAN (MB-CHAR-001)
+
+**Current build: V08** (`v08/`), on V07's skeleton. How to use him: `v07/GUIDE.md`. His home: `home/README.md`. The notes below describe the V06 drawings; V08 still uses their face painter and expressions.
 
 Approved look: **V05**, `references/MB-CHAR-001_V05_model-sheet.png`. V06 keeps that identity and adds what the films need. The sheet says MILES; the owner renamed him **CONAN**. The name is internal: never say it or show it in a film.
 
 **Fixed:** slim young adult, bright blue eyes, thick dark brows, dark brown hair with a small curl under the cap, clean-shaven. Black cap facing forwards, black crew jumper with the MoonEnterprises emblem on his left chest, charcoal trousers, black trainers with charcoal soles. Bed hair with the cap off (owner approved). No hoodies, white trainers, other hats or other eye colours.
 
-**Personality:** curious, sarcastic, lazy, overconfident, unlucky. He never speaks. He slowly works out that the narrator knows what is coming.
+**Personality:** curious, adventurous, intelligent, and occasionally hilariously overconfident. Not lazy: his mess is the mess of someone halfway through an experiment. He never speaks. He slowly works out that the narrator knows what is coming.
 
 ## Files
 

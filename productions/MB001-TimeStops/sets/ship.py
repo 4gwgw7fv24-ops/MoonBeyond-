@@ -15,7 +15,7 @@ def ship3(P):
     for j in range(2):
         for i in range(12): x = 200 + i * 60; B(x, 26 + j * 66, 34, 46, '#5B6C88', -134, -126, 4); up = R.random() > .4; P.tube([(x + 17, -134, -(49 + j * 66)), (x + 17, -160, -(49 + j * 66 + (-13 if up else 13)))], 6, '#E9EEF3'); P.disc(x + 17, -(17 + j * 66), 7, E_(led[(i * 3 + j) % 4 if R.random() > .5 else 0], 2.2), -136, -126, 12)
     # left: storage lockers with handles and names
-    for i, (n, c) in enumerate((('SNACKS', '#C8D2DD'), ('SPARE TIME', '#C8D2DD'), ('SOCKS', '#C8D2DD'))): y = 900 + i * 190; B(-50, y, 330, 168, c, -46, -4, 16); B(-32, y + 16, 294, 136, '#B4C1CF', -52, -44, 10); P.tube([(196, -52, -(y + 104)), (196, -78, -(y + 104)), (244, -78, -(y + 104)), (244, -52, -(y + 104))], 7, dk); B(-14, y + 34, 196, 42, '#F3EFE4', -58, -50, 4); P.text(n, 84, -(y + 55), 30, '#1B2434', -60, 2, 176); [P.disc(q, -(y + 14 + k), 5, dk, -58, -48, 10) for q in (-26, 256) for k in (0, 140)]
+    for i, (n, c) in enumerate((('SNACKS', '#C8D2DD'), ('SPARE TIME', '#C8D2DD'), ('MORE SNACKS', '#C8D2DD'))): y = 900 + i * 190; B(-50, y, 330, 168, c, -46, -4, 16); B(-32, y + 16, 294, 136, '#B4C1CF', -52, -44, 10); P.tube([(196, -52, -(y + 104)), (196, -78, -(y + 104)), (244, -78, -(y + 104)), (244, -52, -(y + 104))], 7, dk); B(-14, y + 34, 196, 42, '#F3EFE4', -58, -50, 4); P.text(n, 84, -(y + 55), 30, '#1B2434', -60, 2, 176); [P.disc(q, -(y + 14 + k), 5, dk, -58, -48, 10) for q in (-26, 256) for k in (0, 140)]
     # half-open locker: something is escaping
     B(-50, 1470, 330, 210, dk, -30, -4, 12); P.poly([(-50, -1480), (90, -1520), (90, -1700), (-50, -1680)], '#C8D2DD', -110, -98, 6)
     # right: navigation screen, mission lamps, gauges
