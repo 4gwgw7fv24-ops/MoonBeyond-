@@ -12,7 +12,7 @@ This is a creative judgement. No audience has seen these, and I have no retentio
 | Distinct from existing videos | High, for this budget | High, because of the character | Medium: the collage look is widely used |
 | Weakest point | People look slightly like mannequins up close. Rendered at 648×1152 and enlarged | Can read as a children's show | No emotional lead until the amber coat appears |
 | Cost to make 60 s here | High: roughly 6–8 hours of CPU rendering, £0 | Low: minutes | Low: minutes |
-| Licence exposure | One CC BY car model to credit | None beyond the voice | Remotion headcount condition, and the same car |
+| Licence exposure | One CC BY car model to credit | None | Remotion headcount condition, and the same car |
 
 ## The hybrid, beat by beat
 
@@ -32,6 +32,6 @@ One rule holds it together: amber is time running, blue is time stopped.
 
 ## What I would fix first in the full film
 
-1. A real voice. The temporary one is the weakest part of all three.
+1. The voice. Approve one of the three American reads, or a human one. Swapping it takes about a minute per film and leaves the picture alone.
 2. People in A: better cloth and faces, or keep them further from the lens.
 3. A at full 1080×1920. That takes about three times the render time per frame, so a GPU would help. Nothing should be bought without your approval.

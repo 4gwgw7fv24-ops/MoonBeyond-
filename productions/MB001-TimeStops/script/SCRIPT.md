@@ -27,10 +27,14 @@ H1 is selected on story grounds. No retention test has been run. If you want evi
 | 54.5–60 | There was never one clock for everyone. So whose time would you be… | The amber figure looks back at the tower | fact, then loop |
 | loop | "…Stopping time would be the last thing…" | Cut to frame 1 | the last phrase runs into the first word |
 
-The first 13.5 s are recorded (temporary voice) and timed to the word in `../audio/words.json`. Later timings are planned, not recorded.
+The first 13.5 s are recorded in three candidate voices and timed to the word in `../audio/voices/`. Later timings are planned, not recorded.
 
 **Cut on purpose:** the falling-clock-at-a-black-hole beat. It is true for a distant observer, but it needs a caveat ("as seen from far away") that would cost about 6 s. It would make a strong MB002.
 
-## Voice
+## Voice (direction from the owner)
 
-The prototypes use a **temporary synthetic voice**: speaker p252 of the VCTK corpus (CC BY 4.0) through the free Piper engine. The corpus's own speaker list gives p252 as a Scottish man from Edinburgh, so the accent is Central Belt. The delivery is still synthetic: it is a stand-in for timing, not the final MoonBeyond voice. A natural human read is still needed.
+- American male, about 25–35. Enthusiastic, conversational, genuinely curious.
+- Energetic, never an exaggerated YouTuber. Natural pronunciation, expressive emphasis, varied pace.
+- Suspense before each scientific reveal. No robotic cadence, unnatural pauses or monotone.
+
+`direction.json` turns this into instructions per line (pace, lift, held breaths). Three candidates are in `../audio/voice-samples/`, and each is timed to the picture in `../audio/voices/`. The earlier narration has been withdrawn and removed. The prototypes carry **Fenrir provisionally** until the owner picks a voice.

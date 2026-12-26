@@ -20,7 +20,7 @@ Each installed folder keeps its LICENSE and has an `UPSTREAM.md` listing what wa
 | Item | Source | Licence | Duty |
 |---|---|---|---|
 | Car, concepts A and C (repainted) | CarConcept, Khronos glTF Sample Assets; Eric Chadwick / Darmstadt Graphics Group GmbH | CC BY 4.0 | **credit** |
-| Temporary narration voice | VCTK corpus, University of Edinburgh, through the Piper voice `en_GB-vctk-medium` | CC BY 4.0 | **credit** |
+| Narration voices (Puck, Michael, Fenrir) | Kokoro-82M v1.0 by hexgrad, sherpa-onnx package `kokoro-multi-lang-v1_0` | Apache-2.0 (LICENSE read in the package) | none for the audio; keep the licence if the model itself is redistributed |
 | Human bodies and clothes, A and C | MakeHuman / MPFB base data | CC0 | none |
 | Environment light reflected in C's raindrop | city HDRI from the pmndrs assets package (`d8709a9b11247dc51b72bb32fade56048807d868`) | CC0 | none |
 | Land outline, B | Natural Earth through `world-atlas` 2.0.2 | public domain data, ISC package | none |
@@ -30,9 +30,9 @@ Each installed folder keeps its LICENSE and has an `UPSTREAM.md` listing what wa
 
 **Credit line for the description**
 
-> Car model: "CarConcept" by Eric Chadwick, © Darmstadt Graphics Group GmbH, CC BY 4.0, modified. Temporary voice based on the CSTR VCTK Corpus, University of Edinburgh, CC BY 4.0. Licence: https://creativecommons.org/licenses/by/4.0/
+> Car model: "CarConcept" by Eric Chadwick, © Darmstadt Graphics Group GmbH, CC BY 4.0, modified. Licence: https://creativecommons.org/licenses/by/4.0/
 
-Drop the voice credit once the final voice replaces it. Replacing the car would remove the other.
+Replacing the car would remove the need for any credit. YouTube may also ask for its altered-or-synthetic-content label; check its current rule at upload.
 
 ## 3. Tools
 
@@ -40,7 +40,6 @@ Drop the voice credit once the final voice replaces it. Replacing the car would 
 |---|---|---|---|
 | **Remotion** | 4.0.551 | Remotion License | Free for individuals and for-profit organisations of **up to 3 employees**; larger ones need a paid Company License. **Owner must confirm the headcount.** Only concept C needs it. |
 | Blender as `bpy` | 5.3.1 | GPL-3.0 | tool; its licence does not reach the pictures. Scripts that import `bpy` may need to be GPL-compatible if you ever distribute them |
-| piper-tts | 1.9.2 | GPL-3.0-or-later | tool, narration only |
 | sherpa-onnx | 2.0.4 | Apache-2.0 | tool |
 | Parakeet TDT 0.6b v2 (NVIDIA) | int8 export | CC BY 4.0 | tool: word timings only, not in the video |
 | React / TypeScript | 19.2.3 / 5.9.3 | MIT / Apache-2.0 | |

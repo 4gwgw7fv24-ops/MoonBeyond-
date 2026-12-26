@@ -1,6 +1,6 @@
 /** MB001 concept C, "Paper Time". Yellow = time still running. The table goes cold when the clock stops; one figure keeps its colour. */
 import React from "react";
-import { AbsoluteFill, Audio, Img, random, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, random, staticFile, useCurrentFrame } from "remotion";
 import { C, Captions, Chip, Clock, Cut, Draw, Grain, SANS, SERIF, Torn, Word, io, land, mix, out, seg, useT } from "./kit";
 import words from "../public/words.json";
 const TF = 2.62, P = 508 / 908, SQ = 1068 / 1068; const cast = ["lady", "man", "m2", "w2", "m3", "w3"];
@@ -85,14 +85,15 @@ const Eye: React.FC<{ t: number }> = ({ t }) => {
   </>;
 };
 
+/** picture only: no captions, no sound */
 export const MB001Opening: React.FC = () => {
   const f = useCurrentFrame(), t = useT(2), rt = f / 30;
   return <AbsoluteFill style={{ background: C.black }}>
     {rt < 6.4 ? <Table t={t} /> : rt < 9.36 ? <Crowd t={t} /> : rt < 11.13 ? <Power t={t} /> : rt < 12.54 ? <Eye t={t} /> : null}
     {rt < 12.54 && <Grain />}
     {rt < 12.54 && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 62%, rgba(10,12,20,.22) 100%)" }} />}
-    <Captions words={words as Word[]} />
-    <Audio src={staticFile("mix_C.wav")} />
   </AbsoluteFill>;
 };
+/** caption layer on its own, transparent: re-render this (not the picture) when the voice changes */
+export const MB001Captions: React.FC = () => <AbsoluteFill><Captions words={words as Word[]} /></AbsoluteFill>;
 void out;

@@ -35,7 +35,7 @@ if a.frames:
     if a.sheet: k = 5; T += [np.zeros_like(T[0])] * (-len(T) % k); cv2.imwrite(a.sheet, np.vstack([np.hstack(T[j:j + k]) for j in range(0, len(T), k)])[..., ::-1])
     else: [cv2.imwrite(a.out % int(x), im[..., ::-1]) for x, im in zip(a.frames.split(','), T)]
     sys.exit()
-ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-i', a.wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-t', str(a.n / 30), a.out], stdin=subprocess.PIPE)
+ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', *(['-i', a.wav] if a.wav != 'none' else []), '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-t', str(a.n / 30), a.out], stdin=subprocess.PIPE)
 with ThreadPoolExecutor(3) as ex:
     for k in range(0, a.n, 12):
         for im in ex.map(dev, range(k, min(a.n, k + 12))): ff.stdin.write(im.tobytes())

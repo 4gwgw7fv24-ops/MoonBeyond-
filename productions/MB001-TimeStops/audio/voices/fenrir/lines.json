@@ -1,0 +1,131 @@
+{
+ "duration": 13.5,
+ "note": "Curious, then thrilled, then a held breath, then the floor drops away.",
+ "lines": [
+  {
+   "t": 0.12,
+   "gap": 0.0,
+   "len": 2.45,
+   "max": 2.6,
+   "pace": 1.0,
+   "text": "Stopping time would be the last thing you ever see.",
+   "say": [
+    "Stopping time would be the last thing you ever see.",
+    "Stopping time, would be the last thing you ever see.",
+    "Stopping time would be the last thing, you ever see!",
+    "Stopping time would be the *last* thing you ever see."
+   ],
+   "take": "Stopping time would be the last thing you ever see.",
+   "tried": 3,
+   "spread": 9.7,
+   "end": 2.471
+  },
+  {
+   "t": 3.5,
+   "gap": 0.42,
+   "len": 1.2,
+   "max": 1.6,
+   "lift": 0.3,
+   "text": "Rain, hanging in mid-air.",
+   "say": [
+    "Rain, hanging in mid-air.",
+    "Rain, hanging in mid-air!",
+    "Rain! Hanging in mid-air."
+   ],
+   "take": "Rain, hanging in mid-air.",
+   "tried": 3,
+   "spread": 8.9,
+   "end": 4.637
+  },
+  {
+   "t": 5.2,
+   "gap": 0.2,
+   "len": 0.95,
+   "max": 1.25,
+   "lift": 0.5,
+   "text": "Traffic, silent.",
+   "say": [
+    "Traffic, silent.",
+    "Traffic, silent!",
+    "Traffic: silent."
+   ],
+   "take": "Traffic, silent.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 6.103
+  },
+  {
+   "t": 6.55,
+   "gap": 0.2,
+   "len": 1.6,
+   "max": 1.9,
+   "lift": 0.8,
+   "text": "Eight billion people, frozen.",
+   "say": [
+    "Eight billion people, frozen.",
+    "Eight billion people, frozen!",
+    "Eight billion people: frozen."
+   ],
+   "take": "Eight billion people, frozen.",
+   "tried": 3,
+   "spread": 10.6,
+   "end": 7.933
+  },
+  {
+   "t": 8.6,
+   "gap": 0.5,
+   "len": 0.85,
+   "max": 0.98,
+   "pace": 0.92,
+   "gain": -1,
+   "text": "Except for you.",
+   "say": [
+    "Except for you!",
+    "Except for you.",
+    "Except, for you."
+   ],
+   "take": "Except for you!",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 9.523
+  },
+  {
+   "t": 9.62,
+   "gap": 0.16,
+   "len": 1.35,
+   "max": 1.52,
+   "pace": 1.04,
+   "lift": 0.8,
+   "text": "It feels like a superpower.",
+   "say": [
+    "It feels like a superpower.",
+    "It feels like a superpower!",
+    "It feels, like a superpower!"
+   ],
+   "take": "It feels like a superpower.",
+   "tried": 3,
+   "spread": 8.4,
+   "end": 10.876
+  },
+  {
+   "t": 11.2,
+   "gap": 0.5,
+   "len": 1.45,
+   "max": 1.8,
+   "pace": 0.94,
+   "lift": -0.5,
+   "gain": -1,
+   "text": "Until the light stops, too.",
+   "say": [
+    "Until the light stops, too.",
+    "Until, the light stops too.",
+    "Until the light stops too."
+   ],
+   "take": "Until the light stops, too.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 12.723
+  }
+ ],
+ "voice": "am_fenrir"
+}

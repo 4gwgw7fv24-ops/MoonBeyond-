@@ -10,7 +10,9 @@ Read `engine/README.md` for commands. Read the production's `BRIEF.md` and `scri
 ## House rules
 1. **Colour is time.** Amber only on what still has time; cold moon-blue on what has stopped. Nothing else may be amber.
 2. **The traveller** is a hooded amber raincoat, no visible face. Do not redesign without the owner.
-3. The narration is the clock: `audio/words.json` drives captions and every cut.
+3. The narration is the clock: line start times in `script/direction.json` are locked to the cuts, and each voice's `words.json` drives its captions.
+   Narration, music and effects stay separate stems, and picture masters stay caption-free. To change a voice, run `engine/revoice.py`; never re-render the picture for it.
+   House voice: American male, 25–35, enthusiastic, curious and conversational. Suspense before a reveal.
 4. Every frame is a function of time. No unseeded randomness.
 5. Science first: a claim goes on screen only if `research/SCIENCE.md` has a source for it. Raindrops are round. Light is drawn as wave packets, never as dots with tails.
 6. No paid services, no copyrighted music, no new dependency without a line in `licences/REGISTER.md`.
