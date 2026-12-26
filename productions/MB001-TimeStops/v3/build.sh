@@ -8,7 +8,7 @@ set -e; cd "$(dirname "$0")/../../.."; P=productions/MB001-TimeStops; C=characte
 ALL="reel_a reel_b reel_c reel_d reel_e"
 BASE=$V/three.min.js,$V/toon.js,$V/world.js,$C/rig/conan.js,$C/rig/views.js,$C/rig/poses.js,$C/rig/act.js,$V/rig3.js,$V/toon3.js,$C/v07/model.js,$C/v07/suit.js,$C/v07/look.js,$V/motion3.js,$C/v07/clips.js,$V/kit3.js
 SETS=$P/scenes/room.js,$P/scenes/street.js,$P/scenes/earth.js
-page() { local d x= pl=; case $1 in reel_a) d=10.4;; reel_b) d=13.8;; reel_c) d=10.4;; reel_d) d=9;; reel_e) d=10.4;; cmp_*) d=5.4;; esac
+page() { local d x= pl=; case $1 in reel_a) d=12;; reel_b) d=13.8;; reel_c) d=10.4;; reel_d) d=9;; reel_e) d=10.4;; cmp_*) d=5.4;; esac
   case $1 in reel_[bcd]) x=,$SETS; pl=facade,ground;; reel_e) x=,$SETS,$P/scenes/dilation.js; pl=facade,ground,ship3,console3,props3,glass,bedroom;; esac
   local f=$P/v3/$1.js; [ -f $f ] || f=$P/v3/pipelines/$1.js; node $V/build.mjs $BASE$x,$f $O/$1.html $d ${pl:+--plates=$P/plates:$pl} > /dev/null; }
 case $cmd in

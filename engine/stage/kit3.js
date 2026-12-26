@@ -17,3 +17,6 @@ function gesture(p, sd, g, w) { if (w <= 0) return p; let G = p.q.hips || Q1, c 
 if (typeof groundPlane === 'function') { const GP = groundPlane; groundPlane = function (c, n, ...a) { GP(c, n, ...a); if (n === 'ground' && c[0] > 1500) GP([c[0] - 4438, ...c.slice(1)], n, ...a); }; }
 const steps3 = (n, t0 = 0) => ['L', 'R'].flatMap(s => CLIPS7[n].plants[s].map(([a]) => [t0 + a / 30, s])).filter(q => q[0] > .05).sort((a, b) => a[0] - b[0]);
 const vlerp3 = (a, b, u) => a.map((x, i) => lerp(x, b[i], u));
+
+/* blur everything drawn so far, once, at a quarter of the size: the same softness as filtering every call, at a fraction of the time */
+const SOFT_ = document.createElement('canvas'); function soften(px) { const w = Math.round(cv.width / 4), h = Math.round(cv.height / 4); if (SOFT_.width !== w || SOFT_.height !== h) { SOFT_.width = w; SOFT_.height = h; } const g = SOFT_.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.filter = 'none'; g.imageSmoothingQuality = 'high'; g.drawImage(cv, 0, 0, w, h); g.filter = `blur(${px * SC / 4}px)`; g.drawImage(cv, 0, 0, w, h); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(SOFT_, 0, 0, cv.width, cv.height); ctx.restore(); }

@@ -5,6 +5,15 @@ Everything is a pure function of time: the same second always draws the same fra
 | System | Where | In one line |
 |---|---|---|
 | Character rig, poses, hands, faces, costumes, walk and run | `characters/<name>/` | See that character's sheet |
+| **V3 character engine** | `engine/stage/rig3.js motion3.js toon3.js kit3.js` + `characters/<name>/v07/` | One solid body, joint limits, real motion or keyed acting, drawn flat in ink. Start from `hero(pose, state)`. Guide: `characters/conan/v07/GUIDE.md` |
+| Motion baker | `engine/motion/mocap.py` + a `takes.json` | Name takes and seconds; it blends them, plants the feet and fits them to the body |
+| Costumes for V3 | `characters/conan/v07/costume_suit.py` | A list of formulas over the same skeleton |
+| One body, many people | `s.recolor = { jump: '#D9A02A' }` in `hero` | Recolours clothes, hair and skin |
+| Motion gates | `engine/qa/gates3.mjs` | Joints, wrists, handedness, separation, foot sliding, jitter, on every frame |
+| Hair and cap gate | `engine/qa/cap3.mjs` | 584 head poses and faces; fails if any hair shows through |
+| Window glass that reflects | `engine/blender/glass.py` | Mask plate for reflections that slide as the camera moves |
+| Fast renderer | `engine/stage/render3.mjs` | Several browsers at once, 30 fps |
+| Soft background | `soften(px)` in `kit3.js` | One cheap blur of everything drawn so far |
 | Lit sets | `engine/blender/plate.py` + a production's `sets/*.py` | Describe boxes, tubes and signs; get an inked, lit WebP with transparency in one to two minutes |
 | Street camera | `depth(c, d, fn)`, `groundPlane` in `engine/stage/world.js` | One pinhole camera `c = [x, y, zoom, shake]`; parallax comes free from distance `d` |
 | Light | `castShadow contact lit GRADE.morning GRADE.frozen` | Contact and cast shadows, rim light, whole-frame mood |

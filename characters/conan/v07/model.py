@@ -43,14 +43,15 @@ SG = lambda P: np.where(P[..., :1] < 0, np.array([-1, 1, 1.]), 1.)
 mir = lambda P: P * np.array([-1, 1, 1.])
 # ---------- parts ----------
 T_ROWS = smooth_rows([(204, 40.5, 28, -31), (214, 41.5, 29, -32), (220, 45.5, 32.5, -35), (230, 46, 33, -36), (250, 43.5, 31.5, -35), (275, 42.5, 30, -36), (300, 45, 27.5, -37.5), (316, 47, 21.5, -35), (327, 41, 14.5, -30), (335, 32, 10, -25), (343, 21, 6, -19)])
+def neckline(P): return np.hypot(P[..., 0] / 20.6, (P[..., 2] + 3) / 19), 335 - np.where(P[..., 2] > -3, .5, .2) * (P[..., 2] + 3) - P[..., 1]   # round the neck, and how far below its plane: a low crew neck, as on the V05 sheet
 def torso(P):
-    d = loft(P, T_ROWS, 2.35); x = np.abs(P[..., 0]); top = P[..., 1] - (341 - .5 * np.maximum(0, x - 18) - .006 * np.maximum(0, x - 24) ** 2); d = smax(d, top * .85, 9); return smax(d, 208.5 - P[..., 1], 3)
+    d = loft(P, T_ROWS, 2.35); x = np.abs(P[..., 0]); top = P[..., 1] - (341 - .5 * np.maximum(0, x - 18) - .006 * np.maximum(0, x - 24) ** 2); d = smax(d, top * .85, 9); Q = np.stack([x, P[..., 1], P[..., 2]], -1); d = smin(d, cone(Q, (15, 325, -7), (44, 312, -6), 9.5, 13), 9); r, y = neckline(P); d = smax(d, -np.maximum((r - 1.1) * 18.5, y + 1.5), 1.2); return smax(d, 208.5 - P[..., 1], 3)
 def along(P): d1 = EL - SH; L = 116.; t = (P - SH) @ AX; return t, np.linalg.norm(P - SH - np.clip(t, 0, L)[..., None] * AX, axis=-1)
-def sleeve(P): t, r = along(P); R = np.interp(t, [-6, 10, 38, 60, 78, 92, 100, 104], [17, 17.4, 16.4, 16, 16, 17.2, 15.5, 12]); d = r - R; return smax(d, t - 102, 5)
+def sleeve(P): t, r = along(P); R = np.interp(t, [-6, 10, 38, 60, 78, 92, 100, 104], [13.6, 15.6, 16.2, 16, 16, 17.4, 15.5, 12]); d = r - R; return smax(d, t - 102, 5)
 def jumper(P): return smin(torso(P), sleeve(P * SG(P)), 9)
 def cuff(P): t, r = along(P); return smax(r - np.interp(t, [96, 102, 117], [12.4, 12.9, 12.0]), np.maximum(98 - t, t - 117), 2.4)
 def hem(P): return smax(loft(P, [(196, 42.4, 30.6, -33), (208, 43.2, 31, -33.6), (216, 43.4, 31, -33.6)], 2.35), np.maximum(200 - P[..., 1], P[..., 1] - 213), 3)
-def collar(P): y = 337.5 - .27 * (P[..., 2] + 3) - P[..., 1]; r = np.hypot(P[..., 0] / 20.4, (P[..., 2] + 3) / 17.8); return np.hypot((r - 1) * 18.5, y * .82) - 4.1
+def collar(P): r, y = neckline(P); return np.hypot((r - 1.08) * 18.5, y * .8) - 2.6
 def pelvis(P): return smax(loft(P, [(160, 42, 24, -33), (182, 44, 27, -34), (200, 42.5, 28.5, -31.5), (212, 40, 27, -30)], 2.3), P[..., 1] - 208, 3)
 KN, AN, HP = J['kneL'][1], J['footL'][1], J['legL'][1]
 def legd(P):
@@ -76,15 +77,15 @@ def headd(P, ears=True):
     Q = np.stack([x, P[..., 1], P[..., 2]], -1); c, s = np.cos(.42), np.sin(.42); q = Q - V(29.6, 379.6, -6.4); q = np.stack([q[..., 0] * c + q[..., 2] * s, q[..., 1], -q[..., 0] * s + q[..., 2] * c], -1); ear = ell(q, (0, 0, 0), (3.5, 10.6, 8.2)); ear = smax(ear, -ell(q, (4.4, .6, .6), (3.2, 7.2, 5)), 1.4); return smin(d, ear, 1.6)
 def neck(P): return smax(cone(P, (0, 322, -6), (0, 366, -1), 15.2, 13.4), P[..., 1] - 368, 2)
 # cap: crown shell cut by a tilted rim, plus a curved brim. RIM is shared with the hair and the shader
-RIM = (394.5, .43); CR = ((0, 399, -.5), (33, 39.6, 35))
-def rim_y(P): return RIM[0] + RIM[1] * P[..., 2] - .0035 * P[..., 0] ** 2
+RIM = (397.5, .36); CR = ((0, 399, -.5), (33, 39.6, 35))
+def rim_y(P): return RIM[0] + RIM[1] * P[..., 2] - .002 * P[..., 0] ** 2
 def crown(P): d = ell(P, *CR); inner = ell(P, CR[0], [r - 2.6 for r in CR[1]]); return smax(smax(d, (rim_y(P) - P[..., 1]) * .92, 1.6), -inner, 1)
 def brim(P):
     x, y, z = P[..., 0], P[..., 1], P[..., 2]; y0 = 415.8 + .03 * (z - 31) - .0098 * x * x - .0016 * np.maximum(0, z - 30) ** 2; plan = (np.hypot(x / 30.5, (z - 22) / 33.5) - 1) * 27; d = smax(np.abs(y - y0) * .95 - 1.7, plan, 2.2); return smax(d, -(ell(P, CR[0], [r - 1.4 for r in CR[1]])), 1)
 def button(P): return ell(P, (0, 438.4, -1.5), (4.2, 1.9, 4.2))
 def tuft(P, a, b, c, r):                                          # a lock of hair: fat root, bent middle, sharp end
     a, b, c = V(*a), V(*b), V(*c); q = [(1 - t) ** 2 * a + 2 * t * (1 - t) * ((a + b) / 2 + c * 2) + t * t * b for t in (0, .3, .6, .82, 1)]; return bend(P, q, (r, r * .92, r * .66, r * .36, .3))
-LOW = [((27, 394, -6), (41.5, 401.5, -9), (3, -3, 0), 6.4), ((28, 390, -13), (39.5, 385, -20), (3, -1, -1), 7), ((24, 383, -20), (33, 370, -28), (3, 0, -2), 7.6), ((14, 380, -26), (20, 358, -33), (2, 0, -4), 8.4), ((5, 378, -28), (5, 355, -31), (0, 0, -4), 8.4), ((-4, 376, -27), (-9, 357, -30), (0, 0, -3), 7.6), ((26, 404, 9), (26.2, 377, 8.6), (1, 0, .8), 5.6), ((26.4, 402, 1), (28, 387, 1), (1, 0, 0), 6)]
+LOW = [((26.5, 390, -5), (39.5, 394, -10), (1.5, -3, 0), 4.6), ((26, 386, -13), (33, 386, -22), (2, -1, -1), 5), ((23, 381, -19), (23, 371, -31), (1.5, -1, -2), 6.2), ((13, 377, -21), (15, 361, -22), (.6, 0, -2), 7), ((5, 375, -23), (5, 357.5, -25), (0, 0, -3), 7.6), ((-4, 374, -22), (-9, 359.5, -26), (0, 0, -2), 7), ((26, 404, 9), (26.2, 379, 8.6), (1, 0, .8), 5.4), ((26.4, 402, 1), (28, 389, 1), (1, 0, 0), 6)]
 def hair_low(P):
     x = np.abs(P[..., 0]); Q = np.stack([x, P[..., 1], P[..., 2]], -1); y, z = P[..., 1], P[..., 2]; sh = loft(P, HEAD, 2.25) - 3.6; line = np.interp(z, [-40, -22, -12, -2, 7, 12, 30, 36], [360, 366, 378, 388, 389, 398, 407, 409]); sh = smax(sh, (line - y) * .8, 3)
     for k, (a, b, c, r) in enumerate(LOW): sh = smin(sh, tuft(Q if k != 5 else P, a, b, c, r), 3.4)
