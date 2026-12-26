@@ -52,13 +52,13 @@ Source for each scene: `v4/film/NN_*.js`. Labels in capitals are on screen.
 |---|---|---|---|---|---|---|
 | 24.85 | *But hey, at least you can still breathe.* | Hand on heart. Big breath in. It stops | | (PRETEND THE LIGHTS ARE ON) | Slow push | Clarinet, inhale, *bonk* |
 | 27.05 | *Oh.* ... *Wait.* | Puffed cheeks. One finger up. Covers his mouth | Air is made of things. The molecules appear | | Closer each word | Almost nothing |
-| 28.95 | *If the air molecules around you can't move...* | Two Conans. The right one tries to pull a molecule in by hand | DIAPHRAGM PULLS DOWN in both. Lungs only fill if air can move in | An unimpressed oxygen molecule blocks the way | Split chest view | Breathing left, thuds right |
+| 28.95 | *If the air molecules around you can't move...* | Two Conans. The right one tries to suck air in through a straw | DIAPHRAGM PULLS DOWN in both. Lungs only fill if air can move in | An unimpressed oxygen molecule sits on the end of it | Split chest view | Breathing left, thuds right |
 
 ## 6. The wall, 32.85 to 41.1
 
 | Time | Narrator | Conan does | Audience learns | Joke | Camera | Sound |
 |---|---|---|---|---|---|---|
-| 33.0 | *And walking?* | Cracks his knuckles, thumbs up, crouches, runs | | He has a plan | Tracks him | Plucks speed up |
+| 33.0 | *And walking?* | Cracks his knuckles, thumbs up, crouches, runs | | He has a plan. He sprints past a cyclist frozen in mid-fall | Tracks him | Plucks speed up |
 | 34.9 | *Good luck pushing through air...* | Hits it. Face flattens, cap pops up, feet keep going | HYPOTHETICAL: AIR THAT CANNOT MOVE. Molecules form a wall | | Small shake | Slap, boom, tiny bells |
 | 35.8 | *...that refuses to get out of your way.* | Slides down the air, cheek first | | Seen from the wall's side | Behind the glass | Skin on glass |
 | 37.3 | | Peels off. Pats his head: no cap. **It is still stuck to the air.** Picks it, puts it on | | | Medium | Pop, pat, pluck |
@@ -73,7 +73,7 @@ Source for each scene: `v4/film/NN_*.js`. Labels in capitals are on screen.
 | 42.5 | *Travel fast enough through space...* | Presses it. Regrets it | 99.5% OF THE SPEED OF LIGHT | OH, YOU PRESSED IT | Shake, stars streak | Launch |
 | 43.95 | *...you can actually age more slowly than people back on Earth.* | Rides the moving clock, waving | **Why:** a tick is one trip of light between mirrors. SAME LIGHT SPEED + LONGER PATH = SLOWER CLOCK | Tick counters race | Two clocks stacked | High ticks against low ticks |
 | 47.15 | *You could experience a single year.* | Party hat over the helmet. Blows out a candle. Fogs the visor | ON THE SHIP: 1 YEAR. The flame is a blue ball, as flames are in free fall | | Floating | Fanfare, puff, squeak |
-| 49.4 | *While ten years pass back home.* | (absent) | SHIP: 1 YEAR beside HOME: 10 YEARS | His room ages. Plant grows, skyline fills, ROBOT climbs to 48,212 | Slow push on the room | Clockwork, rising scale |
+| 49.4 | *While ten years pass back home.* | (absent) | SHIP: 1 YEAR beside HOME: 10 YEARS | Guitar, amp, robotics bench, telescope. The room ages, the plant grows, ROBOT climbs to 48,212 | Pans from the workbench to the window | Clockwork, rising scale |
 
 ## 8. Home, 51.5 to 60.0
 
