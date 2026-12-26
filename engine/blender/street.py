@@ -132,7 +132,7 @@ def sign(txt,side,y,z,mat,size=.55,depth=.03):
 def bus(S,name='bus'):
     """double-decker, front towards -y, origin at front-bottom centre"""
     g=Geo(); W=1.25; Ln=10.8; H=4.35
-    body=pbr('busbody',(.16,.012,.02),.18,Coat_Weight=1.); cream=pbr('buscream',(.55,.47,.34),.25); gl=pbr('busglass',(.01,.012,.016),.03)
+    body=pbr('busbody',(.16,.012,.02),.18,Coat_Weight=1.); cream=pbr('buscream',(.20,.23,.27),.35); gl=pbr('busglass',(.01,.012,.016),.03)
     inn=S._emit('busin',(1,.86,.6),1.7,4000,False); hd=S._emit('bushead',(1,.93,.8),60,4000,False); ds=S._emit('busdest',(1,.55,.08),9,4000,False)
     g.box(-W,W,0,Ln,.32,1.15,0); g.box(-W,W,.0,Ln,2.12,2.75,1); g.box(-W,W,0,Ln,3.85,H,0)
     for x in(-W,W):

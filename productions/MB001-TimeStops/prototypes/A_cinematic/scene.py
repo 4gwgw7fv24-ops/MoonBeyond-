@@ -41,6 +41,7 @@ for i,(sx,c,(x,y),_,rz,ph) in enumerate(extras):
     h=hu.build(f'ex{i}',sx,coat=c,coat_len=.6 if sx=='male' else 1,pose=W(ph)); h['arm'].location=(x,y,.13 if abs(x)>5 else 0); h['arm'].rotation_euler=(0,0,rz)
 you=hu.build('you','male',coat=(.86,.30,.012),legs=(.02,.022,.03),hood=True,shiny=.8,puff=1.1,coat_len=.82,skin=(.0015,.0015,.002)); Y0=26.
 glowL=bpy.data.lights.new('you','AREA'); glowL.size=1.6; glowL.color=(1,.66,.32); gO=st.link(bpy.data.objects.new('you',glowL)); gO.visible_glossy=False
+rimL=bpy.data.lights.new('manrim','AREA'); rimL.size=1.2; rimL.color=(.62,.80,1); rO=st.link(bpy.data.objects.new('manrim',rimL)); rO.visible_glossy=False; rO.location=(-2.6,8.6,3.6); rO.rotation_euler=(Vector((-.55,11,1.2))-rO.location).to_track_quat('-Z','Y').to_euler()
 def umbrella(at,tilt,r=.60):
     g=st.Geo(); n=8; m=4; P=lambda i,j:(r*(j/m)*math.cos(math.tau*i/n)*(1-.0*j),r*(j/m)*math.sin(math.tau*i/n),.30*(1-(j/m)**2)+(.0 if i%1==0 else 0))
     N=48; vs=[];fs=[]
@@ -71,7 +72,7 @@ bpy.context.view_layer.update(); toe=man['arm'].matrix_world@man['arm'].pose.bon
 CR=[];DD=[]
 for (x,y,r,h,sd) in((toe.x,toe.y,.20,.34,5),(1.55,-2.75,.26,.30,8),(3.6,-2.6,.24,.34,9)): o,D=crown(x,y,r,h,sd); CR.append(o); DD+=D
 # --- camera (one take)
-KEY=[(0,(1.75,-7.6,.50),(1.35,20,4.0)),(TF,(1.86,-6.15,.78),(1.75,20,3.1)),(TF+.5,(1.82,-6.0,.86),(1.65,16,2.9)),(3.75,(.30,-4.4,1.12),(.1,8,2.3)),(4.5,(-.12,-2.3,1.36),(-.5,8,1.9)),(5.5,(-.42,2.55,1.60),(-.75,10,1.62)),(6.6,(-.70,6.3,1.42),(-.45,12,1.35)),(7.7,(.62,9.7,1.32),(.2,20,1.6)),(8.7,(.42,15.2,1.12),(.05,26,1.9)),(10.0,(.12,20.0,.82),(0,27,2.35)),(11.4,(0,21.3,.62),(0,27,2.65)),(13.6,(0,21.75,.60),(0,27,2.75))]
+KEY=[(0,(1.75,-7.6,.50),(1.35,20,4.0)),(TF,(1.86,-6.15,.78),(1.75,20,3.1)),(TF+.5,(1.82,-6.0,.86),(1.65,16,2.9)),(3.5,(.40,-4.72,1.12),(.2,8,2.35)),(4.25,(.29,-4.44,1.16),(.05,8,2.3)),(4.8,(-.14,-2.0,1.38),(-.55,9,1.85)),(5.5,(-.42,2.55,1.60),(-.75,10,1.62)),(6.6,(-.70,6.3,1.42),(-.45,12,1.35)),(7.7,(.62,9.7,1.32),(.2,20,1.6)),(8.7,(.42,15.2,1.12),(.05,26,1.5)),(10.0,(.12,20.0,.82),(0,27,1.62)),(11.4,(0,21.3,.62),(0,27,1.55)),(13.6,(0,21.75,.60),(0,27,1.6))]
 def spline(t,c):
     K=[k[0] for k in KEY]; P=[k[c] for k in KEY]; i=max(0,min(len(K)-2,sum(k<=t for k in K)-1)); h=K[i+1]-K[i]; u=min(1,max(0,(t-K[i])/h)); r=[]
     def tan(j,d):
@@ -84,7 +85,7 @@ cd=bpy.data.cameras.new('cam'); cam=st.link(bpy.data.objects.new('cam',cd)); sc.
 def camera(t):
     p=spline(t,1); L=spline(t,2); shake=.012*math.exp(-max(0,t-TF)*7)*(t>=TF)+.0035*(t<TF)
     p+=Vector((math.sin(t*61),math.sin(t*47+1),math.sin(t*53+2)))*shake; q=(L-p).to_track_quat('-Z','Y'); roll=.03*math.sin((t-TF)*.9)*seg(t,TF,TF+1)*(1-seg(t,9,10.5)); return p,Quaternion(q@Vector((0,0,-1)),roll)@q
-FOC=[(0,7),(TF,2.0),(3.1,1.9),(3.55,.62),(4.15,.56),(4.55,5.2),(5.3,2.3),(6.3,4.6),(7.6,7),(8.7,10.5),(10,6),(11.4,4.7),(13.6,4.3)]
+FOC=[(0,7),(TF,2.0),(3.1,1.9),(3.45,.52),(4.2,.27),(4.6,4.2),(5.3,2.3),(6.3,4.6),(7.6,7),(8.7,10.5),(10,6),(11.4,4.7),(13.6,4.3)]
 foc=lambda t:float(np.interp(t,*zip(*FOC)))
 # --- rain
 R=np.concatenate([np.stack([rng.uniform(-8,8,6500),rng.uniform(-7,48,6500),rng.uniform(0,7.5,6500)],1),np.stack([rng.uniform(-2.6,2.6,5200),rng.uniform(-6,27,5200),rng.uniform(.2,3.4,5200)],1)])
@@ -92,7 +93,7 @@ path=np.array([camera(t)[0][:] for t in np.arange(TF,13.6,.05)])
 d=np.min(np.linalg.norm(R[:,None]-path[None],axis=2),1); body=(np.hypot(R[:,0],R[:,1]-Y0)<.55)&(R[:,2]<2.0); R=R[(d>.36)&~body]; 
 um=np.hypot(R[:,0]-hb.x,R[:,1]-hb.y)<.62; R=R[~(um&(R[:,2]<hb.z+.95))]
 hero_d=[]
-for t,sx,dz,dd,r in((3.60,-.015,.085,.62,.034),(3.66,.135,.23,.70,.022),(3.62,-.15,-.07,.74,.026),(3.7,.17,-.12,.8,.019),(3.7,-.19,.2,.95,.02),(4.6,.24,-.05,.7,.018),(5.0,-.12,.25,.85,.012),(6.1,.2,.2,.8,.014),(6.9,-.22,.05,.75,.016),(7.4,.16,-.12,.7,.012),(8.0,-.15,.2,.85,.015),(8.5,.2,.1,.8,.013),(9.3,-.2,-.1,.9,.014),(10.4,.21,.16,.95,.012)):
+for t,sx,dz,dd,r in((3.50,.035,.055,.40,.052),(3.5,-.13,.19,.56,.026),(3.5,-.125,-.03,.62,.021),(3.5,.20,-.075,.66,.022),(3.5,.13,.30,.74,.030),(3.5,-.05,.33,.95,.026),(4.6,.24,-.05,.7,.018),(5.0,-.12,.25,.85,.012),(6.1,.2,.2,.8,.014),(6.9,-.22,.05,.75,.016),(7.4,.16,-.12,.7,.012),(8.0,-.15,.2,.85,.015),(8.5,.2,.1,.8,.013),(9.3,-.2,-.1,.9,.014),(10.4,.21,.16,.95,.012)):
     p,q=camera(t+.35); hero_d.append((*(p+q@Vector((sx,dz,-dd))),r))
 cls=rng.integers(0,4,len(R)); RAD=(.008,.011,.014,.0185)
 def inst(name,me):
@@ -164,6 +165,7 @@ for f in FR:
     for l,e,yy in HL: g,m,c=F(max(yy,-3)); l.energy=e*g; l.color=[x*(1-m)+z*m for x,z in zip((1,.94,.84),c)]
     for s,e in CE: s.default_value=e*F(2)[0]
     dk=seg(t,TD0,TD1); last=1-seg(t,12.50,12.78); fz=seg(t,TF,TF+.4)
+    rimL.energy=95*fz*(1-seg(t,8,9))
     glowL.energy=(44*seg(t,6.2,8))*last*(1+.6*dk); gO.location=(-1.7,y+.35,2.7); gO.rotation_euler=(Vector((0,y,1.2))-gO.location).to_track_quat('-Z','Y').to_euler()
     BG.inputs[0].default_value=(lerp(.055,.028,fz),lerp(.050,.048,fz),lerp(.062,.10,fz),1); BG.inputs[1].default_value=.55*(1-seg(t,TD0+.2,TD1+.05))
     sc.render.filepath=f'{a.out}/f{f:04d}'+('.png' if a.png else '.exr'); bpy.ops.render.render(write_still=True); print('FRAME',f,round(_t.time()-_t0,1),flush=True)
