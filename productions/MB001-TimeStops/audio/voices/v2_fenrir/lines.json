@@ -1,0 +1,127 @@
+{
+ "duration": 15.0,
+ "note": "Playful friend, sharing something ridiculous. Quick on the perks, deadpan on the catch.",
+ "lines": [
+  {
+   "t": 0.22,
+   "gap": 0,
+   "len": 1.45,
+   "max": 1.6,
+   "text": "What if you could stop time?",
+   "say": [
+    "What if, you could stop time?",
+    "What if you could stop time?",
+    "What if you could *stop* time?"
+   ],
+   "lift": 0.3,
+   "take": "What if, you could stop time?",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 1.527
+  },
+  {
+   "t": 3.15,
+   "gap": 0.45,
+   "len": 1.0,
+   "max": 1.3,
+   "text": "Unlimited sleep.",
+   "say": [
+    "Unlimited sleep.",
+    "Unlimited sleep!",
+    "Unlimited... sleep."
+   ],
+   "lift": 0.5,
+   "take": "Unlimited sleep.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 4.127
+  },
+  {
+   "t": 4.35,
+   "gap": 0.22,
+   "len": 0.85,
+   "max": 1.1,
+   "text": "No deadlines.",
+   "say": [
+    "No deadlines.",
+    "No deadlines!"
+   ],
+   "lift": 0.5,
+   "take": "No deadlines.",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 5.182
+  },
+  {
+   "t": 5.55,
+   "gap": 0.28,
+   "len": 2.35,
+   "max": 2.75,
+   "text": "And technically... you'd never be late again.",
+   "say": [
+    "And technically... you'd never be late again!",
+    "And technically, you'd never be late again.",
+    "And technically: you'd never be late again."
+   ],
+   "pause": 0.5,
+   "lift": 0.3,
+   "take": "And technically... you'd never be late again!",
+   "tried": 3,
+   "spread": 12.0,
+   "end": 7.799
+  },
+  {
+   "t": 9.15,
+   "gap": 0.3,
+   "len": 1.25,
+   "max": 1.5,
+   "text": "Sounds incredible, right?",
+   "say": [
+    "Sounds incredible, right?",
+    "Sounds *incredible*, right?",
+    "Sounds incredible! Right?"
+   ],
+   "lift": 0.7,
+   "take": "Sounds incredible, right?",
+   "tried": 3,
+   "spread": 11.2,
+   "end": 10.322
+  },
+  {
+   "t": 10.75,
+   "gap": 0.42,
+   "len": 1.6,
+   "max": 1.9,
+   "text": "Well, there's one tiny problem.",
+   "say": [
+    "Well, there's one, tiny problem.",
+    "Well, there's one tiny problem.",
+    "Well... there's one tiny problem."
+   ],
+   "pace": 0.95,
+   "pause": 0.4,
+   "take": "Well, there's one, tiny problem.",
+   "tried": 3,
+   "spread": 10.9,
+   "end": 12.319
+  },
+  {
+   "t": 13.0,
+   "gap": 0.6,
+   "len": 0.75,
+   "max": 1.0,
+   "text": "Physics.",
+   "say": [
+    "Physics.",
+    "Physics!"
+   ],
+   "pace": 0.88,
+   "lift": -0.8,
+   "take": "Physics.",
+   "tried": 3,
+   "spread": 3.9,
+   "end": 13.67
+  }
+ ],
+ "voice": "am_fenrir"
+}
