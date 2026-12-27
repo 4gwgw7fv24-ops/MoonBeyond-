@@ -1,0 +1,270 @@
+{
+ "voice": "am_fenrir",
+ "duration": 126.7,
+ "lines": [
+  {
+   "t": 0.12,
+   "end": 1.569,
+   "text": "What if you could stop time?",
+   "th": "s1"
+  },
+  {
+   "t": 2.2,
+   "end": 3.58,
+   "text": "Unlimited sleep.",
+   "th": "s1"
+  },
+  {
+   "t": 3.56,
+   "end": 4.82,
+   "text": "No deadlines.",
+   "th": "s1"
+  },
+  {
+   "t": 4.8,
+   "end": 6.34,
+   "text": "Just one tiny problem.",
+   "th": "s1"
+  },
+  {
+   "t": 6.32,
+   "end": 8.466,
+   "text": "If everything stopped, so would your brain.",
+   "th": "s1"
+  },
+  {
+   "t": 8.989,
+   "end": 11.188,
+   "text": "So let's pretend you're the exception.",
+   "th": "s1"
+  },
+  {
+   "t": 11.684,
+   "end": 12.874,
+   "text": "First, you're blind.",
+   "th": "s2"
+  },
+  {
+   "t": 12.855,
+   "end": 17.557,
+   "text": "You see because tiny packets of light, called photons, bounce off objects and into your eyes.",
+   "th": "s2"
+  },
+  {
+   "t": 17.735,
+   "end": 22.065,
+   "text": "Your retina turns that light into electrical signals, and your brain builds the picture.",
+   "th": "s2"
+  },
+  {
+   "t": 22.294,
+   "end": 23.764,
+   "text": "No photons, no picture.",
+   "th": "s2"
+  },
+  {
+   "t": 24.44,
+   "end": 26.202,
+   "text": "It's also incredibly quiet.",
+   "th": "s3"
+  },
+  {
+   "t": 26.6,
+   "end": 30.199,
+   "text": "Sound travels through air as molecules pass vibrations along.",
+   "th": "s3"
+  },
+  {
+   "t": 30.28,
+   "end": 32.791,
+   "text": "If the air can't move, neither can the sound.",
+   "th": "s3"
+  },
+  {
+   "t": 34.87,
+   "end": 36.78,
+   "text": "Still, at least you can breathe.",
+   "th": "s4"
+  },
+  {
+   "t": 36.76,
+   "end": 38.243,
+   "text": "Actually, that's a problem too.",
+   "th": "s4"
+  },
+  {
+   "t": 38.44,
+   "end": 43.267,
+   "text": "Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside.",
+   "th": "s4"
+  },
+  {
+   "t": 43.56,
+   "end": 44.619,
+   "text": "Air flows in.",
+   "th": "s4"
+  },
+  {
+   "t": 44.975,
+   "end": 47.115,
+   "text": "Unless the air itself can't move.",
+   "th": "s4"
+  },
+  {
+   "t": 48.536,
+   "end": 49.672,
+   "text": "And walking?",
+   "th": "s5"
+  },
+  {
+   "t": 52.647,
+   "end": 54.773,
+   "text": "You just ran into the atmosphere.",
+   "th": "s5"
+  },
+  {
+   "t": 59.029,
+   "end": 59.589,
+   "text": "Okay.",
+   "th": "s6"
+  },
+  {
+   "t": 59.569,
+   "end": 61.899,
+   "text": "That part was made up.",
+   "th": "s6"
+  },
+  {
+   "t": 61.879,
+   "end": 62.662,
+   "text": "This part isn't.",
+   "th": "s6"
+  },
+  {
+   "t": 62.919,
+   "end": 65.785,
+   "text": "You can make less time pass for you than for everyone else.",
+   "th": "s6"
+  },
+  {
+   "t": 66.299,
+   "end": 69.832,
+   "text": "Imagine a clock that ticks every time light bounces between two mirrors.",
+   "th": "s7"
+  },
+  {
+   "t": 70.039,
+   "end": 71.972,
+   "text": "On your ship, the light goes straight up and down.",
+   "th": "s7"
+  },
+  {
+   "t": 72.339,
+   "end": 76.769,
+   "text": "But from Earth, your ship is moving, so the light takes a longer, diagonal path.",
+   "th": "s7"
+  },
+  {
+   "t": 76.749,
+   "end": 79.089,
+   "text": "And everyone measures the same speed of light.",
+   "th": "s7"
+  },
+  {
+   "t": 79.069,
+   "end": 80.689,
+   "text": "Longer path, longer tick.",
+   "th": "s7"
+  },
+  {
+   "t": 80.669,
+   "end": 81.735,
+   "text": "That's time dilation.",
+   "th": "s7"
+  },
+  {
+   "t": 82.63,
+   "end": 83.83,
+   "text": "But on board?",
+   "th": "s7"
+  },
+  {
+   "t": 83.81,
+   "end": 85.132,
+   "text": "Everything feels normal.",
+   "th": "s7"
+  },
+  {
+   "t": 85.755,
+   "end": 89.595,
+   "text": "In 1971, scientists flew atomic clocks around the world.",
+   "th": "s8"
+  },
+  {
+   "t": 89.575,
+   "end": 93.595,
+   "text": "They came back disagreeing with the clocks at home, by billionths of a second.",
+   "th": "s8"
+  },
+  {
+   "t": 93.575,
+   "end": 95.411,
+   "text": "Just as Einstein's theories predicted.",
+   "th": "s8"
+  },
+  {
+   "t": 95.966,
+   "end": 97.528,
+   "text": "Gravity affects time too.",
+   "th": "s9"
+  },
+  {
+   "t": 97.706,
+   "end": 101.339,
+   "text": "When you're standing, time passes slightly faster at your head than at your feet.",
+   "th": "s9"
+  },
+  {
+   "t": 101.706,
+   "end": 106.586,
+   "text": "Scientists have measured it over just thirty-three centimetres.",
+   "th": "s9"
+  },
+  {
+   "t": 106.566,
+   "end": 107.239,
+   "text": "Nice try.",
+   "th": "s9"
+  },
+  {
+   "t": 107.774,
+   "end": 112.055,
+   "text": "So take a one-year round trip at ninety-nine point five percent of light speed.",
+   "th": "s10"
+  },
+  {
+   "t": 112.494,
+   "end": 114.253,
+   "text": "Back on Earth, it's been ten.",
+   "th": "s10"
+  },
+  {
+   "t": 117.963,
+   "end": 120.283,
+   "text": "So, can you stop time?",
+   "th": "s10"
+  },
+  {
+   "t": 120.263,
+   "end": 120.871,
+   "text": "No.",
+   "th": "s10"
+  },
+  {
+   "t": 121.514,
+   "end": 124.479,
+   "text": "But you can take a shortcut into the future.",
+   "th": "s10"
+  }
+ ]
+}

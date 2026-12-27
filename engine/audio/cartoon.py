@@ -40,7 +40,7 @@ def shaker(): t = tm(.07); return nrm(f(noise(len(t)), 5500, 14000) * np.sin(np.
 # --- mixer
 BUSES = ('music', 'ambience', 'foley', 'movement', 'impacts', 'transitions', 'science', 'sfx')   # 'sfx' is the old catch-all; new cue sheets name a bus, and narration is the eighth stem (mix.py)
 class Mix:
-    def __init__(s, d): s.d = d; s.N = int(d * SR); s.B = {k: [np.zeros((s.N + 6 * SR, 2)), np.zeros((s.N + 6 * SR, 2))] for k in BUSES}
+    def __init__(s, d): s.d = d; s.mute = []; s.N = int(d * SR); s.B = {k: [np.zeros((s.N + 6 * SR, 2)), np.zeros((s.N + 6 * SR, 2))] for k in BUSES}
     def put(s, x, t, g=-14, pan=0., rev=.12, bus='sfx'):
         a = np.stack([x * np.cos((pan + 1) * np.pi / 4), x * np.sin((pan + 1) * np.pi / 4)], 1) if x.ndim == 1 else x; i = int(round(t * SR))
         if i < 0: a, i = a[-i:], 0
@@ -59,9 +59,11 @@ class Mix:
             t = tm(L / SR); a, b = slow[0] - t0, slow[1] - t0; r = np.interp(t, [0, a, b, b + .01], [1, 1, .22, 0]); q = np.cumsum(r) / SR; amp = np.interp(t, [0, a + (b - a) * .55, b], [1, 1, 0]); x = np.stack([np.interp(q * SR, np.arange(len(x)), x[:, c]) for c in (0, 1)], 1) * amp[:, None]
         else: x = x[:L]; t = tm(L / SR); x *= np.clip((t1 - t0 - t[:len(x)]) / .06, 0, 1)[:, None]
         s.put(x, t0, g, rev=.14, bus='music')
+    def cut(s, x, t0, t1, a=.06, b=.04):                  # true silence from t0 to t1, reverb tails included. Set M.mute = [(t0, t1), ...]
+        i, j, n, m = int(t0 * SR), int(t1 * SR), int(a * SR), int(b * SR); x[max(0, i - n):i] *= np.linspace(1, 0, n)[-len(x[max(0, i - n):i]):, None]; x[i:j] = 0; x[j:j + m] *= np.linspace(0, 1, m)[:len(x[j:j + m]), None]
     def save(s, out):
         os.makedirs(out, exist_ok=True); t = tm(1.5); ir = np.stack([f(noise(len(t)), 250, 6500) * np.exp(-t * 4.6) for _ in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0))
         for k, (dry, w) in s.B.items():
             if not np.abs(dry).max() > 0: os.path.exists(f'{out}/{k}.wav') and os.remove(f'{out}/{k}.wav'); continue
-            x = dry[:s.N] + np.stack([fftconvolve(w[:s.N, c], ir[:, c])[:s.N] for c in (0, 1)], 1); e = int(.05 * SR); x[-e:] *= np.linspace(1, 0, e)[:, None]; sf.write(f'{out}/{k}.wav', x, SR, subtype='PCM_24'); print(f'  {k:11s} peak {20 * np.log10(np.abs(x).max() + 1e-9):6.1f} dB')
+            x = dry[:s.N] + np.stack([fftconvolve(w[:s.N, c], ir[:, c])[:s.N] for c in (0, 1)], 1); [s.cut(x, *q) for q in s.mute]; e = int(.05 * SR); x[-e:] *= np.linspace(1, 0, e)[:, None]; sf.write(f'{out}/{k}.wav', x, SR, subtype='PCM_24'); print(f'  {k:11s} peak {20 * np.log10(np.abs(x).max() + 1e-9):6.1f} dB')
 if __name__ == '__main__': g = dict(globals()); exec(compile(open(sys.argv[1]).read(), sys.argv[1], 'exec'), g); g['M'].save(sys.argv[2])

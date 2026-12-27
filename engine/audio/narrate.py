@@ -50,7 +50,8 @@ def eq(x, f, g, q): A = 10 ** (g / 40); w = 2 * np.pi * f / FS; al = np.sin(w) /
 def finish(m):   # gentle: a little warmth, a little air, slow 1.5:1 levelling. No limiting, no squeezing of single words
     m = signal.sosfilt(signal.butter(2, 65, 'hp', fs=FS, output='sos'), m); m = eq(eq(eq(m, 150, 1.2, .8), 420, -1.2, 1), 5200, 1.6, .7); e = np.sqrt(signal.sosfiltfilt(signal.butter(1, 2.5, fs=FS, output='sos'), m ** 2).clip(1e-9)); m = m * np.where(e > .1, (e / .1) ** -.22, 1); return m * .8 / np.abs(m).max()
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('script'); a.add_argument('out'); a.add_argument('--kokoro', required=True); a.add_argument('--asr', required=True); a.add_argument('--mos', default=''); a.add_argument('--only', default=''); a.add_argument('--jobs', type=int, default=4); a.add_argument('--rows', default='330,360,390,420'); a = a.parse_args(); S = json.load(open(a.script)); os.makedirs(a.out + '/takes', exist_ok=True); J = []
+    a = argparse.ArgumentParser(); a.add_argument('script'); a.add_argument('out'); a.add_argument('--kokoro', required=True); a.add_argument('--asr', required=True); a.add_argument('--mos', default=''); a.add_argument('--only', default=''); a.add_argument('--jobs', type=int, default=4); a.add_argument('--rows', default='330,360,390,420'); a.add_argument('--keep', action='store_true');   # --keep writes every clean take, so a person (or choose.py) can pick
+    a = a.parse_args(); S = json.load(open(a.script)); os.makedirs(a.out + '/takes', exist_ok=True); J = []
     for T in S['thoughts']:
         if a.only and T['id'] not in a.only.split(','): continue
         for say in T.get('say', [T['text']]):
@@ -60,6 +61,9 @@ def main():
     log = json.load(open(a.out + '/takes.json')) if os.path.exists(a.out + '/takes.json') else {}
     for id_ in dict.fromkeys(i for i, _ in J):
         q = sorted([r for (i, _), r in zip(J, R) if i == id_], key=lambda r: -r[0]['score']); log[id_] = [r[0] for r in q]; print(id_, *[f"\n   {r[0]['score']:6.2f} mos {r[0]['mos']} pauses {r[0]['pauses']} spread {r[0]['spread']} ends {r[0]['endings']} {r[0]['wps']} w/s {r[0]['len']}s row {r[0]['row']} mix {r[0]['mix']} {'' if r[0]['ok'] else 'HEARD ' + r[0]['heard']} | {r[0]['say'][:46]}" for r in q[:4]], flush=True)
+        if a.keep:
+            for k, r in enumerate(q):
+                if r[0]['ok']: sf.write(f'{a.out}/takes/{id_}__{k:02d}.wav', r[1], 24000, subtype='FLOAT')
         if q[0][0]['ok']: sf.write(f'{a.out}/takes/{id_}.wav', q[0][1], 24000, subtype='FLOAT')
         else: print('   NO CLEAN TAKE'); 
     json.dump(log, open(a.out + '/takes.json', 'w'), indent=1)

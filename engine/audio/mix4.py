@@ -15,6 +15,7 @@ for _ in range(3): m, q = limit(sum(total(G).values())); I = lufs(m)[0]; G *= db
 st = total(G); m, q = limit(sum(st.values())); sf.write(out, m, SR, subtype='PCM_24')
 for n, x in st.items(): sf.write(f'{S}/{n}.wav', x, SR, subtype='PCM_24')
 back = sum(sf.read(f'{S}/{n}.wav')[0] for n in st); print('stems add up to the master before limiting: largest difference', f'{np.abs(back * q[:, None] - m).max():.6f}', ' limiter works on', f'{(q < .98).mean() * 100:.1f}% of the time, at most {-20 * np.log10(q.min()):.1f} dB')
+# how far the voice stands above everything else, measured only while words are being said: a held pause inside a line is not speech
 sp = lambda x: sosfilt(butter(3, [300, 4000], 'band', fs=SR, output='sos'), x); V, Bd = sp(st['narration'].mean(1)), sp((st['music'] + st['ambience'] + st['effects']).mean(1)); low = 0
-for l in json.load(open(lines_p))['lines']: a_, b_ = int(l['t'] * SR), int(l['end'] * SR); r = 10 * np.log10((V[a_:b_] ** 2).mean() / ((Bd[a_:b_] ** 2).mean() + 1e-12)); low += r <= 9; print(f"  voice over the rest {r:5.1f} dB {'ok ' if r > 9 else 'LOW'} {l['text'][:70]}")
+for l in json.load(open(lines_p))['lines']: a_, b_ = int(l['t'] * SR), int(l['end'] * SR); w_ = e[a_:b_] > db(-36); r = 10 * np.log10((V[a_:b_][w_] ** 2).mean() / ((Bd[a_:b_][w_] ** 2).mean() + 1e-12)); low += r <= 9; print(f"  voice over the rest {r:5.1f} dB {'ok ' if r > 9 else 'LOW'} {l['text'][:70]}")
 I, P, L = lufs(m); print(f'{out}: {I} LUFS, true peak {P} dBTP, loudness range {L} LU, {low} lines too quiet')

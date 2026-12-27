@@ -53,6 +53,6 @@ Rules learnt the hard way:
 ## Known limits
 
 - `tiltView` bends the finished drawing in strips. Good for shots under about a second and a half; it is not a true drawing from above.
-- Fabric folds are drawn, not simulated.
+- Fabric folds are drawn, not simulated. From V8 they follow his pose: elbows bunch and the waist creases when he leans (`v08/folds.js`).
 
 Art that would lift him further: `productions/MB001-TimeStops/CHATGPT-ART-REQUESTS.md`.

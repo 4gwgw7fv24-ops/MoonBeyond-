@@ -1,0 +1,521 @@
+{
+ "start": 0.12,
+ "tail": 2.1,
+ "plan": [
+  {
+   "id": "s1a",
+   "gap": 0,
+   "hold": {
+    "time": 0.5,
+    "deadlines": 0.12
+   }
+  },
+  {
+   "id": "s1b",
+   "gap": 0.45,
+   "hold": {}
+  },
+  {
+   "id": "s2a",
+   "gap": 0.4,
+   "hold": {
+    "blind": 0.15
+   }
+  },
+  {
+   "id": "s3a",
+   "gap": 0.6,
+   "hold": {
+    "quiet": 0.1
+   }
+  },
+  {
+   "id": "s4a",
+   "gap": 2.0,
+   "hold": {
+    "breathe": 0.15
+   }
+  },
+  {
+   "id": "s4b",
+   "gap": 0.3,
+   "hold": {}
+  },
+  {
+   "id": "s5a",
+   "gap": 1.35,
+   "hold": {
+    "walking": 2.85
+   }
+  },
+  {
+   "id": "s6a",
+   "gap": 4.2,
+   "hold": {
+    "up": 0.95
+   }
+  },
+  {
+   "id": "s7a",
+   "gap": 0.45,
+   "hold": {
+    "down": 0.3,
+    "path#1": 0.25
+   }
+  },
+  {
+   "id": "s7b",
+   "gap": 0.8,
+   "hold": {}
+  },
+  {
+   "id": "s8a",
+   "gap": 0.5,
+   "hold": {}
+  },
+  {
+   "id": "s9a",
+   "gap": 0.5,
+   "hold": {
+    "centimetres": 1.5
+   }
+  },
+  {
+   "id": "s10a",
+   "gap": 0.45,
+   "hold": {
+    "speed": 0.1
+   }
+  },
+  {
+   "id": "s10b",
+   "gap": 3.5,
+   "hold": {
+    "time": 0.3
+   }
+  },
+  {
+   "id": "s10c",
+   "gap": 0.55,
+   "hold": {}
+  }
+ ],
+ "beats": {
+  "stop": [
+   "s1",
+   "time",
+   0.12
+  ],
+  "wideRoom": [
+   "s1",
+   "time>",
+   0.27
+  ],
+  "sleep": [
+   "s1",
+   "unlimited",
+   0
+  ],
+  "dead": [
+   "s1",
+   "no",
+   0
+  ],
+  "late": [
+   "s1",
+   "deadlines>",
+   0.12
+  ],
+  "just": [
+   "s1",
+   "just",
+   0
+  ],
+  "iff": [
+   "s1",
+   "if#2",
+   0
+  ],
+  "stopped": [
+   "s1",
+   "stopped",
+   0
+  ],
+  "brain": [
+   "s1",
+   "brain>",
+   0
+  ],
+  "s1ex": [
+   "s1",
+   "so#2",
+   0
+  ],
+  "blind": [
+   "s2",
+   "blind",
+   0
+  ],
+  "see": [
+   "s2",
+   "you#1",
+   0
+  ],
+  "packets": [
+   "s2",
+   "packets",
+   0
+  ],
+  "photons": [
+   "s2",
+   "photons",
+   0
+  ],
+  "bounce": [
+   "s2",
+   "bounce",
+   0
+  ],
+  "eyes": [
+   "s2",
+   "into#1",
+   0
+  ],
+  "retina": [
+   "s2",
+   "retina",
+   0
+  ],
+  "elec": [
+   "s2",
+   "electrical",
+   0
+  ],
+  "brain2": [
+   "s2",
+   "brain",
+   0
+  ],
+  "pic": [
+   "s2",
+   "picture>",
+   0
+  ],
+  "stop2": [
+   "s2",
+   "no",
+   0
+  ],
+  "nothing": [
+   "s2",
+   "no#2",
+   0
+  ],
+  "sound": [
+   "s3",
+   "sound",
+   0
+  ],
+  "air3": [
+   "s3",
+   "air",
+   0
+  ],
+  "ifair": [
+   "s3",
+   "if",
+   0
+  ],
+  "reach3": [
+   "s3",
+   "neither",
+   0
+  ],
+  "still": [
+   "s4",
+   "still",
+   0
+  ],
+  "actually": [
+   "s4",
+   "actually",
+   0
+  ],
+  "normally": [
+   "s4",
+   "normally",
+   0
+  ],
+  "down": [
+   "s4",
+   "moves",
+   0
+  ],
+  "lungs": [
+   "s4",
+   "expanding",
+   0
+  ],
+  "pressure": [
+   "s4",
+   "pressure",
+   0
+  ],
+  "flows": [
+   "s4",
+   "air",
+   0
+  ],
+  "unless": [
+   "s4",
+   "unless",
+   0
+  ],
+  "refuses": [
+   "s4",
+   "cant",
+   0
+  ],
+  "andw": [
+   "s5",
+   "and",
+   0
+  ],
+  "walkEnd": [
+   "s5",
+   "walking>",
+   0
+  ],
+  "good": [
+   "s5",
+   "you",
+   0
+  ],
+  "but": [
+   "s6",
+   "okay",
+   0
+  ],
+  "off": [
+   "s6",
+   "up>",
+   0
+  ],
+  "isnt": [
+   "s6",
+   "this",
+   0
+  ],
+  "butyou": [
+   "s6",
+   "you",
+   0
+  ],
+  "someone": [
+   "s6",
+   "everyone",
+   0
+  ],
+  "imagine": [
+   "s7",
+   "imagine",
+   0
+  ],
+  "bounces": [
+   "s7",
+   "bounces",
+   0
+  ],
+  "onyour": [
+   "s7",
+   "on",
+   0
+  ],
+  "straight": [
+   "s7",
+   "straight",
+   0
+  ],
+  "butS": [
+   "s7",
+   "but",
+   0
+  ],
+  "moving": [
+   "s7",
+   "moving",
+   0
+  ],
+  "diag": [
+   "s7",
+   "longer#1",
+   0
+  ],
+  "because": [
+   "s7",
+   "and#2",
+   0
+  ],
+  "same": [
+   "s7",
+   "same",
+   0
+  ],
+  "longer": [
+   "s7",
+   "longer#2",
+   0
+  ],
+  "more": [
+   "s7",
+   "longer#3",
+   0
+  ],
+  "td": [
+   "s7",
+   "thats",
+   0
+  ],
+  "inside": [
+   "s7",
+   "but#2",
+   0
+  ],
+  "normal": [
+   "s7",
+   "normal",
+   0
+  ],
+  "y71": [
+   "s8",
+   "in",
+   0
+  ],
+  "flew": [
+   "s8",
+   "flew",
+   0
+  ],
+  "around": [
+   "s8",
+   "around",
+   0
+  ],
+  "ret": [
+   "s8",
+   "they",
+   0
+  ],
+  "earth8": [
+   "s8",
+   "clocks#2",
+   0
+  ],
+  "bill": [
+   "s8",
+   "billionths",
+   0
+  ],
+  "exactly": [
+   "s8",
+   "just",
+   0
+  ],
+  "grav": [
+   "s9",
+   "gravity",
+   0
+  ],
+  "whil": [
+   "s9",
+   "when",
+   0
+  ],
+  "head9": [
+   "s9",
+   "at#1",
+   0
+  ],
+  "feet": [
+   "s9",
+   "at#2",
+   0
+  ],
+  "sci": [
+   "s9",
+   "scientists",
+   0
+  ],
+  "cm": [
+   "s9",
+   "thirtythree",
+   0
+  ],
+  "cmEnd": [
+   "s9",
+   "nice",
+   -1.78
+  ],
+  "nice": [
+   "s9",
+   "nice",
+   0
+  ],
+  "travel": [
+   "s10",
+   "take",
+   0
+  ],
+  "one": [
+   "s10",
+   "oneyear",
+   0
+  ],
+  "round": [
+   "s10",
+   "round",
+   0
+  ],
+  "speed10": [
+   "s10",
+   "speed>",
+   0
+  ],
+  "ten": [
+   "s10",
+   "back",
+   0
+  ],
+  "earth10": [
+   "s10",
+   "ten>",
+   0
+  ],
+  "so": [
+   "s10",
+   "so#2",
+   0
+  ],
+  "no10": [
+   "s10",
+   "no",
+   0
+  ],
+  "but10": [
+   "s10",
+   "but",
+   0
+  ],
+  "future": [
+   "s10",
+   "future>",
+   0
+  ]
+ },
+ "captions": [
+  [
+   0,
+   1540
+  ]
+ ]
+}

@@ -1,6 +1,6 @@
 # MB001: proposed YouTube copy
 
-Proposal only. Nothing has been published. This is the V7 version.
+Proposal only. Nothing has been published. This is the V8 version.
 
 **Title:** What If You Could Stop Time? (You'd Go Blind)
 
@@ -10,7 +10,7 @@ Proposal only. Nothing has been published. This is the V7 version.
 
 > Unlimited sleep. No deadlines. Then physics arrives.
 >
-> If light stopped, you would see nothing. If air stopped, you could not hear, breathe or walk. Those parts are thought experiments.
+> If light stopped, you would see nothing. If air stopped, you could not hear, breathe or walk. Those parts are invented, to show how much depends on things moving.
 >
 > This part is real: time does not pass at the same rate for everyone.
 >
@@ -29,6 +29,6 @@ Proposal only. Nothing has been published. This is the V7 version.
 >
 > #Shorts #Physics #TimeDilation
 
-**Thumbnail:** his face flattened against nothing, with "STOPPING TIME IS A BAD IDEA". File: `previews/MB001_V7_thumbnail.jpg`.
+**Thumbnail:** his face flattened against nothing, with "STOPPING TIME IS A BAD IDEA". File: `previews/MB001_V8_thumbnail.jpg`.
 
 **When uploading:** YouTube asks about altered or synthetic content. The voice is synthetic and the character design was made with AI, so read that question carefully before answering.

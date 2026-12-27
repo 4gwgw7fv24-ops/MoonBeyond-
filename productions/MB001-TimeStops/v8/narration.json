@@ -1,0 +1,132 @@
+{
+ "voice": "am_fenrir",
+ "rate": 3.1,
+ "mixes": [
+  null
+ ],
+ "thoughts": [
+  {
+   "id": "s1a",
+   "text": "What if you could stop time? Unlimited sleep. No deadlines. Just one tiny problem. If everything stopped, so would your brain.",
+   "say": [
+    "What if you could stop time? Unlimited sleep. No deadlines. Just one tiny problem. If everything stopped, so would your brain.",
+    "What if you could stop time? Unlimited sleep. No deadlines... Just one, tiny problem. If everything stopped... so would your brain."
+   ]
+  },
+  {
+   "id": "s1b",
+   "text": "So let's pretend you're the exception.",
+   "say": [
+    "So let's pretend you're the exception.",
+    "So, let's pretend, you're the exception.",
+    "So let's pretend you're... the exception."
+   ]
+  },
+  {
+   "id": "s2a",
+   "text": "First, you're blind. You see because tiny packets of light, called photons, bounce off objects and into your eyes. Your retina turns that light into electrical signals, and your brain builds the picture. No photons, no picture.",
+   "say": [
+    "First, you're blind. You see because tiny packets of light, called photons, bounce off objects and into your eyes. Your retina turns that light into electrical signals, and your brain builds the picture. No photons, no picture.",
+    "First, you're blind. You see because tiny packets of light, called photons, bounce off objects and into your eyes. Your retina turns that light into electrical signals... and your brain builds the picture. No photons? No picture."
+   ]
+  },
+  {
+   "id": "s3a",
+   "text": "It's also incredibly quiet. Sound travels through air as molecules pass vibrations along. If the air can't move, neither can the sound.",
+   "say": [
+    "It's also incredibly quiet. Sound travels through air as molecules pass vibrations along. If the air can't move, neither can the sound.",
+    "It's also, incredibly quiet. Sound travels through air, as molecules pass vibrations along. If the air can't move... neither can the sound."
+   ]
+  },
+  {
+   "id": "s4a",
+   "text": "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in.",
+   "say": [
+    "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in."
+   ]
+  },
+  {
+   "id": "s4b",
+   "text": "Unless the air itself can't move.",
+   "say": [
+    "Unless the air itself can't move."
+   ]
+  },
+  {
+   "id": "s5a",
+   "text": "And walking? You just ran into the atmosphere.",
+   "say": [
+    "And walking? You just ran into the atmosphere.",
+    "And... walking? You just ran, into the atmosphere.",
+    "And walking? You, just ran into the atmosphere."
+   ]
+  },
+  {
+   "id": "s6a",
+   "text": "Okay. That part was made up. This part isn't. You can make less time pass for you than for everyone else.",
+   "say": [
+    "Okay. That part was made up. This part isn't. You can make less time pass for you than for everyone else.",
+    "Okay... That part was made up. This part isn't. You can make less time pass for you... than for everyone else.",
+    "Okay, that part was made up. This part, isn't. You can make less time pass for you than for everyone else."
+   ]
+  },
+  {
+   "id": "s7a",
+   "text": "Imagine a clock that ticks every time light bounces between two mirrors. On your ship, the light goes straight up and down. But from Earth, your ship is moving, so the light takes a longer, diagonal path. And everyone measures the same speed of light. Longer path, longer tick. That's time dilation.",
+   "say": [
+    "Imagine a clock that ticks every time light bounces between two mirrors. On your ship, the light goes straight up and down. But from Earth, your ship is moving, so the light takes a longer, diagonal path. And everyone measures the same speed of light. Longer path, longer tick. That's time dilation.",
+    "Imagine a clock, that ticks every time light bounces between two mirrors. On your ship, the light goes straight up and down. But from Earth, your ship is moving... so the light takes a longer, diagonal path. And everyone measures the same speed of light. Longer path... longer tick. That's time dilation."
+   ]
+  },
+  {
+   "id": "s7b",
+   "text": "But on board? Everything feels normal.",
+   "say": [
+    "But on board? Everything feels normal.",
+    "But on board... everything feels normal."
+   ]
+  },
+  {
+   "id": "s8a",
+   "text": "In 1971, scientists flew atomic clocks around the world. They came back disagreeing with the clocks at home, by billionths of a second. Just as Einstein's theories predicted.",
+   "say": [
+    "In 1971, scientists flew atomic clocks around the world. They came back disagreeing with the clocks at home, by billionths of a second. Just as Einstein's theories predicted.",
+    "In 1971, scientists flew atomic clocks around the world. They came back... disagreeing with the clocks at home, by billionths of a second. Just as Einstein's theories predicted."
+   ]
+  },
+  {
+   "id": "s9a",
+   "text": "Gravity affects time too. When you're standing, time passes slightly faster at your head than at your feet. Scientists have measured it over just thirty-three centimetres. Nice try.",
+   "say": [
+    "Gravity affects time too. When you're standing, time passes slightly faster at your head than at your feet. Scientists have measured it over just thirty-three centimeters. Nice try.",
+    "Gravity affects time, too. When you're standing, time passes slightly faster at your head, than at your feet. Scientists have measured it over just thirty-three centimeters... Nice try."
+   ]
+  },
+  {
+   "id": "s10a",
+   "text": "So take a one-year round trip at ninety-nine point five percent of light speed. Back on Earth, it's been ten.",
+   "say": [
+    "So take a one-year round trip at ninety-nine point five percent of light speed. Back on Earth, it's been ten.",
+    "So, take a one-year round trip, at ninety-nine point five percent of light speed. Back on Earth... it's been ten."
+   ]
+  },
+  {
+   "id": "s10b",
+   "text": "So, can you stop time? No.",
+   "say": [
+    "So, can you stop time? No.",
+    "So... can you stop time? No.",
+    "So can you, stop time? No."
+   ]
+  },
+  {
+   "id": "s10c",
+   "text": "But you can take a shortcut into the future.",
+   "say": [
+    "But you can take a shortcut into the future.",
+    "But... you can take a shortcut into the future.",
+    "But you can take a shortcut... into the future."
+   ]
+  }
+ ]
+}

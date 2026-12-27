@@ -34,7 +34,7 @@ def groove(M, t0, t1, beat, bars, g=-20, on='bckhs', fade=.05, comp=(0, 1.5, 2.5
         if 'h' in on: [p(hat(), u + (q + .5) * beat, -21 - 3 * (q % 2), .3) for q in range(4)]
         if 's' in on: [p(brush(), u + q * beat, -14, .15) for q in (1, 3)]
     for q, m, L in lead or []: p(voice(m, max(.5, L * beat)), q * beat, -5, .12)
-    t = tm(n / SR); x *= np.clip((t1 - t0 - t[:n]) / fade, 0, 1)[:, None]; M.put(x, t0, g, rev=.16, bus='music')
+    t = np.arange(n) / SR; x *= np.clip((t1 - t0 - t[:n]) / fade, 0, 1)[:, None]; M.put(x, t0, g, rev=.16, bus='music')
 # --- effects with some life in them: no two alike
 def fabric(d=.4, k=1.): t = tm(d); m = np.interp(t, np.linspace(0, d, 9), np.r_[0, R.uniform(.25, 1, 7), 0]); return nrm(f(noise(len(t)), 260 * k, 3200 * k) * m ** 1.5)
 def shoe(k=1., soft=0.): t = tm(.2); h = R.uniform(.92, 1.08) * k; return nrm(np.sin(sweep(70 * h + 60 * h * np.exp(-t * 60))) * np.exp(-t * 34) + (1 - soft) * .5 * f(noise(len(t)), 700, 4200) * np.exp(-t * 95) + .22 * f(noise(len(t)), 300, 2400) * np.exp(-((t - .055) / .02) ** 2))

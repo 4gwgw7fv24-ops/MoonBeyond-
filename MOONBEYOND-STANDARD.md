@@ -45,9 +45,33 @@ Added after V7. The character must look as if he thinks, then moves.
 5. If a joke needs more time, give it more time. Never speed it up to fit.
 6. Only impacts, falls and real sprints may be fast, and they are listed by name in the check.
 
+## Narration is a performance
+
+Set by the owner after V7. **Reference recording: `audio/voice-samples/V7_A_natural.mp3` in MB001.** An intelligent, charismatic American man explaining something remarkable to a friend.
+
+1. Respect punctuation and sentence structure.
+2. Let important discoveries breathe.
+3. Pause before revelations and after punchlines.
+4. Vary the rhythm of sentences naturally.
+5. Give the audience time to process what they heard.
+6. Never sound nervous about finishing the script.
+7. Let the picture carry moments without narration.
+8. Believable delivery matters more than the number of words.
+
+How we do that:
+
+- One narrator, one accent, one recording quality. The enthusiastic style is for real excitement only. The dry style is for short remarks.
+- Write short sentences, one idea each. About 2.5 to 3 words a second while speaking. MB001 V8 averages 2.95, V7 was 3.5.
+- Never speed a recording up. If it does not fit, cut words or let the film run longer.
+- Record several takes of each thought. Compare them with the reference on pace, melody, sentence endings and pauses (`choose.py`), then check every word. A naturalness score alone never picks a take. The owner's ear is the final test.
+- If a take is misheard, change the sentence, not the voice.
+- In a joke, order matters: picture, silence, then the line. The narrator never describes what we are about to see.
+
 ## Length
 
-Whatever the story needs. MB001 is two minutes because its story needed it. That is not a rule for the next one.
+Whatever the story needs. MB001 runs about two minutes because its story needed it. That is not a rule for the next one.
+
+MB001 V8 is 127 seconds, about 26 of them without narration. Going past two minutes has to be earned by something the viewer enjoys watching.
 
 ## Comedy
 
@@ -62,7 +86,22 @@ The hero is an unlucky volunteer. The narrator knows what is about to happen. He
 - Record the narration one whole thought at a time, never line by line. Vary the pace. Leave real pauses.
 - Music follows the story and can stop completely. Silence is a sound effect.
 - Not every movement gets a noise.
+- When the story says silence, the file is silent: no hum, no hiss, no reverb tail. Establish it first, so nobody thinks the app broke.
+- Quiet under difficult science, loud for launches, impacts and the passing of time. If everything is loud, nothing is.
 - Four separate files: narration, music, ambience, effects. They must add up to the finished mix.
+
+## Camera and labels
+
+1. One focal point at a time. If a label, a diagram and a face all move, two of them are wrong.
+2. Labels that belong to the same picture take turns in the same place.
+3. Move the camera for a reason: to show a reaction, to reveal something, to follow someone. Otherwise leave it still.
+4. A reaction the joke depends on fills enough of the frame to read on a small phone.
+5. Nothing that must be read goes under the app's title, buttons or top bar. `safe.mjs` checks every frame it samples.
+6. The story should make sense with the sound off.
+
+## Real and invented
+
+The narrator says it, not only the label. "That part was made up. This part isn't." The wall of frozen air is a joke with a premise, never a finding.
 
 ## What we do not do
 
@@ -85,7 +124,7 @@ The hero is an unlucky volunteer. The narrator knows what is about to happen. He
 | Which fact will they repeat to someone tomorrow? | |
 | Could a curious 12 year old retell it? Would a 35 year old feel talked down to? | |
 
-The finished example for MB001 is in `productions/MB001-TimeStops/storyboard/STORYBOARD-V7.md`, with its source register in `reports/V7-science.md`.
+The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V8.md`, with its source register in `reports/V8-science.md`. The V7 storyboard shows the layout of a full one.
 
 ## Checks before the owner sees it
 
@@ -97,14 +136,36 @@ The finished example for MB001 is in `productions/MB001-TimeStops/storyboard/STO
 6. Dark scenes read on a dim screen.
 7. Say plainly what was not tested. A machine check is not proof that something is funny.
 
+## Always improving, never endlessly polishing
+
+Set by the owner after V7.
+
+1. Keep refining while each revision makes an improvement a viewer would notice.
+2. When the improvements become too small to notice, **say so and recommend final production.**
+3. Write down every technique that worked, every correction and every lesson, here or in `engine/`.
+4. Every new episode starts at the quality of the last one. Never below it.
+5. The goal is a catalogue that keeps getting better, not one film refined forever.
+
+**The current benchmark is MB001 V8.** After each version, ask: what would a viewer notice that they did not notice last time? If the honest answer is nothing, stop.
+
+| Lesson from MB001 | Rule it became |
+|---|---|
+| V1 to V3: a stiff puppet | One solid body with joint limits |
+| V4: joke labels everywhere | Show it, then say nothing |
+| V5: hard words went unexplained | Define each new word once, when first said |
+| V6: everything moved like fast-forward | Eyes, head, body, hands. Human speeds, measured |
+| V7: the voice hurried through the best facts | Narration is a performance |
+| V8: two ideas on screen at once in the light clock | Labels take turns. One idea per beat |
+
 ## Tools that enforce it
 
 | Rule | Tool |
 |---|---|
 | Definitions, real and imagined labels, magnifying glass, photon and molecule drawings | `engine/stage/teach.js` |
 | One table that cuts both picture and sound | `edit.json` in the production's film folder |
-| Connected narration, word checks, timing | `engine/audio/narrate.py`, `assemble.py` |
+| Connected narration, choosing takes against the reference, word checks, timing | `engine/audio/narrate.py`, `choose.py`, `assemble.py` |
 | Motion checks | `engine/qa/gates3.mjs`, `cap3.mjs`, `timing.mjs`, `keys.mjs` |
+| Labels against the app's buttons, size, overlap, contrast | `engine/qa/safe.mjs` |
 | Four stems and the final mix | `engine/audio/mix4.py` |
 | No black strips at the edge of a set | `engine/qa/edges.py` |
 | The permanent bedroom | `characters/conan/home/README.md` |
