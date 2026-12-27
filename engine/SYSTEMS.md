@@ -6,6 +6,9 @@ Everything is a pure function of time: the same second always draws the same fra
 |---|---|---|
 | Character rig, poses, hands, faces, costumes, walk and run | `characters/<name>/` | See that character's sheet |
 | **V3 character engine** | `engine/stage/rig3.js motion3.js toon3.js kit3.js` + `characters/<name>/v07/` | One solid body, joint limits, real motion or keyed acting, drawn flat in ink. Start from `hero(pose, state)`. Guide: `characters/conan/v07/GUIDE.md` |
+| **Performance 7: acting with weight** | `engine/stage/perform7.js`, guide `engine/PERFORMANCE.md` | Eyes first, fingers last, counter-move, overshoot, planted feet, breathing. Use this for all new acting |
+| **Movement speed gate** | `engine/qa/timing.mjs page.html out.json --gate` | Measures hand, head, chest and hip speed, pose changes, short gestures and stillness, and fails anything superhuman |
+| **Keyframe and caption gate** | `engine/qa/keys.mjs page.html` | Finds keyframes out of order (a one-frame jump) and spoken words with no caption |
 | **Grips** | `engine/stage/grip3.js` | Bends each finger until it touches the object, thumb opposite. `GRIP.handle() bar() straw() ring() brim()`; `reach` and `aim` bring the hand to the object, `held` keeps the object in the hand, `touch` says where skin meets it |
 | Squashed faces | `characters/conan/v08/press.js` | `PRESS.face` a drawn face pressed on glass: each eye, brow and the jaw set separately. `PRESS.pads` pale patches where palms press |
 | Eye to brain, working | `headCut3` in `productions/MB001-TimeStops/v6/film/35_headcut.js` | Photon paths, retina, nerve and picture in one chain. Stop the photons and it runs out in order |
@@ -30,16 +33,20 @@ Everything is a pure function of time: the same second always draws the same fra
 | Bystanders | `person({...})` in `world.js` | Any age, build, skin, hair and clothes from one call |
 | Props | `apple coffee houseplant` in `world.js`; `mug book laptop phone pizza` in the MB001 scenes | |
 | Captions | `engine/stage/captions.js` | Word-timed. `key: /^(words)\b/i` colours only the words that matter |
-| Voice | `engine/audio/perform.py`, `recut.py`, `words.py` | Direct takes, move finished lines without re-recording, time every word |
+| **Connected voice** | `engine/audio/narrate.py`, `assemble.py` | One take per whole thought, chosen by word check, melody and variety. Lays it on a timeline and writes every word's time |
+| **Instruments and effects** | `engine/audio/kit7.py` | Original guitar, electric piano, bass, pad, drums, and cloth, shoe, paper, switch, breath and motor sounds |
+| **Four-stem mix** | `engine/audio/mix4.py` | Narration, music, ambience, effects. Ducks under the voice, masters, proves the stems add up |
+| **Shared cues** | `productions/MB001-TimeStops/v7/cues.mjs` | Exports every event time from the picture so the score reads them. Move a scene and its sounds follow |
+| Voice (V4 to V6) | `engine/audio/perform.py`, `recut.py`, `words.py` | Direct takes, move finished lines without re-recording, time every word |
 | Sound | `engine/audio/cartoon.py` + a cue sheet | Up to seven stems: music, ambience, foley, movement, impacts, transitions, science. `mix.py` adds narration as the eighth, ducks and masters |
 | Build and check | `build.sh`, `sound.sh`, `engine/qa/qa.py` | Scene to checked MP4 |
 
 ## Making the next episode
 
 1. Fill in the sheet in `MOONBEYOND-STANDARD.md`, then write the script.
-2. Direct the voice (`perform.py`), place the lines (`recut.py`), time the words (`words.py`).
-3. Fill `edit.json`. Draw each scene as a function of time.
-4. `build.sh still` to look, `gate` and `cap` to check, `sound`, then `film`.
+2. Write `narration.json`, one entry per thought. Record it (`narrate.py`), set the pauses in `timing.json`, and run `build.sh lay`. That writes `edit.json`.
+3. Draw each scene as a function of time. Hang every beat on a spoken word.
+4. `build.sh still` to look. `gate`, `timing --gate`, `cap` and `keys.mjs` to check. Then `sound` and `film`.
 5. Fill in the quality report. Stop for the owner.
 
 ## Layout rules for Shorts
@@ -50,4 +57,4 @@ Everything is a pure function of time: the same second always draws the same fra
 
 ## A second channel
 
-Shared: `engine/` and nothing else. A new channel (MoonChronicles) gets its own `characters/<name>/`, `branding/<channel>/`, `productions/<CODE>/` and licence register. Conan, his voice and MB001's sets stay with MoonBeyond. No MoonChronicles production has been started.
+Shared: `engine/` and nothing else. A new channel (MoonChronicles) gets its own `characters/<name>/`, `branding/<channel>/`, `productions/<CODE>/` and licence register. Conan, his voice and MB001's sets stay with MoonBeyond. No MoonChronicles production has been started. A historical costume would be a new file beside `characters/<name>/v07/costume_suit.py`; the body, acting and grips need no change.

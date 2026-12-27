@@ -37,7 +37,20 @@ Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. 
 
 **V6 adds no outside asset.** Same voice, font, globe and motion-capture takes as V5. New props (magnifying glass, straw, crumbs) and the compression face are original drawings.
 
-Remotion is **not** used in V4, V5 or V6, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
+**V7 adds no outside picture, sound or motion file.** Voice: Kokoro, with Fenrir's rhythm lightly blended with a second Kokoro voice, Puck (same licence). Motion capture: the same run as V6. Every new prop, diagram, instrument and effect is original.
+
+Tools that helped make the V7 voice. None of their files is inside the film:
+
+| Tool | Used for | Licence |
+|---|---|---|
+| ONNX Runtime | Runs Kokoro on this machine | MIT |
+| misaki | Turns text into sounds | Apache-2.0 |
+| spaCy and `en_core_web_sm` | Works out which word is which for misaki | MIT |
+| espeak-ng | Pronounces words misaki does not know | GPL-3.0. Covers the program, not the speech |
+| sherpa-onnx with NVIDIA Parakeet TDT 0.6b v2 | Checks that every word was said | Apache-2.0; model CC BY 4.0 |
+| SpeechMOS (UTMOS) | Helped rank takes by how natural they sound | MIT |
+
+Remotion is **not** used in V4, V5, V6 or V7, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 

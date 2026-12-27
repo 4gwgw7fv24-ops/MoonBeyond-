@@ -3,7 +3,7 @@
 const CAP = (() => {
   const out = []; let cur = null; const len = c => c.map(w => w.w).join(' ').length;
   WORDS.forEach((w, i) => { const p = WORDS[i - 1]; if (!cur || p.line !== w.line || cur.length >= 3 || len(cur) + w.w.length > 15 || /[.,?!]$/.test(p.w)) out.push(cur = []); cur.push(w); });
-  return out.map((c, i) => ({ c, a: i ? c[0].s - .04 : -.2, b: min(c.at(-1).e + .32, out[i + 1] ? out[i + 1][0].s - .04 : 99) }));
+  return out.map((c, i) => ({ c, a: i ? c[0].s - .04 : -.2, b: min(c.at(-1).e + .32, out[i + 1] ? out[i + 1][0].s - .04 : 1e9) }));
 })();
 const capFont = s => `800 ${s}px "Bricolage Grotesque"`;
 function captions(t, o = {}) {

@@ -1,0 +1,182 @@
+{
+ "voice": "am_fenrir",
+ "rate": 3.4,
+ "mixes": [
+  {
+   "am_puck": 0.35
+  }
+ ],
+ "thoughts": [
+  {
+   "id": "s1a",
+   "text": "What if you could stop time? Unlimited sleep. No deadlines. You'd never be late again. There's just one tiny problem. If everything stopped, so would your brain.",
+   "say": [
+    "What if you could stop time? Unlimited sleep. No deadlines. You'd never be late again. There's just one tiny problem. If everything stopped, so would your brain.",
+    "What if you could stop time? Unlimited sleep! No deadlines! You'd never be late again... There's just one tiny problem. If everything stopped... so would your brain."
+   ],
+   "rate": 3.85
+  },
+  {
+   "id": "s1b",
+   "text": "So let's give you an exemption.",
+   "say": [
+    "So let's give you an exemption.",
+    "So, let's give you an exemption."
+   ],
+   "rate": 3.85
+  },
+  {
+   "id": "s2a",
+   "text": "First, you're blind.",
+   "say": [
+    "First, you're blind.",
+    "First: you're blind."
+   ],
+   "rate": 3.25
+  },
+  {
+   "id": "s2b",
+   "text": "You see because tiny packets of light, called photons, bounce off objects and into your eyes. Your retina turns that light into electrical signals, and your brain builds the picture. Stop those photons, and there's nothing new to see.",
+   "say": [
+    "You see because tiny packets of light, called photons, bounce off objects and into your eyes. Your retina turns that light into electrical signals, and your brain builds the picture. Stop those photons, and there's nothing new to see.",
+    "You see because tiny packets of light, called photons, bounce off objects, and into your eyes. Your retina turns that light into electrical signals... and your brain builds the picture. Stop those photons... and there's nothing new to see."
+   ],
+   "rate": 3.7
+  },
+  {
+   "id": "s3a",
+   "text": "And it's incredibly quiet. Sound travels through air as molecules pass vibrations along. If the air can't move, those vibrations can't reach your ears.",
+   "say": [
+    "And it's incredibly quiet. Sound travels through air as molecules pass vibrations along. If the air can't move, those vibrations can't reach your ears.",
+    "And it's incredibly quiet... Sound travels through air, as molecules pass vibrations along. If the air can't move, those vibrations can't reach your ears."
+   ],
+   "rate": 3.45
+  },
+  {
+   "id": "s4a",
+   "text": "Still, at least you can breathe.",
+   "say": [
+    "Still, at least you can breathe.",
+    "Still! At least you can breathe."
+   ],
+   "rate": 3.75
+  },
+  {
+   "id": "s4b",
+   "text": "Actually, that's a problem too. Air is mostly nitrogen and oxygen.",
+   "say": [
+    "Actually, that's a problem too. Air is mostly nitrogen and oxygen.",
+    "Actually... that's a problem too. Air is mostly nitrogen, and oxygen."
+   ],
+   "rate": 3.65
+  },
+  {
+   "id": "s4c",
+   "text": "Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move.",
+   "say": [
+    "Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move.",
+    "Normally, your diaphragm moves down, expanding your lungs, and lowering the pressure inside. Air flows in... Unless... the air refuses to move."
+   ],
+   "rate": 3.55
+  },
+  {
+   "id": "s5a",
+   "text": "And walking?",
+   "say": [
+    "And walking?",
+    "And... walking?"
+   ],
+   "rate": 2.85
+  },
+  {
+   "id": "s5b",
+   "text": "Good luck pushing through air that refuses to get out of your way.",
+   "say": [
+    "Good luck pushing through air that refuses to get out of your way.",
+    "Good luck, pushing through air that refuses to get out of your way!"
+   ],
+   "rate": 3.75
+  },
+  {
+   "id": "s6a",
+   "text": "But here's where reality gets even stranger. You can't simply switch time off.",
+   "say": [
+    "But here's where reality gets even stranger. You can't simply switch time off.",
+    "But here's where reality gets even stranger! You can't simply switch time off."
+   ],
+   "rate": 3.75
+  },
+  {
+   "id": "s6b",
+   "text": "But you can change how much time passes for you, compared with someone else.",
+   "say": [
+    "But you can change how much time passes for you, compared with someone else.",
+    "But you can, change how much time passes for you... compared with someone else."
+   ],
+   "rate": 3.75
+  },
+  {
+   "id": "s7a",
+   "text": "Imagine a clock that ticks whenever light bounces between two mirrors. On your spaceship, the light travels straight up and down. But seen from Earth, it takes a longer, diagonal path. And because everyone measures the same speed of light, that longer journey takes more time. That's time dilation.",
+   "say": [
+    "Imagine a clock that ticks whenever light bounces between two mirrors. On your spaceship, the light travels straight up and down. But seen from Earth, it takes a longer, diagonal path. And because everyone measures the same speed of light, that longer journey takes more time. That's time dilation.",
+    "Imagine a clock that ticks, whenever light bounces between two mirrors. On your spaceship, the light travels straight up and down. But, seen from Earth, it takes a longer, diagonal path. And because everyone measures the same speed of light... that longer journey takes more time. That's time dilation."
+   ],
+   "rate": 3.4
+  },
+  {
+   "id": "s7b",
+   "text": "And inside the spaceship, everything feels completely normal.",
+   "say": [
+    "And inside the spaceship, everything feels completely normal.",
+    "And inside the spaceship? Everything feels... completely normal."
+   ],
+   "rate": 3.65
+  },
+  {
+   "id": "s8a",
+   "text": "In 1971, scientists flew atomic clocks around the world. When they landed, they disagreed with the clocks left on Earth, by billionths of a second. Exactly as Einstein's theories predicted.",
+   "say": [
+    "In 1971, scientists flew atomic clocks around the world. When they landed, they disagreed with the clocks left on Earth, by billionths of a second. Exactly as Einstein's theories predicted.",
+    "In 1971, scientists flew atomic clocks around the world. When they landed, they disagreed with the clocks left on Earth... by billionths of a second. Exactly as Einstein's theories predicted."
+   ],
+   "rate": 3.5
+  },
+  {
+   "id": "s9a",
+   "text": "And gravity affects time too. When you're standing, time passes slightly faster at your head than at your feet. Scientists have measured it over just thirty-three centimetres.",
+   "say": [
+    "And gravity affects time too. When you're standing, time passes slightly faster at your head than at your feet. Scientists have measured it over just thirty-three centimeters.",
+    "And gravity affects time too! When you're standing, time passes slightly faster at your head, than at your feet. Scientists have measured it over just thirty-three centimeters."
+   ],
+   "rate": 3.65
+  },
+  {
+   "id": "s9b",
+   "text": "Nice try.",
+   "say": [
+    "Nice try.",
+    "Nice, try."
+   ],
+   "rate": 2.85
+  },
+  {
+   "id": "s10a",
+   "text": "At ninety-nine point five percent of light speed, on an idealised round trip, one year for you could mean ten years back on Earth.",
+   "say": [
+    "At ninety-nine point five percent of light speed, on an idealized round trip, one year for you could mean ten years back on Earth.",
+    "At ninety-nine point five percent of light speed, on an idealized round trip, one year for you... could mean ten years back on Earth."
+   ],
+   "rate": 3.85
+  },
+  {
+   "id": "s10b",
+   "text": "So, can you stop time? No. But you can take a shortcut into the future.",
+   "say": [
+    "So, can you stop time? No. But you can take a shortcut into the future.",
+    "So... can you stop time? No... But you can take a shortcut, into the future."
+   ],
+   "rate": 3.65
+  }
+ ]
+}

@@ -1,27 +1,34 @@
 # MB001: proposed YouTube copy
 
-Proposal only. Nothing has been published.
+Proposal only. Nothing has been published. This is the V7 version.
 
 **Title:** What If You Could Stop Time? (You'd Go Blind)
 
-**Alternatives:** Stopping Time Would Be Terrible | The Problem With Stopping Time
+**Alternatives:** Stopping Time Is a Bad Idea | Your Head Is Older Than Your Feet
 
 **Description**
 
 > Unlimited sleep. No deadlines. Then physics arrives.
 >
-> If everything except you froze, light would stop reaching your eyes and air would stop reaching your lungs. That part is a thought experiment.
+> If light stopped, you would see nothing. If air stopped, you could not hear, breathe or walk. Those parts are thought experiments.
 >
-> This part is real: move fast enough and less time passes for you than for everyone at home. In October 1971, physicists Joseph Hafele and Richard Keating flew four atomic clocks around the world on ordinary airliners, reportedly in seats booked for "Mr. Clock", then compared them with clocks on the ground.
+> This part is real: time does not pass at the same rate for everyone.
 >
-> Two effects were at work. Speed changes how fast a clock runs, and so does gravity: higher up, clocks run slightly faster. Together, the clocks lost about 59 billionths of a second flying east and gained about 273 flying west, in line with Einstein's relativity.
+> SPEED: In October 1971, Joseph Hafele and Richard Keating flew four atomic clocks around the world on ordinary airliners, reportedly in seats booked for "Mr. Clock". Compared with clocks on the ground, they lost about 59 billionths of a second flying east and gained about 273 flying west. Speed and gravity both played a part, and the results agreed with Einstein's theories within the experiment's error.
 >
-> The "1 year for you, 10 years on Earth" example and the two light clocks both use 99.5% of the speed of light, where the factor is 10.01. It assumes an ideal round trip at steady speed.
+> GRAVITY: In 2010, NIST raised one of two very precise clocks by just 33 centimetres. The higher one ran faster. By the same rule, your head ages very slightly faster than your feet.
 >
-> Sources: Hafele and Keating, "Around-the-World Atomic Clocks", Science 177, 166-170 (1972). Institute of Physics, "The flight of Mr Clocks".
+> THE FUTURE: At 99.5% of light speed, one year on board matches about ten on Earth. This assumes an ideal round trip at steady speed.
+>
+> Sources:
+> Hafele and Keating, "Around-the-World Atomic Clocks", Science 177, 166-170 (1972)
+> Chou, Hume, Rosenband and Wineland, "Optical Clocks and Relativity", Science 329 (2010)
+> NIST, "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale" (2010)
 >
 > The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 >
 > #Shorts #Physics #TimeDilation
 
-**Thumbnail:** his face flattened against nothing. File: `previews/MB001_V6_thumbnail.jpg`.
+**Thumbnail:** his face flattened against nothing, with "STOPPING TIME IS A BAD IDEA". File: `previews/MB001_V7_thumbnail.jpg`.
+
+**When uploading:** YouTube asks about altered or synthetic content. The voice is synthetic and the character design was made with AI, so read that question carefully before answering.

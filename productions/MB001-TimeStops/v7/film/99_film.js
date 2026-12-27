@@ -1,0 +1,7 @@
+/* The edit, on film time. Every scene boundary is a spoken word (v7/timing.json -> edit.json), so a new take of the voice moves picture, captions and score together. */
+const SHOTS = [[0, S1.draw, 'S1 bedroom'], [S1b.A, S1b.draw, 'S1b brain'], [S2.A, S2.draw, 'S2 light'], [S3.A, S3.draw, 'S3 sound'], [S4.A, S4.draw, 'S4 breath'], [S5.A, S5.draw, 'S5 wall'], [SHIP.A, SHIP.launch, 'S6 launch'], [S7.A, S7.draw, 'S7 light clock'], [SHIP.XS, SHIP.doughnut, 'S7 doughnut'], [S8.A, S8.draw, 'S8 aircraft'], [S9.A, S9.draw, 'S9 head and feet'], [SHIP.C, SHIP.cake, 'S10 one year'], [S10.A, S10.draw, 'S10 ten years']];
+for (let i = 1; i < SHOTS.length; i++) if (SHOTS[i][0] < SHOTS[i - 1][0]) throw new Error('shot order: ' + SHOTS[i][2]);
+window.SHOTS7 = SHOTS.map(q => [q[0], q[2]]); window.IMPACTS = HIT7; window.CUTAT = [...SHOTS.map(q => q[0]), ...CUT7].sort((a, b) => a - b); window.FASTOK = OK7;
+const KEYW = /time|sleep|deadlines|late|stopped|brain|exemption|blind|photons|bounce|retina|electrical|picture|quiet|Sound|vibrating|pressure|breathe|nitrogen|oxygen|diaphragm|lungs|Air|refuses|walking|luck|stranger|change|clock|mirrors|straight|longer|diagonal|same|dilation|normal|1971|atomic|billionths|Einstein|gravity|faster|head|feet|thirty-three|percent|One|one|ten|No\.|shortcut|future/;
+const CAPY = [[0, 1545]];
+function render(t) { let f = SHOTS[0]; for (const q of SHOTS) if (t >= q[0] - 1e-6) f = q; f[1](t); screenSpace(); vignette(.16); let y = CAPY[0][1]; for (const q of CAPY) if (t >= q[0]) y = q[1]; captions(t, { key: KEYW, y, size: 92 }); }

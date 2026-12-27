@@ -43,6 +43,13 @@ Rules learnt the hard way:
 - He holds things: see Grips in `engine/SYSTEMS.md`.
 - `v08/press.js`: the face-on-glass drawing, front and side.
 
+## Added in V7
+
+- He moves at human speed. Acting uses `engine/stage/perform7.js`; the numbers and rules are in `engine/PERFORMANCE.md`.
+- He breathes, shifts his weight, blinks irregularly, and looks before he moves.
+- His feet stay planted. He picks a foot up to change stance.
+- Same face, clothes, hair and emblem as V6.
+
 ## Known limits
 
 - `tiltView` bends the finished drawing in strips. Good for shots under about a second and a half; it is not a true drawing from above.

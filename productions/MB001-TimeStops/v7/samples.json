@@ -1,0 +1,64 @@
+{
+ "voice": "am_fenrir",
+ "rate": 3.1,
+ "thoughts": [
+  {
+   "id": "A_natural",
+   "text": "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move. And walking? Good luck pushing through air that refuses to get out of your way.",
+   "rows": [
+    330,
+    360,
+    390
+   ],
+   "mixes": [
+    null
+   ],
+   "rate": 3.1,
+   "say": [
+    "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move. And walking? Good luck pushing through air that refuses to get out of your way."
+   ]
+  },
+  {
+   "id": "B_enthusiastic",
+   "text": "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move. And walking? Good luck pushing through air that refuses to get out of your way.",
+   "rows": [
+    90,
+    400,
+    420
+   ],
+   "mixes": [
+    {
+     "am_puck": 0.6
+    },
+    {
+     "am_puck": 0.85
+    }
+   ],
+   "rate": 3.4,
+   "say": [
+    "Still, at least you can breathe! Actually, that's a problem too! Normally, your diaphragm moves down, expanding your lungs, and lowering the pressure inside. Air flows in! Unless, the air refuses to move. And walking? Good luck pushing through air, that refuses to get out of your way!"
+   ]
+  },
+  {
+   "id": "C_dry",
+   "text": "Still, at least you can breathe. Actually, that's a problem too. Normally, your diaphragm moves down, expanding your lungs and lowering the pressure inside. Air flows in. Unless the air refuses to move. And walking? Good luck pushing through air that refuses to get out of your way.",
+   "rows": [
+    240,
+    280,
+    320
+   ],
+   "mixes": [
+    {
+     "am_michael": 0.6
+    },
+    {
+     "am_michael": 0.35
+    }
+   ],
+   "rate": 2.9,
+   "say": [
+    "Still... at least, you can breathe. Actually... that's a problem, too. Normally, your diaphragm moves down, expanding your lungs, and lowering the pressure inside. Air flows in. Unless... the air refuses to move. And, walking? Good luck, pushing through air that refuses to get out of your way."
+   ]
+  }
+ ]
+}
