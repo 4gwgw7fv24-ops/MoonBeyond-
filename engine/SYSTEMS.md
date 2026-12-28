@@ -36,12 +36,13 @@ Everything is a pure function of time: the same second always draws the same fra
 | Props | `apple coffee houseplant` in `world.js`; `mug book laptop phone pizza` in the MB001 scenes | |
 | Captions | `engine/stage/captions.js` | Word-timed. `key: /^(words)\b/i` colours only the words that matter |
 | **Connected voice** | `engine/audio/narrate.py`, `assemble.py` | One take per whole thought, chosen by word check, melody and variety. Lays it on a timeline and writes every word's time |
+| **Directed voice** | `engine/audio/open_voice.py` once, then `direct.py script.json out/` | Every word can be given its own length, stress, melody and pause before any sound is made. Nothing recorded is stretched |
 | **Choosing takes** | `engine/audio/narrate.py --keep`, then `choose.py reference.wav takes/ id...` | Compares each take with a recording the owner approved: pace, melody, loudness, sentence endings, pauses. It narrows the choice, it does not judge humanity |
 | **True silence** | `M.mute = [(from, to)]` in a score file | Cuts every bus after the reverb, with short fades. For moments when the story says there is no sound |
-| **Seasons and ten years** | `seasons`, `phone`, `decade` in `productions/MB001-TimeStops/v8/film/80_home.js` | Light, blossom, leaves and snow, a phone going out of date. MoonBeyond's set, but the method suits any passage of time |
+| **Seasons and ten years** | `seasons`, `phone`, `decade` in `productions/MB001-TimeStops/v9/film/80_home.js` | Light, blossom, leaves and snow, a phone going out of date. MoonBeyond's set, but the method suits any passage of time |
 | **Instruments and effects** | `engine/audio/kit7.py` | Original guitar, electric piano, bass, pad, drums, and cloth, shoe, paper, switch, breath and motor sounds |
 | **Four-stem mix** | `engine/audio/mix4.py` | Narration, music, ambience, effects. Ducks under the voice, masters, proves the stems add up |
-| **Shared cues** | `productions/MB001-TimeStops/v8/cues.mjs` | Exports every event time from the picture so the score reads them. Move a scene and its sounds follow |
+| **Shared cues** | `productions/MB001-TimeStops/v9/cues.mjs` | Exports every event time from the picture so the score reads them. Move a scene and its sounds follow |
 | Voice (V4 to V6) | `engine/audio/perform.py`, `recut.py`, `words.py` | Direct takes, move finished lines without re-recording, time every word |
 | Sound | `engine/audio/cartoon.py` + a cue sheet | Up to seven stems: music, ambience, foley, movement, impacts, transitions, science. `mix.py` adds narration as the eighth, ducks and masters |
 | Build and check | `build.sh`, `sound.sh`, `engine/qa/qa.py` | Scene to checked MP4 |
@@ -49,7 +50,7 @@ Everything is a pure function of time: the same second always draws the same fra
 ## Making the next episode
 
 1. Fill in the sheet in `MOONBEYOND-STANDARD.md`, then write the script.
-2. Write `narration.json`, one entry per thought. Record it (`narrate.py`), set the pauses in `timing.json`, and run `build.sh lay`. That writes `edit.json`.
+2. Write `narration.json`, one entry per thought. Record it (`direct.py`, or `narrate.py` for quick drafts), set the pauses in `timing.json`, and run `build.sh lay`. That writes `edit.json`.
 3. Draw each scene as a function of time. Hang every beat on a spoken word.
 4. `build.sh still` to look. `gate`, `timing --gate`, `cap`, `keys.mjs` and `safe.mjs` to check. Then `sound` and `film`.
 5. Fill in the quality report. Stop for the owner.

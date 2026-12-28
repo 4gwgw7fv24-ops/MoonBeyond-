@@ -1,0 +1,150 @@
+{
+ "voice": "am_fenrir",
+ "rows": [
+  330
+ ],
+ "tempo": 0.805,
+ "rest": 0.68,
+ "thoughts": [
+  {
+   "id": "s1a",
+   "text": "What if you could stop time? Unlimited sleep. No deadlines. Just one tiny problem. If everything stopped... so would your brain.",
+   "say": "{1.28} What if you could *stop* **time?** |.45 {1.1} *Unlimited* sleep. v1 |.42 No *deadlines.* v1 |.45 {1.14} Just *one* **tiny** problem. v1 |.45 {1.45} If *everything* stopped... {1.2} |.42 so would your **brain.** v2",
+   "tempo": 0.76
+  },
+  {
+   "id": "s1b",
+   "text": "So let's pretend you're the exception.",
+   "say": "{1.1} So let's *pretend* |.14 you're the **exception.** v1",
+   "tempo": 0.76
+  },
+  {
+   "id": "s2a",
+   "text": "First, you're blind. Light travels in tiny packets called photons. When light bounces off an apple and enters your eyes, your retina converts it into electrical signals.",
+   "say": "{1.1} *First,* |.2 you're **blind.** v1.5 |.45 {1.12} Light travels in *tiny* *packets* |.12 called **photons.** v1 |.45 {1.1} When light *bounces* off an *apple* |.14 and enters your *eyes,* |.32 {1.14} your *retina* converts it |.06 into **electrical** signals. v1",
+   "tempo": 0.87
+  },
+  {
+   "id": "s2b",
+   "text": "Your brain turns those signals into a picture. No photons. No picture.",
+   "say": "{1.1} Your *brain* turns those signals |.1 into a **picture.** v1 |.45 {1.1} No *photons.* |.42 No **picture.** v2"
+  },
+  {
+   "id": "s3a",
+   "text": "It's also incredibly quiet. Sound travels through air because neighboring molecules pass vibrations along. If the air can't move, neither can the sound.",
+   "say": "{1.1} It's also **incredibly** quiet. v1 |.45 {1.1} *Sound* travels through air |.14 because *neighboring* molecules |.08 pass *vibrations* along. v1 |.45 {1.1} If the *air* can't move, |.3 *neither* can the **sound.** v2"
+  },
+  {
+   "id": "s4a",
+   "text": "Still, at least you can breathe. Actually... that's a problem too.",
+   "say": "{1.05} *Still,* |.15 at least you can **breathe.** v1 |.45 {1.1} *Actually...* |.42 that's a problem **too.** v1.5",
+   "tempo": 0.76
+  },
+  {
+   "id": "s4c",
+   "text": "Normally, your diaphragm moves down. Your chest expands, and the pressure inside your lungs drops. That's what draws air in.",
+   "say": "{1.1} *Normally,* |.16 your *diaphragm* moves **down.** v1 |.42 {1.25} Your {1.12} *chest* expands, |.25 and the *pressure* inside your lungs **drops.** v1.5 |.42 {1.08} *That's* what draws air **in.** v1"
+  },
+  {
+   "id": "s4b",
+   "text": "Unless the air itself can't move.",
+   "say": "{1.12} *Unless* |.1 the air *itself* |.05 **can't** move. v1"
+  },
+  {
+   "id": "s5a",
+   "text": "And walking?",
+   "say": "{1.12} And *walking?* ^1.6",
+   "tempo": 0.9,
+   "rows": [
+    330
+   ]
+  },
+  {
+   "id": "s5b",
+   "text": "You just ran into the atmosphere.",
+   "keep": "second half of audio/voices/v8_fenrir/takes/s5a.wav, unchanged"
+  },
+  {
+   "id": "s6a",
+   "text": "Okay. Freezing time? That's science fiction.",
+   "say": "{1.1} Okay. |.45 {1.06} *Freezing* time? ^3.5 |.36 That's science **fiction.** v2",
+   "tempo": 0.76
+  },
+  {
+   "id": "s6b",
+   "text": "But traveling into the future? We've actually done that.",
+   "say": "{1.12} {+.5} But *traveling* |.05 into the **future?** ^3 |.45 {+0} {1.1} We've **actually** *done* that. v1.5",
+   "tempo": 0.76
+  },
+  {
+   "id": "s7a",
+   "text": "Imagine a clock that uses light instead of hands. Every time the light travels up and back, that's one tick. Inside your spaceship, it goes straight up and down.",
+   "say": "{1.12} Imagine a *clock* |.1 that uses **light** instead of hands. v1 |.45 {1.08} Every time the light travels *up* |.1 and *back,* |.28 {1.15} that's **one** *tick.* v1 |.45 {1.08} Inside *your* spaceship, |.2 it goes *straight* up and *down.* v1",
+   "tempo": 0.96
+  },
+  {
+   "id": "s7b",
+   "text": "But someone watching from Earth sees something different. Your spaceship is moving, so the light travels diagonally. That's a longer journey.",
+   "say": "{1.08} But someone watching from *Earth* |.14 sees something **different.** v1 |.45 {1.1} Your spaceship is *moving,* |.25 so the light travels **diagonally.** v1 |.45 {1.12} That's a **longer** journey. v1",
+   "tempo": 0.9
+  },
+  {
+   "id": "s7c",
+   "text": "But we both measure the same speed of light in a vacuum. So from Earth, your clock takes longer to tick. That's time dilation.",
+   "say": "{1.1} But we *both* measure the **same** speed of light |.08 in a vacuum. v1 |.45 {1.1} So from *Earth,* |.2 your clock takes **longer** to tick. v1 |.45 {1.18} That's **time** *dilation.* v1.5",
+   "tempo": 0.98
+  },
+  {
+   "id": "s7d",
+   "text": "But on board? Everything feels completely normal.",
+   "say": "{1.1} But on **board?** ^4 |.45 {1.06} Everything feels completely **normal.** v2",
+   "tempo": 0.84
+  },
+  {
+   "id": "s8a",
+   "text": "In 1971, scientists flew atomic clocks around the world. When they returned, they disagreed with the clocks back home.",
+   "say": "{1.06} In *1971,* |.22 scientists flew **atomic** clocks |.06 around the *world.* v1 |.45 {1.08} When they *returned,* |.24 they **disagreed** |.08 with the clocks back *home.* v1",
+   "tempo": 0.76
+  },
+  {
+   "id": "s8b",
+   "text": "Only by billionths of a second. But enough to support Einstein's predictions.",
+   "say": "{1.08} Only by **billionths** of a second. v1 |.45 {1.06} But *enough* |.12 to support **Einstein's** predictions. v1.5",
+   "tempo": 0.76
+  },
+  {
+   "id": "s9a",
+   "text": "Gravity affects time, too. Standing up means your head ages slightly faster than your feet. Scientists have measured the effect over just thirty-three centimeters.",
+   "say": "{1.08} *Gravity* affects time, |.08 **too.** v1 |.45 {1.08} Standing up means your *head* ages slightly **faster** |.1 than your *feet.* v1 |.45 {1.08} Scientists have *measured* the effect |.14 over just **thirty-three** *centimeters.* v1.5",
+   "tempo": 0.86
+  },
+  {
+   "id": "s9b",
+   "text": "Congratulations. You're aging evenly.",
+   "say": "{1.1} {-1} Congratulations. v1 |.45 {1.1} You're aging *evenly.* v1.5",
+   "tempo": 0.9
+  },
+  {
+   "id": "s10a",
+   "text": "So take a one-year round trip at ninety-nine point five percent of light speed. Back on Earth, it's been ten.",
+   "say": "{1.08} So take a **one-year** round trip |.22 at ninety-nine point *five* percent of light speed. v1 |.45 {1.1} Back on *Earth,* |.35 it's been **ten.** v1",
+   "tempo": 0.84
+  },
+  {
+   "id": "s10b",
+   "text": "So, can you stop time? No.",
+   "say": "{1.1} *So,* |.18 can you *stop* **time?** ^3 |.45 {1.2} **No.** v2",
+   "tempo": 0.76,
+   "rows": [
+    330,
+    250
+   ]
+  },
+  {
+   "id": "s10c",
+   "text": "But you can take a shortcut into the future.",
+   "say": "{1.08} But you *can* take a *shortcut* into the **future.** v1.5",
+   "tempo": 0.86
+  }
+ ]
+}

@@ -14,11 +14,11 @@ from scipy import signal
 from concurrent.futures import ProcessPoolExecutor
 FS = 48000; HERE = os.path.dirname(os.path.abspath(__file__)); NUMS = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand point half percent'.split()
 def norm(s): s = re.sub(r'tres\b', 'ters', s.lower().replace('idealis', 'idealiz').replace('-', ' ')); return ''.join(w for w in re.findall('[a-z]+', s.replace("'", '')) if w not in NUMS)   # numbers come back as digits, so they are checked by eye in takes.json
-def boot(K, P, MOS):
+def boot(K, P, MOS, model=None):
     global SE, VO, TOK, G2, ASR, MM, NAMES; import onnxruntime as o, sherpa_onnx as so; from misaki import en, espeak
     TOK = {}
     for l in open(K + '/tokens.txt', encoding='utf8'): a, b = l.rstrip('\n').rsplit(' ', 1); TOK[a or ' '] = int(b)
-    q = o.SessionOptions(); q.intra_op_num_threads = 1; q.log_severity_level = 3; SE = o.InferenceSession(K + '/model.onnx', q, providers=['CPUExecutionProvider']); NAMES = SE.get_modelmeta().custom_metadata_map['speaker_names'].split(','); VO = np.fromfile(K + '/voices.bin', 'float32').reshape(-1, 510, 256)
+    q = o.SessionOptions(); q.intra_op_num_threads = 1; q.log_severity_level = 3; SE = o.InferenceSession(model or K + '/model.onnx', q, providers=['CPUExecutionProvider']); NAMES = SE.get_modelmeta().custom_metadata_map['speaker_names'].split(','); VO = np.fromfile(K + '/voices.bin', 'float32').reshape(-1, 510, 256)
     G2 = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False)); ASR = so.OfflineRecognizer.from_transducer(encoder=P + '/encoder.int8.onnx', decoder=P + '/decoder.int8.onnx', joiner=P + '/joiner.int8.onnx', tokens=P + '/tokens.txt', model_type='nemo_transducer', num_threads=1); MM = None
     if MOS:
         import torch, types; sys.path.insert(0, MOS); torch.set_num_threads(1); ta = types.ModuleType('torchaudio'); ta.functional = types.SimpleNamespace(resample=lambda w, orig_freq, new_freq: w); sys.modules['torchaudio'] = ta   # we already feed it 16 kHz

@@ -23,7 +23,7 @@ def find(ref, w): w, _, k = w.partition('#'); k = int(k or 1); hit = [i for i, q
 grp = lambda i: re.match(r'[a-z]+\d+', i)[0]   # s1a and s1b belong to the same thought, s1
 t = P['start']; parts, W, L, B, ln = [], [], [], {}, 0
 for q in P['plan']:
-    x, fs = sf.read(f"{a.takes}/{q.get('take', q['id'])}.wav", dtype='float64'); assert fs == 24000; x = trim(x); g = np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)); x = x * .12 / g; ref, T, heard = timed(x, S[q['id']]['text']); t += q.get('gap', 0); off = [0.] * len(ref); cuts = []; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')
+    f_ = f"{a.takes}/{q.get('take', q['id'])}"; x, fs = sf.read(f_ + ('.wav' if os.path.exists(f_ + '.wav') else '.flac'), dtype='float64'); assert fs == 24000; x = trim(x); g = np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)); x = x * .12 / g; ref, T, heard = timed(x, S[q['id']]['text']); t += q.get('gap', 0); off = [0.] * len(ref); cuts = []; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')
     for w, s in q.get('hold', {}).items():
         i = find(ref, w); lo = int((T[i] + .08) * 24000); hi = min(len(x), int((T[i + 1] + .12) * 24000)); runs = np.flatnonzero(np.diff(np.r_[0, (e[lo:hi] < .012).astype(int), 0])).reshape(-1, 2); r = max(runs, key=lambda z: z[1] - z[0]) if len(runs) else None; assert r is not None and r[1] - r[0] > 360, ('no silence after', w, q['id']); c = lo + int(r[0] + .6 * (r[1] - r[0])); print(f"      hold after {w}: {s} s, inside a pause of {(r[1] - r[0]) / 24:.0f} ms"); cuts.append((c, s))
     cuts.sort(); y, p = [], 0

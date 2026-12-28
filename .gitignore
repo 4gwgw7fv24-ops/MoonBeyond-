@@ -8,3 +8,5 @@ productions/*/previews/*.html
 productions/*/previews/*.wav
 productions/*/previews/*.picture.mp4
 productions/*/audio/stems/*/*.wav
+# from V9 on: rebuilt from the committed takes by `build.sh lay`. The committed edit.json, not a rebuild, holds the final word times
+productions/MB001-TimeStops/audio/voices/v9_fenrir/vo.wav

@@ -61,23 +61,33 @@ Set by the owner after V7. **Reference recording: `audio/voice-samples/V7_A_natu
 How we do that:
 
 - One narrator, one accent, one recording quality. The enthusiastic style is for real excitement only. The dry style is for short remarks.
-- Write short sentences, one idea each. About 2.5 to 3 words a second while speaking. MB001 V8 averages 2.95, V7 was 3.5.
+- Write short sentences, one idea each. **Two speeds matter, and they are different.** Overall speed is words divided by film length. Active speed is words divided by time actually speaking. A film full of pauses can score a relaxed overall speed while every sentence is still rushed. Measure both, sentence by sentence. Aim for about 145 to 160 active words a minute in hard explanations.
 - Never speed a recording up. If it does not fit, cut words or let the film run longer.
 - Record several takes of each thought. Compare them with the reference on pace, melody, sentence endings and pauses (`choose.py`), then check every word. A naturalness score alone never picks a take. The owner's ear is the final test.
 - If a take is misheard, change the sentence, not the voice.
+- Direct the voice word by word (`engine/audio/direct.py`): which word the sentence is about, where it breathes, how it lands, how fast *this* sentence goes. A flat instruction for the whole film sounds like reading.
+- Punctuation is direction. A full stop is a landing. A comma is a breath. An ellipsis is a thought changing. Leave 0.3 to 0.6 s between ideas and more after a joke.
+- Put the emphasis on the new word, not on the grammar: "called **photons**", "that's **one** tick".
+- Passing speech recognition, loudness or a naturalness score proves the words are clear. It does not prove the voice sounds human. Only a listener can.
 - In a joke, order matters: picture, silence, then the line. The narrator never describes what we are about to see.
 
 ## Length
 
 Whatever the story needs. MB001 runs about two minutes because its story needed it. That is not a rule for the next one.
 
-MB001 V8 is 127 seconds, about 26 of them without narration. Going past two minutes has to be earned by something the viewer enjoys watching.
+MB001 V9 is about two and a half minutes. That is its upper limit, not a target: a new episode should aim for 45 to 90 seconds. Going past two minutes has to be earned by something the viewer enjoys watching.
 
 ## Comedy
 
 Clever visual jokes, dry sarcastic narration, physical comedy, irony, consequences nobody saw coming, and background jokes that return. **The chess robot is the model:** it is never explained, it is always winning, and it rewards a second watch.
 
 Leave silence around the big jokes.
+
+**Setup, action, consequence, reaction.** A joke with no setup is a random event, and a joke with no reaction is not finished. V8 had pigeons with no reason to be there, a man lying down for no visible reason, and a robot that gained 48,000 wins without explanation. In V9 he plays to nobody and waits for applause, he looks at the higher clock and has an idea before he lies down, and the robot's opponents time out.
+
+- Show the **thought before the action**: he looks, he considers, he decides, he moves.
+- The joke must not undo the science. When he "beats" gravity the clocks keep the difference they already built up.
+- Background jokes may reward a second look. They may never move while something important is being explained.
 
 The hero is an unlucky volunteer. The narrator knows what is about to happen. He does not.
 
@@ -98,10 +108,14 @@ The hero is an unlucky volunteer. The narrator knows what is about to happen. He
 4. A reaction the joke depends on fills enough of the frame to read on a small phone.
 5. Nothing that must be read goes under the app's title, buttons or top bar. `safe.mjs` checks every frame it samples.
 6. The story should make sense with the sound off.
+7. A diagram builds in the order the narrator says it. Nothing appears before its sentence.
+8. The same thing means the same thing in every shot: one tick is one round trip everywhere.
+9. Moving numbers must be true at every moment, not only at the end.
+10. A label stays about half a second longer than it takes to read, then leaves before the next idea.
 
 ## Real and invented
 
-The narrator says it, not only the label. "That part was made up. This part isn't." The wall of frozen air is a joke with a premise, never a finding.
+The narrator says it, not only the label, and says exactly **which** part. "Freezing time? That's science fiction. But traveling into the future? We've actually done that." The wall of frozen air is a joke with a premise, never a finding.
 
 ## What we do not do
 
@@ -122,9 +136,10 @@ The narrator says it, not only the label. "That part was made up. This part isn'
 | What is the real discovery or measurement, and its source? | |
 | Which moment is funniest? | |
 | Which fact will they repeat to someone tomorrow? | |
+| What sets up each joke, and who reacts? | |
 | Could a curious 12 year old retell it? Would a 35 year old feel talked down to? | |
 
-The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V8.md`, with its source register in `reports/V8-science.md`. The V7 storyboard shows the layout of a full one.
+The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V9.md`, with its source register in `reports/V9-science.md`. The V7 storyboard shows the layout of a full one.
 
 ## Checks before the owner sees it
 
@@ -135,6 +150,10 @@ The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V8.
 5. Labels and captions read at phone size, clear of faces, hands, diagrams and the app's own buttons.
 6. Dark scenes read on a dim screen.
 7. Say plainly what was not tested. A machine check is not proof that something is funny.
+8. **Keep technical and artistic review apart.** "All checks pass" means nothing is broken. It says nothing about whether the film is good. Report the two in separate sections.
+9. For each source say: read in full, summary only, or search result only.
+
+The step-by-step version is `engine/EPISODE-CHECKLIST.md`.
 
 ## Always improving, never endlessly polishing
 
@@ -146,7 +165,7 @@ Set by the owner after V7.
 4. Every new episode starts at the quality of the last one. Never below it.
 5. The goal is a catalogue that keeps getting better, not one film refined forever.
 
-**The current benchmark is MB001 V8.** After each version, ask: what would a viewer notice that they did not notice last time? If the honest answer is nothing, stop.
+**The current benchmark is MB001 V9.** After each version, ask: what would a viewer notice that they did not notice last time? If the honest answer is nothing, stop.
 
 | Lesson from MB001 | Rule it became |
 |---|---|
@@ -156,6 +175,10 @@ Set by the owner after V7.
 | V6: everything moved like fast-forward | Eyes, head, body, hands. Human speeds, measured |
 | V7: the voice hurried through the best facts | Narration is a performance |
 | V8: two ideas on screen at once in the light clock | Labels take turns. One idea per beat |
+| V8: relaxed on average, rushed inside each sentence | Measure active speed per sentence, direct every word |
+| V8: jokes without a setup | Setup, action, consequence, reaction |
+| V8: ship and Earth numbers disagreed on the way to the right answer | A counter is true at every frame |
+| V1 to V9: nine versions of one film | Two reviews by the owner per episode: script, then preview |
 
 ## Tools that enforce it
 
@@ -163,6 +186,7 @@ Set by the owner after V7.
 |---|---|
 | Definitions, real and imagined labels, magnifying glass, photon and molecule drawings | `engine/stage/teach.js` |
 | One table that cuts both picture and sound | `edit.json` in the production's film folder |
+| Word-by-word direction of the voice | `engine/audio/direct.py`, `open_voice.py` |
 | Connected narration, choosing takes against the reference, word checks, timing | `engine/audio/narrate.py`, `choose.py`, `assemble.py` |
 | Motion checks | `engine/qa/gates3.mjs`, `cap3.mjs`, `timing.mjs`, `keys.mjs` |
 | Labels against the app's buttons, size, overlap, contrast | `engine/qa/safe.mjs` |

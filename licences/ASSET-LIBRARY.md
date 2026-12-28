@@ -41,7 +41,9 @@ Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. 
 
 **V8 adds no outside asset.** Voice: Kokoro, Fenrir. One passage ("Still, at least you can breathe... Air flows in.") is the approved V7 Sample A recording. Falling leaves, blossom, snow and the phone are original drawings. The takes were chosen with a new script written here (`choose.py`), and checked with the same tools as V7.
 
-Tools that helped make the V7 and V8 voice. None of their files is inside the film:
+**V9 adds no outside picture, sound or motion file.** Voice: the same Kokoro model and Fenrir voice. `engine/audio/open_voice.py` edits a copy of the model so that the length and melody of each word can be directed. Apache-2.0 allows this. The edited copy is not in this repository, the script that makes it is. Three science textbooks from OpenStax (Creative Commons) were read for facts only.
+
+Tools that helped make the V7, V8 and V9 voice. None of their files is inside the film:
 
 | Tool | Used for | Licence |
 |---|---|---|
@@ -52,7 +54,7 @@ Tools that helped make the V7 and V8 voice. None of their files is inside the fi
 | sherpa-onnx with NVIDIA Parakeet TDT 0.6b v2 | Checks that every word was said | Apache-2.0; model CC BY 4.0 |
 | SpeechMOS (UTMOS) | Helped rank takes by how natural they sound | MIT |
 
-Remotion is **not** used in V4 to V8, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
+Remotion is **not** used in V4 to V9, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 
