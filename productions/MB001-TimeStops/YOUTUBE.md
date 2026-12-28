@@ -1,6 +1,6 @@
 # MB001: proposed YouTube copy
 
-Proposal only. Nothing has been published. This is the V9 version.
+**Replaced by [`final/MB001_YOUTUBE.md`](final/MB001_YOUTUBE.md), the version to upload with.** This page is the V9 proposal, kept for reference. Nothing has been published.
 
 **Title:** What If You Could Stop Time? (You'd Go Blind)
 

@@ -44,6 +44,9 @@ Added after V7. The character must look as if he thinks, then moves.
 4. Stillness is acting. If the narrator is explaining something hard, he keeps still.
 5. If a joke needs more time, give it more time. Never speed it up to fit.
 6. Only impacts, falls and real sprints may be fast, and they are listed by name in the check.
+7. **Weight.** The body arrives first, then the arms, then cloth and hair. A hand that pushes, leans or grips must touch what it pushes. After a fall or a hit, give him a moment to recover before the next thing happens.
+8. Nothing changes in a single frame except a cut, a lamp or a printed number. A hand that swaps layers or a mouth that swaps shape reads as a mistake, even when nobody can say why. `steps.py` finds them.
+9. Blur only what is truly fast, in short named windows, and never across a cut or an impact.
 
 ## Narration is a performance
 
@@ -66,6 +69,9 @@ How we do that:
 - Record several takes of each thought. Compare them with the reference on pace, melody, sentence endings and pauses (`choose.py`), then check every word. A naturalness score alone never picks a take. The owner's ear is the final test.
 - If a take is misheard, change the sentence, not the voice.
 - Direct the voice word by word (`engine/audio/direct.py`): which word the sentence is about, where it breathes, how it lands, how fast *this* sentence goes. A flat instruction for the whole film sounds like reading.
+- **Every pause must reach silence.** A machine voice likes to fill a gap with a hum, a breath or half a syllable. That is the "strange noise after the word" the owner heard in V9: 5 of its 56 pauses never went silent and 4 more had a stray sound inside. `engine/qa/voice.py` listens to every one. The limit is zero.
+- A pause is made of silence, never by stretching the last word or the full stop.
+- Repair the line, not the film. V10 kept every take the owner had approved and recorded only the others again, in the same voice.
 - Punctuation is direction. A full stop is a landing. A comma is a breath. An ellipsis is a thought changing. Leave 0.3 to 0.6 s between ideas and more after a joke.
 - Put the emphasis on the new word, not on the grammar: "called **photons**", "that's **one** tick".
 - Passing speech recognition, loudness or a naturalness score proves the words are clear. It does not prove the voice sounds human. Only a listener can.
@@ -73,9 +79,7 @@ How we do that:
 
 ## Length
 
-Whatever the story needs. MB001 runs about two minutes because its story needed it. That is not a rule for the next one.
-
-MB001 V9 is about two and a half minutes. That is its upper limit, not a target: a new episode should aim for 45 to 90 seconds. Going past two minutes has to be earned by something the viewer enjoys watching.
+Whatever the story needs. MB001 runs 2 minutes 41 because its story and its pauses needed it. That is an upper limit, not a target: a new episode should aim for 45 to 90 seconds. Going past two minutes has to be earned by something the viewer enjoys watching.
 
 ## Comedy
 
@@ -99,6 +103,13 @@ The hero is an unlucky volunteer. The narrator knows what is about to happen. He
 - When the story says silence, the file is silent: no hum, no hiss, no reverb tail. Establish it first, so nobody thinks the app broke.
 - Quiet under difficult science, loud for launches, impacts and the passing of time. If everything is loud, nothing is.
 - Four separate files: narration, music, ambience, effects. They must add up to the finished mix.
+
+## Light
+
+1. One light, one direction, in each place. He is lit by the same light as the room, and his shadow agrees with it.
+2. Light says what is happening: warm when time runs, blue and still when it stops, dark and lit by instruments on the ship.
+3. Darker and softer behind him, so he stands out without an outline trick.
+4. Small lamps come on and go out gently. If a viewer looks at the background during an explanation, it is too busy.
 
 ## Camera and labels
 
@@ -139,7 +150,7 @@ The narrator says it, not only the label, and says exactly **which** part. "Free
 | What sets up each joke, and who reacts? | |
 | Could a curious 12 year old retell it? Would a 35 year old feel talked down to? | |
 
-The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V9.md`, with its source register in `reports/V9-science.md`. The V7 storyboard shows the layout of a full one.
+The finished example for MB001 is `productions/MB001-TimeStops/script/SCRIPT-V10.md`, with its source register in `reports/V10-science.md`. The V7 storyboard shows the layout of a full one.
 
 ## Checks before the owner sees it
 
@@ -165,7 +176,7 @@ Set by the owner after V7.
 4. Every new episode starts at the quality of the last one. Never below it.
 5. The goal is a catalogue that keeps getting better, not one film refined forever.
 
-**The current benchmark is MB001 V9.** After each version, ask: what would a viewer notice that they did not notice last time? If the honest answer is nothing, stop.
+**The current benchmark is the MB001 final master (V10).** After each version, ask: what would a viewer notice that they did not notice last time? If the honest answer is nothing, stop.
 
 | Lesson from MB001 | Rule it became |
 |---|---|
@@ -178,7 +189,13 @@ Set by the owner after V7.
 | V8: relaxed on average, rushed inside each sentence | Measure active speed per sentence, direct every word |
 | V8: jokes without a setup | Setup, action, consequence, reaction |
 | V8: ship and Earth numbers disagreed on the way to the right answer | A counter is true at every frame |
-| V1 to V9: nine versions of one film | Two reviews by the owner per episode: script, then preview |
+| V9: a strange noise after some words | Every pause must reach silence. Measured, limit zero |
+| V7 to V9: his hand vanished from the button in one frame, and three versions missed it | Look for sudden changes, not only for broken frames |
+| V7 to V9: his guitar drifted out of his hands with nobody holding it | A thing moves only when something moves it. Look at every handover as a row of frames, not as one still |
+| V9: the wall calendar was a year ahead of the counter above it | Two counters on screen for the same thing always show the same number |
+| V1 to V10: ten versions of one film | Two reviews by the owner per episode: script, then preview. After approval, go straight to the master |
+| V10: colour from the floor looked like a stain on his trousers, and a caption was hiding it | Look at him full size with the captions off. An effect that reads as a mark on him comes off |
+| V10: the master is drawn in five-second parts | A late correction redraws only the parts it touches. No full revision for a small fault |
 
 ## Tools that enforce it
 
@@ -191,5 +208,8 @@ Set by the owner after V7.
 | Motion checks | `engine/qa/gates3.mjs`, `cap3.mjs`, `timing.mjs`, `keys.mjs` |
 | Labels against the app's buttons, size, overlap, contrast | `engine/qa/safe.mjs` |
 | Four stems and the final mix | `engine/audio/mix4.py` |
+| Pauses that are really silent | `engine/qa/voice.py` |
+| Nothing jumps, vanishes or swaps in one frame | `engine/qa/steps.py` |
 | No black strips at the edge of a set | `engine/qa/edges.py` |
+| The delivered file itself: size, colour tags, loudness, black and frozen frames, metadata, checksum | `engine/qa/qa.py --master` |
 | The permanent bedroom | `characters/conan/home/README.md` |

@@ -11,7 +11,7 @@ const note7 = (s, x, y, u, z = 40, fg = '#FFFFFF', bg = '#0E2338') => { if (u <=
 const io = (t, a, b) => ramp3(a, b, t), fade = (t, a, b, c, d) => ramp3(a, b, t) * (1 - ramp3(c, d, t));
 /* camera from keys [time, [x, y, zoom]]: zoom eases in log space so pushes feel even */
 const cam7 = (t, K) => { const c = lerpK(t, K.map(([a, [x, y, z]]) => [a, [x, y, Math.log(z)]])); return [c[0], c[1], Math.exp(c[2]), 0, 0]; };
-const HIT7 = [], CUT7 = [], OK7 = [];
+const HIT7 = [], CUT7 = [], OK7 = [], BL7 = [];      // BL7: [from, to, instants per frame, shutter] = motion blur, only where something moves faster than the eye can follow
 /* below the painted plate the same floorboards run on towards us. (Up to V9 the plate was cut there and showed joists, which drew the eye to nothing.) */
 const apron7 = () => { const p = PLATES.home, y = p.y + p.im.height / p.k - 5, g = ctx.createLinearGradient(0, y, 0, y + 900); g.addColorStop(0, '#E98F47'); g.addColorStop(.35, '#D98140'); g.addColorStop(1, '#9A5529'); ctx.fillStyle = g; ctx.fillRect(-900, y, 5200, 1500); let Y = y + 44; for (let i = 0; i < 14; i++) { const d = 52 + i * 15, h = 13 + i * 4; ctx.globalAlpha = .5 - .02 * i; const Q = new Path2D(); Q.moveTo(-900, Y); for (let x = -900; x <= 4300; x += 260) Q.lineTo(x, Y + 2.4 * Math.sin(x * .004 + i * 2)); Q.lineTo(4300, Y + h); for (let x = 4300; x >= -900; x -= 260) Q.lineTo(x, Y + h + 2.4 * Math.sin(x * .005 + i * 3)); Q.closePath(); fill(Q, '#B0693180'); Y += d; } ctx.globalAlpha = 1; };
 { const back_ = HOME.back; HOME.back = (c, ...a) => { const r = back_(c, ...a); HOME.cam(c); if (c[1] + 1000 / c[2] > 1880) apron7(); return r; }; }

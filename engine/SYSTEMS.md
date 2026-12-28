@@ -21,7 +21,15 @@ Everything is a pure function of time: the same second always draws the same fra
 | Hair and cap gate | `engine/qa/cap3.mjs` | 584 head poses and faces; fails if any hair shows through |
 | Edge gate | `engine/qa/edges.py` | Finds black strips where the camera sees past a set |
 | Window glass that reflects | `engine/blender/glass.py` | Mask plate for reflections that slide as the camera moves |
-| Fast renderer | `engine/stage/render3.mjs` | Several browsers at once, 30 fps |
+| Fast renderer, for previews | `engine/stage/render3.mjs` | Several browsers at once, 30 fps |
+| **Master renderer** | `engine/stage/render4.mjs page.html parts/ out.mp4` | Draws larger and scales down, averages several instants inside the windows listed in `window.BLUR`, and keeps finished five-second parts so that a correction redraws only its own |
+| **Sudden-change finder** | `engine/qa/steps.py film.mp4 --skip=1440,1620 --out=pairs.jpg` | Lists everything that changes in a single frame and draws before and after side by side. A person decides which are mistakes |
+| **Delivery files** | `engine/stage/deliver.sh picture.mp4 mix.wav out.mp4 [kbit] [width] [audio kbit]` | Two-pass H.264 with the right tags for YouTube, no personal metadata. The same script makes the phone copy |
+| **Finished-file check** | `engine/qa/qa.py film.mp4 --size 1080x1920 --master` | Size, rate, length, loudness, black and frozen frames, colour tags, keyframes, metadata, checksum. `--dark` and `--still` name the deliberate ones |
+| **Subtitles** | `engine/audio/srt.py words.json out.srt` | Subtitle file from the same word times as the picture. Spoken words only |
+| **Pause checker** | `engine/qa/voice.py vo.wav words.json` | Fails a pause that never falls silent and any sound left inside one |
+| **Light for a place** | `productions/MB001-TimeStops/v10/film/05_light.js`, `06_room.js`, `characters/conan/v10/look.js` | One table per place: direction, colour and strength of the light, used for the room, for him and for his shadow |
+| **Thumbnail** | `engine/stage/thumb.mjs page.html out.png t "TEXT" --crop=x,y,w` | Any moment of the film with a title, drawn from the source |
 | Soft background | `soften(px)` in `kit3.js` | One cheap blur of everything drawn so far |
 | Lit sets | `engine/blender/plate.py` + a production's `sets/*.py` | Describe boxes, tubes and signs; get an inked, lit WebP with transparency in one to two minutes |
 | Street camera | `depth(c, d, fn)`, `groundPlane` in `engine/stage/world.js` | One pinhole camera `c = [x, y, zoom, shake]`; parallax comes free from distance `d` |
@@ -37,6 +45,7 @@ Everything is a pure function of time: the same second always draws the same fra
 | Captions | `engine/stage/captions.js` | Word-timed. `key: /^(words)\b/i` colours only the words that matter |
 | **Connected voice** | `engine/audio/narrate.py`, `assemble.py` | One take per whole thought, chosen by word check, melody and variety. Lays it on a timeline and writes every word's time |
 | **Directed voice** | `engine/audio/open_voice.py` once, then `direct.py script.json out/` | Every word can be given its own length, stress, melody and pause before any sound is made. Nothing recorded is stretched |
+| **Voice from elsewhere** | `engine/audio/import_voice.py`, guide `engine/audio/ELEVENLABS.md` | Takes finished recordings in any format, finds the start and end of every word, reports words that were not said, and hands them to the same timeline |
 | **Choosing takes** | `engine/audio/narrate.py --keep`, then `choose.py reference.wav takes/ id...` | Compares each take with a recording the owner approved: pace, melody, loudness, sentence endings, pauses. It narrows the choice, it does not judge humanity |
 | **True silence** | `M.mute = [(from, to)]` in a score file | Cuts every bus after the reverb, with short fades. For moments when the story says there is no sound |
 | **Seasons and ten years** | `seasons`, `phone`, `decade` in `productions/MB001-TimeStops/v9/film/80_home.js` | Light, blossom, leaves and snow, a phone going out of date. MoonBeyond's set, but the method suits any passage of time |

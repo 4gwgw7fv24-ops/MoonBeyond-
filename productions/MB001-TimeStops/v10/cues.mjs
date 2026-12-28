@@ -1,4 +1,4 @@
-// Writes v9/cues.json: every instant the sound needs, read out of the picture itself so sound and picture cannot drift apart. usage: node cues.mjs page.html out.json
+// Writes v10/cues.json: every instant the sound needs, read out of the picture itself so sound and picture cannot drift apart. usage: node cues.mjs page.html out.json
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { pathToFileURL } from 'node:url';
 const pw = createRequire('/opt/node22/lib/node_modules/x.js')('playwright'), [page, out] = process.argv.slice(2), b = await pw.chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--allow-file-access-from-files'] }), p = await b.newPage();
 await p.goto(pathToFileURL(path.resolve(page)).href + '?clean=1'); await p.waitForFunction('window.OPENER && OPENER.ready', { timeout: 60000 });

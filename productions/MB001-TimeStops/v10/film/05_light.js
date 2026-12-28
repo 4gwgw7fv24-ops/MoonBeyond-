@@ -8,7 +8,7 @@ const LT = {
   streetStill: { d: [-.6, .8], c: [.55, .76, 1], k: .6, w: .34, up: .08, down: [0, .012, .03] },
   lab: { d: [-.6, .8], c: [.8, .9, 1], k: .4, w: .3, up: .06, down: [0, 0, 0] },
   /* on board: blue Earthlight from the window behind him, a little green from the panels below */
-  ship: { d: [-.5, .86], c: [.45, .72, 1], k: .7, w: .4, up: .05, down: [.0, .03, .035] },
+  ship: { d: [-.3, .95], c: [.5, .8, 1], k: .95, w: .46, up: .07, down: [.0, .05, .06] },
   cabin: { d: [-.8, .6], c: [.95, .92, .8], k: .55, w: .32, up: .08, down: [.03, .02, .01] },
 };
 const litBy = (a, b = null, u = 0) => { const q = clamp(u); LIGHT7.now = !b || q <= 0 ? a : { d: a.d.map((v, i) => lerp(v, b.d[i], q)), c: a.c.map((v, i) => lerp(v, b.c[i], q)), k: lerp(a.k, b.k, q), w: lerp(a.w, b.w, q), up: lerp(a.up, b.up, q), down: a.down.map((v, i) => lerp(v, b.down[i], q)) }; };

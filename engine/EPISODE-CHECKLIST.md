@@ -24,7 +24,9 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 - [ ] Written as directed lines: the important word, the breath, the landing, the pace (`audio/direct.py`)
 - [ ] Every word recognised correctly
 - [ ] Active speed checked **sentence by sentence**. Hard explanations about 145 to 160 words a minute
-- [ ] No stray sound after the last word of a line. No breath cut in half
+- [ ] `qa/voice.py`: every pause reaches silence, no stray sound after a word. Limit zero
+- [ ] A line that fails is recorded again on its own, in the same voice. Approved lines are left alone
+- [ ] If the voice comes from elsewhere (`audio/ELEVENLABS.md`): `audio/import_voice.py` brings the files in and finds every word
 - [ ] Someone has listened to it
 
 ## 3. Timeline
@@ -35,10 +37,13 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 ## 4. Picture
 
 - [ ] Existing sets, poses, reactions and diagrams used first. Anything new is built to be used again
-- [ ] Eyes, thought, body, hands. Contacts touch, feet do not slide, props are where they were left
+- [ ] Eyes, thought, body, hands. Contacts touch, feet do not slide, props are where they were left, and nothing moves unless something moves it
 - [ ] One thing to look at. Background calm during explanations
+- [ ] One light and one direction in each place, on him as well as on the room
+- [ ] Motion blur only in named windows on fast actions, never across a cut
 - [ ] Diagrams build in the order of the sentence. Numbers true at every frame
-- [ ] Still sheets reviewed scene by scene **before** any full render
+- [ ] A label never covers the thing it names
+- [ ] Still sheets reviewed scene by scene **before** any full render: him at full size, once with the captions off, and every pick-up, put-down and cap change as a row of close frames
 
 ## 5. Sound
 
@@ -50,7 +55,7 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 
 ## 6. Checks, run together
 
-`gates3` body, `timing` speeds, `keys` order, `safe` labels, `cap3` hair and cap, speech recognition on the finished mix, loudness, picture edges, frozen and missing frames, private names, metadata, licences.
+`gates3` body, `timing` speeds, `keys` order, `safe` labels, `cap3` hair and cap, `steps` sudden changes, `voice` pauses, speech recognition on the finished mix, loudness, picture edges, frozen and missing frames, private names, metadata, licences. Speeds are measured again after every change of timing.
 
 - [ ] A technical list (is anything broken?) and a separate artistic list (is it good?)
 - [ ] What was not tested is written down
@@ -58,6 +63,9 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 ## 7. Preview (the owner approves this), then the master
 
 - [ ] One 720 x 1280 preview. One round of notes. Then the 1080 x 1920 master, drawn fresh from the source, never enlarged from the preview
+- [ ] Master: `stage/render4.mjs`. It draws every frame half as large again and scales it down for smooth outlines, adds the motion blur, and works in five-second parts, so a correction redraws only its own part
+- [ ] Delivery files: `stage/deliver.sh` for the master and the phone copy, `audio/srt.py` for the subtitles
+- [ ] Checks are run on the finished file, not only on the page it came from: `qa/qa.py --master`, `steps`, `edges`, and one frame a second looked at in sheets
 - [ ] Private upload, looked at on a real phone inside the app
 - [ ] Title, description, sources and attribution ready
 
@@ -69,5 +77,5 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 2. **Reuse first.** Of every four, one may add a new set or a new diagram. The other three use what exists.
 3. **Keep a shelf of parts:** reactions, reveals, clocks, molecules, the eye, the light clock, impact and fall. Add each new one to `engine/README.md` when it is made.
 4. **Short by default.** A 150 second film takes roughly three times the drawing of a 50 second one.
-5. **Two owner reviews an episode,** script and preview. MB001 needed nine versions because it was also building the engine.
+5. **Two owner reviews an episode,** script and preview. MB001 needed ten versions because it was also building the engine.
 6. Start at one or two a week, time the real work, then decide on twenty.

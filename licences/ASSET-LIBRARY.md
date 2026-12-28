@@ -43,7 +43,23 @@ Credit line: "The data used in this project was obtained from mocap.cs.cmu.edu. 
 
 **V9 adds no outside picture, sound or motion file.** Voice: the same Kokoro model and Fenrir voice. `engine/audio/open_voice.py` edits a copy of the model so that the length and melody of each word can be directed. Apache-2.0 allows this. The edited copy is not in this repository, the script that makes it is. Three science textbooks from OpenStax (Creative Commons) were read for facts only.
 
-Tools that helped make the V7, V8 and V9 voice. None of their files is inside the film:
+**V10, the final master, adds no outside picture, sound or motion file.** Voice: the same Kokoro model and Fenrir voice. The rhythm half of the style is blended with two other Kokoro voices, Heart and Michael (same Apache-2.0 licence). The half that decides whose voice it is stays Fenrir. New in V10 and original: the room and cabin light, the wall reactions, the motion blur, the redrawn diagrams, the sound cues.
+
+## MB001 final master: commercial position
+
+| In the finished film | Licence | May be monetized | Duty |
+|---|---|---|---|
+| Motion capture behind the sprint into the wall (CMU) | Free for commercial use | Yes | **Credit line in the description.** It is in `MB001_YOUTUBE.md` |
+| Narrator, Kokoro voice Fenrir | Apache-2.0 | Yes | None for the audio |
+| Captions and labels, Bricolage Grotesque | SIL OFL | Yes | None in the film |
+| Coastlines on the globe, Natural Earth | Public domain | Yes | None |
+| Music and every sound effect | Original, made in code here | Yes | None |
+| Rooms, street, spaceship, props, diagrams, animation | Original, drawn in code here | Yes | None |
+| Character design and the emblem on his jumper | Owner's artwork, made with ChatGPT | Yes, on the terms as reported in search results | See the four open points below. No trademark search has been done |
+
+Nothing in the film is non-commercial, editorial-only or of unknown origin. Not used: Anything2Explainer, Paint MV, Remotion, fal, ElevenLabs, HyperFrames, any stock music.
+
+Tools that helped make the V7 to V10 voice. None of their files is inside the film:
 
 | Tool | Used for | Licence |
 |---|---|---|
@@ -54,7 +70,7 @@ Tools that helped make the V7, V8 and V9 voice. None of their files is inside th
 | sherpa-onnx with NVIDIA Parakeet TDT 0.6b v2 | Checks that every word was said | Apache-2.0; model CC BY 4.0 |
 | SpeechMOS (UTMOS) | Helped rank takes by how natural they sound | MIT |
 
-Remotion is **not** used in V4 to V9, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
+Remotion is **not** used in V4 to V10, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
 ## Owner-supplied artwork: provenance
 

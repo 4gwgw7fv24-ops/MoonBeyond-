@@ -1,0 +1,271 @@
+1
+00:00:00,152 --> 00:00:01,900
+What if you could stop time?
+
+2
+00:00:02,002 --> 00:00:03,450
+Unlimited sleep.
+
+3
+00:00:03,527 --> 00:00:04,775
+No deadlines.
+
+4
+00:00:04,837 --> 00:00:06,710
+Just one tiny problem.
+
+5
+00:00:06,892 --> 00:00:08,390
+If everything stopped...
+
+6
+00:00:08,592 --> 00:00:10,015
+so would your brain.
+
+7
+00:00:10,150 --> 00:00:12,598
+So let's pretend
+you're the exception.
+
+8
+00:00:12,646 --> 00:00:14,244
+First, you're blind.
+
+9
+00:00:14,441 --> 00:00:17,689
+Light travels in tiny
+packets called photons.
+
+10
+00:00:17,841 --> 00:00:20,876
+When light bounces off
+an apple and enters your eyes,
+
+11
+00:00:20,916 --> 00:00:23,960
+your retina converts
+it into electrical signals.
+
+12
+00:00:24,000 --> 00:00:27,173
+Your brain turns those
+signals into a picture.
+
+13
+00:00:27,475 --> 00:00:28,848
+No photons.
+
+14
+00:00:28,975 --> 00:00:30,148
+No picture.
+
+15
+00:00:30,465 --> 00:00:32,801
+It's also incredibly quiet.
+
+16
+00:00:32,963 --> 00:00:34,823
+Sound travels
+through air because
+
+17
+00:00:34,863 --> 00:00:37,886
+neighboring molecules
+pass vibrations along.
+
+18
+00:00:38,088 --> 00:00:41,086
+If the air can't move,
+neither can the sound.
+
+19
+00:00:44,454 --> 00:00:46,552
+Still, at least you can breathe.
+
+20
+00:00:46,874 --> 00:00:47,822
+Actually...
+
+21
+00:00:48,044 --> 00:00:49,692
+that's a problem too.
+
+22
+00:00:49,809 --> 00:00:52,457
+Normally,
+your diaphragm moves down.
+
+23
+00:00:52,584 --> 00:00:54,044
+Your chest expands,
+
+24
+00:00:54,084 --> 00:00:56,682
+and the pressure inside
+your lungs drops.
+
+25
+00:00:56,834 --> 00:00:58,707
+That's what draws air in.
+
+26
+00:00:58,755 --> 00:01:01,428
+Unless the air
+itself can't move.
+
+27
+00:01:01,756 --> 00:01:02,979
+And walking?
+
+28
+00:01:05,224 --> 00:01:07,613
+You just ran into
+the atmosphere.
+
+29
+00:01:10,846 --> 00:01:11,794
+Okay.
+
+30
+00:01:11,896 --> 00:01:13,144
+Freezing time?
+
+31
+00:01:13,271 --> 00:01:14,969
+That's science fiction.
+
+32
+00:01:15,303 --> 00:01:17,420
+But traveling into the future?
+
+33
+00:01:17,622 --> 00:01:19,345
+We've actually done that.
+
+34
+00:01:19,543 --> 00:01:22,766
+Imagine a clock that uses
+light instead of hands.
+
+35
+00:01:22,893 --> 00:01:26,516
+Every time the light travels
+up and back, that's one tick.
+
+36
+00:01:26,668 --> 00:01:29,941
+Inside your spaceship,
+it goes straight up and down.
+
+37
+00:01:30,021 --> 00:01:33,409
+But someone watching from
+Earth sees something different.
+
+38
+00:01:33,531 --> 00:01:37,404
+Your spaceship is moving, so
+the light travels diagonally.
+
+39
+00:01:38,156 --> 00:01:39,754
+That's a longer journey.
+
+40
+00:01:39,814 --> 00:01:43,252
+But we both measure the same
+speed of light in a vacuum.
+
+41
+00:01:43,379 --> 00:01:46,427
+So from Earth, your clock
+takes longer to tick.
+
+42
+00:01:46,629 --> 00:01:48,452
+That's time dilation.
+
+43
+00:01:48,504 --> 00:01:49,721
+But on board?
+
+44
+00:01:49,848 --> 00:01:52,421
+Everything feels
+completely normal.
+
+45
+00:01:52,543 --> 00:01:57,291
+In 1971, scientists flew
+atomic clocks around the world.
+
+46
+00:01:57,413 --> 00:01:58,498
+When they returned,
+
+47
+00:01:58,538 --> 00:02:01,005
+they disagreed with
+the clocks back home.
+
+48
+00:02:01,045 --> 00:02:03,418
+Only by billionths of a second.
+
+49
+00:02:03,540 --> 00:02:06,313
+But enough to support
+Einstein's predictions.
+
+50
+00:02:06,394 --> 00:02:08,567
+Gravity affects time, too.
+
+51
+00:02:08,699 --> 00:02:12,522
+Standing up means your head ages
+slightly faster than your feet.
+
+52
+00:02:12,669 --> 00:02:14,404
+Scientists have
+measured the effect
+
+53
+00:02:14,444 --> 00:02:16,742
+over just thirty-three
+centimeters.
+
+54
+00:02:19,364 --> 00:02:20,887
+Congratulations.
+
+55
+00:02:21,139 --> 00:02:22,737
+You're aging evenly.
+
+56
+00:02:23,436 --> 00:02:25,246
+So take a one-year round trip
+
+57
+00:02:25,286 --> 00:02:28,509
+at ninety-nine point five
+percent of light speed.
+
+58
+00:02:29,861 --> 00:02:32,084
+Back on Earth, it's been ten.
+
+59
+00:02:33,407 --> 00:02:35,655
+So, can you stop time?
+
+60
+00:02:36,057 --> 00:02:36,937
+No.
+
+61
+00:02:36,977 --> 00:02:40,157
+But you can take
+a shortcut into the future.
