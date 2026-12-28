@@ -1,0 +1,336 @@
+{
+ "voice": "am_fenrir",
+ "duration": 160.86666666666667,
+ "lines": [
+  {
+   "t": 0.152,
+   "end": 1.6,
+   "text": "What if you could stop time?",
+   "th": "s1"
+  },
+  {
+   "t": 2.002,
+   "end": 3.15,
+   "text": "Unlimited sleep.",
+   "th": "s1"
+  },
+  {
+   "t": 3.527,
+   "end": 4.475,
+   "text": "No deadlines.",
+   "th": "s1"
+  },
+  {
+   "t": 4.837,
+   "end": 6.41,
+   "text": "Just one tiny problem.",
+   "th": "s1"
+  },
+  {
+   "t": 6.892,
+   "end": 8.09,
+   "text": "If everything stopped...",
+   "th": "s1"
+  },
+  {
+   "t": 8.592,
+   "end": 9.715,
+   "text": "so would your brain.",
+   "th": "s1"
+  },
+  {
+   "t": 10.15,
+   "end": 12.298,
+   "text": "So let's pretend you're the exception.",
+   "th": "s1"
+  },
+  {
+   "t": 12.646,
+   "end": 13.944,
+   "text": "First, you're blind.",
+   "th": "s2"
+  },
+  {
+   "t": 14.441,
+   "end": 17.389,
+   "text": "Light travels in tiny packets called photons.",
+   "th": "s2"
+  },
+  {
+   "t": 17.841,
+   "end": 23.664,
+   "text": "When light bounces off an apple and enters your eyes, your retina converts it into electrical signals.",
+   "th": "s2"
+  },
+  {
+   "t": 24.0,
+   "end": 26.873,
+   "text": "Your brain turns those signals into a picture.",
+   "th": "s2"
+  },
+  {
+   "t": 27.475,
+   "end": 28.548,
+   "text": "No photons.",
+   "th": "s2"
+  },
+  {
+   "t": 28.975,
+   "end": 29.848,
+   "text": "No picture.",
+   "th": "s2"
+  },
+  {
+   "t": 30.465,
+   "end": 32.501,
+   "text": "It's also incredibly quiet.",
+   "th": "s3"
+  },
+  {
+   "t": 32.963,
+   "end": 37.586,
+   "text": "Sound travels through air because neighboring molecules pass vibrations along.",
+   "th": "s3"
+  },
+  {
+   "t": 38.088,
+   "end": 40.786,
+   "text": "If the air can't move, neither can the sound.",
+   "th": "s3"
+  },
+  {
+   "t": 44.454,
+   "end": 46.252,
+   "text": "Still, at least you can breathe.",
+   "th": "s4"
+  },
+  {
+   "t": 46.874,
+   "end": 47.522,
+   "text": "Actually...",
+   "th": "s4"
+  },
+  {
+   "t": 48.044,
+   "end": 49.392,
+   "text": "that's a problem too.",
+   "th": "s4"
+  },
+  {
+   "t": 49.809,
+   "end": 52.157,
+   "text": "Normally, your diaphragm moves down.",
+   "th": "s4"
+  },
+  {
+   "t": 52.584,
+   "end": 56.382,
+   "text": "Your chest expands, and the pressure inside your lungs drops.",
+   "th": "s4"
+  },
+  {
+   "t": 56.834,
+   "end": 58.407,
+   "text": "That's what draws air in.",
+   "th": "s4"
+  },
+  {
+   "t": 58.755,
+   "end": 61.128,
+   "text": "Unless the air itself can't move.",
+   "th": "s4"
+  },
+  {
+   "t": 61.756,
+   "end": 62.679,
+   "text": "And walking?",
+   "th": "s5"
+  },
+  {
+   "t": 65.224,
+   "end": 67.313,
+   "text": "You just ran into the atmosphere.",
+   "th": "s5"
+  },
+  {
+   "t": 70.846,
+   "end": 71.494,
+   "text": "Okay.",
+   "th": "s6"
+  },
+  {
+   "t": 71.896,
+   "end": 72.844,
+   "text": "Freezing time?",
+   "th": "s6"
+  },
+  {
+   "t": 73.271,
+   "end": 74.669,
+   "text": "That's science fiction.",
+   "th": "s6"
+  },
+  {
+   "t": 75.303,
+   "end": 77.12,
+   "text": "But traveling into the future?",
+   "th": "s6"
+  },
+  {
+   "t": 77.622,
+   "end": 79.045,
+   "text": "We've actually done that.",
+   "th": "s6"
+  },
+  {
+   "t": 79.543,
+   "end": 82.466,
+   "text": "Imagine a clock that uses light instead of hands.",
+   "th": "s7"
+  },
+  {
+   "t": 82.893,
+   "end": 86.216,
+   "text": "Every time the light travels up and back, that's one tick.",
+   "th": "s7"
+  },
+  {
+   "t": 86.668,
+   "end": 89.641,
+   "text": "Inside your spaceship, it goes straight up and down.",
+   "th": "s7"
+  },
+  {
+   "t": 90.021,
+   "end": 93.109,
+   "text": "But someone watching from Earth sees something different.",
+   "th": "s7"
+  },
+  {
+   "t": 93.531,
+   "end": 97.104,
+   "text": "Your spaceship is moving, so the light travels diagonally.",
+   "th": "s7"
+  },
+  {
+   "t": 98.156,
+   "end": 99.454,
+   "text": "That's a longer journey.",
+   "th": "s7"
+  },
+  {
+   "t": 99.814,
+   "end": 102.952,
+   "text": "But we both measure the same speed of light in a vacuum.",
+   "th": "s7"
+  },
+  {
+   "t": 103.379,
+   "end": 106.127,
+   "text": "So from Earth, your clock takes longer to tick.",
+   "th": "s7"
+  },
+  {
+   "t": 106.629,
+   "end": 108.152,
+   "text": "That's time dilation.",
+   "th": "s7"
+  },
+  {
+   "t": 108.504,
+   "end": 109.421,
+   "text": "But on board?",
+   "th": "s7"
+  },
+  {
+   "t": 109.848,
+   "end": 112.121,
+   "text": "Everything feels completely normal.",
+   "th": "s7"
+  },
+  {
+   "t": 112.543,
+   "end": 116.991,
+   "text": "In 1971, scientists flew atomic clocks around the world.",
+   "th": "s8"
+  },
+  {
+   "t": 117.413,
+   "end": 120.811,
+   "text": "When they returned, they disagreed with the clocks back home.",
+   "th": "s8"
+  },
+  {
+   "t": 121.045,
+   "end": 123.118,
+   "text": "Only by billionths of a second.",
+   "th": "s8"
+  },
+  {
+   "t": 123.54,
+   "end": 126.013,
+   "text": "But enough to support Einstein's predictions.",
+   "th": "s8"
+  },
+  {
+   "t": 126.394,
+   "end": 128.267,
+   "text": "Gravity affects time, too.",
+   "th": "s9"
+  },
+  {
+   "t": 128.699,
+   "end": 132.222,
+   "text": "Standing up means your head ages slightly faster than your feet.",
+   "th": "s9"
+  },
+  {
+   "t": 132.669,
+   "end": 136.442,
+   "text": "Scientists have measured the effect over just thirty-three centimeters.",
+   "th": "s9"
+  },
+  {
+   "t": 139.364,
+   "end": 140.587,
+   "text": "Congratulations.",
+   "th": "s9"
+  },
+  {
+   "t": 141.139,
+   "end": 142.437,
+   "text": "You're aging evenly.",
+   "th": "s9"
+  },
+  {
+   "t": 143.436,
+   "end": 148.209,
+   "text": "So take a one-year round trip at ninety-nine point five percent of light speed.",
+   "th": "s10"
+  },
+  {
+   "t": 149.861,
+   "end": 151.784,
+   "text": "Back on Earth, it's been ten.",
+   "th": "s10"
+  },
+  {
+   "t": 153.407,
+   "end": 155.355,
+   "text": "So, can you stop time?",
+   "th": "s10"
+  },
+  {
+   "t": 156.057,
+   "end": 156.48,
+   "text": "No.",
+   "th": "s10"
+  },
+  {
+   "t": 156.977,
+   "end": 159.95,
+   "text": "But you can take a shortcut into the future.",
+   "th": "s10"
+  }
+ ]
+}
