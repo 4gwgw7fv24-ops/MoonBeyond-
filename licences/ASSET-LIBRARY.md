@@ -72,6 +72,20 @@ Tools that helped make the V7 to V10 voice. None of their files is inside the fi
 
 Remotion is **not** used in V4 to V10, so its company-size licence question does not arise. The CarConcept car (CC BY 4.0) is not in V4 either.
 
+## MB001 definitive edition (V11): what is different
+
+Same picture sources as the table above. Changed:
+
+| In the finished film | Source | Licence | May be monetized | Duty |
+|---|---|---|---|---|
+| Narration | Supplied by the owner, recorded with the owner's ElevenLabs account | The terms of that account | **Depends on the owner's plan. Not checked here** | Owner to confirm the plan allows commercial use, and whether it asks for a credit |
+| Every sound effect | `engine/sound/sfx.py`: 38 of the library's 40 sounds, computed in code | Original | Yes | None |
+| Music | There is none | | | |
+| Captions | Inter Bold, from the system package `fonts-inter` 4.0 | SIL OFL 1.1 | Yes | None in the film |
+| Labels and big numbers | Bricolage Grotesque, as before; definition cards and signs in the room use Liberation Sans Bold, the system's fallback for the drawing engine's font list | SIL OFL 1.1, both | Yes | None in the film |
+
+The Kokoro voice, the V10 score and their tools are **not** in this edition.
+
 ## Owner-supplied artwork: provenance
 
 | Item | How it was made (stated by the owner, December 2026) | Terms | Still open |

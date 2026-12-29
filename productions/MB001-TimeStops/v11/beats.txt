@@ -1,0 +1,114 @@
+# MB001 V11 cue sheet. Word numbers refer to the private, locked recording (engine/episode/README.md). name, word or seconds, offset
+# S1 bedroom
+stop      w5 +0.07     # everything except him stops, on the stressed word
+wideRoom  w6 -0.05
+sleep     w6
+dead      w8           # he pushes the reminder away
+late      w10 -0.15    # and lies back
+just      w10
+# S1b brain
+iff       w11
+stopped   w15          # the signals stop
+brain     w16 -0.50    # cut to the vacant face .62 later
+s1ex      w19 -0.04    # he is let back in
+exc       w22          # the badge
+# S2 light
+s2        w23
+apple     w25
+well      w28
+how       w29
+youve     w32
+norm      w36          # the world runs again, so light does
+bounce    w38          # the ringed photon hits the apple
+into      w41          # the ones ahead of it reach his eye
+energy    w46
+called    w50          # definition card
+retina    w52
+elec      w58
+brain2    w60
+pic       w62 +0.55
+stop2     w63
+nothing   w66
+dark      w69
+great     w70
+super     w75
+# S3 sound
+s3        w76
+sound     w78          # from the guitar to the air
+vib       w81
+molec     w83
+ifair     w87          # the air stops
+reach3    w93
+guitar    w95
+attack    w99.e +0.07  # the first stroke falls in the silence
+best      w100
+s4        w104 -0.07   # he puts the guitar aside
+# S4 breath
+normally  w109
+down      w116 +0.08
+lungs     w119 +0.05
+pressure  w121
+flows     w127
+unless    w130
+# S5 wall
+s5        w135
+hit       w145.e +0.01
+good      w146
+into5     w149
+peel      w151 +0.31
+okay      w152
+air5      w155 +0.49   # the air lets go of him
+but       w157 -0.01
+# S6 launch
+press     w163 +0.55
+futEnd    w164 -0.04
+# S7 light clock
+s7        w167
+up7       w175
+back7     w177
+one7      w182         # the light is home again
+onyour    w184
+butS      w193
+moves7    w199
+diag      w204
+both7     w207
+same      w211
+further   w218
+more      w221
+slower    w225         # five ticks against three
+td        w232
+inside    w235
+normal    w239 +0.12
+# S8 aircraft
+s8        w241
+flew      w244
+around    w247
+ret       w250
+disag     w254
+earth8    w256
+bill      w261
+exactly   w265
+speed8    w269
+grav8     w271
+# S9 head and feet
+s9        w276
+whil      w282 +0.20
+fast9     w286
+slow9     w290
+head9     w291
+feet      w298
+sci       w300
+cm        w308
+cmEnd     w311.e
+finally   w312
+lie       w318 -0.80
+s10       w319
+# S10 ten years
+pct       w324
+speed10   w328
+one       w332
+ten10     w338
+so        w343
+no10      w348
+but10     w349
+future    w357.e

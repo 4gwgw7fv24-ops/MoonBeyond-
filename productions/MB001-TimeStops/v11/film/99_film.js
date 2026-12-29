@@ -1,0 +1,7 @@
+/* The edit, on film time. Every scene boundary is a spoken word (beats.txt -> edit.json), so a new take of the voice moves picture, captions and score together. */
+const SHOTS = [[0, S1.draw, 'S1 bedroom'], [S1b.A, S1b.draw, 'S1b brain'], [S2.A, S2.draw, 'S2 light'], [S3.A, S3.draw, 'S3 sound'], [S4.A, S4.draw, 'S4 breath'], [S5.A, S5.draw, 'S5 wall'], [SHIP.A, SHIP.launch, 'S6 launch'], [S7.A, S7.draw, 'S7 light clock'], [SHIP.XS, SHIP.doughnut, 'S7 doughnut'], [S8.A, S8.draw, 'S8 aircraft'], [S9.A, S9.draw, 'S9 head and feet'], [SHIP.C, SHIP.cake, 'S10 one year'], [S10.A, S10.draw, 'S10 ten years']];
+for (let i = 1; i < SHOTS.length; i++) if (SHOTS[i][0] < SHOTS[i - 1][0]) throw new Error('shot order: ' + SHOTS[i][2]);
+window.SHOTS7 = SHOTS.map(q => [q[0], q[2]]); window.IMPACTS = HIT7; window.CUTAT = [...SHOTS.map(q => q[0]), ...CUT7].sort((a, b) => a - b); window.FASTOK = OK7; window.BLUR = BL7;
+/* the deadpans: while these last, not even his eyes move. After the solo, beside the clock on the plane, on the floor, in front of the scoreboard */
+P10.still = [[B7.best - .06, B7.s4 - .04], [B7.exactly - .1, B7.s9], [B7.lie + .95, B7.s10], [B7.no10 + .34, B7.no10 + .74]];
+function render(t) { let f = SHOTS[0]; for (const q of SHOTS) if (t >= q[0] - 1e-6) f = q; LIT_ = LIT[f[2].split(' ')[0]].map(k => LT[k]); litBy(LIT_[0]); f[1](t); screenSpace(); vignette(.16); }   /* captions are a separate layer (engine/captions), never drawn into the picture */

@@ -1,0 +1,5 @@
+# Sound cue sheet. Format: engine/sound/cues.mjs. Sounds: engine/sound/CATALOGUE.md. Give a sound a reason or leave it out.
+0           room_air   -45  to=DUR
+B7.point    cloth      -33  d=.4
+B7.name     marker     -29  note=69 hit=1     # one quiet marker for the one new word
+B7.react    cloth      -34  d=.4

@@ -1,0 +1,6 @@
+# Cue sheet of the picture. name, word or seconds, offset, # what happens. `ep.sh ... numbers` prints the numbered words.
+# Use word numbers (w12, or w12.e for its end): a new take of the voice then moves the whole film by itself, and the script stays private.
+open      0
+point     1.2          # he notices something and points          (example in seconds; make it w4 +0.1)
+name      2.4          # the word is defined on screen
+react     4.0          # and he thinks about it

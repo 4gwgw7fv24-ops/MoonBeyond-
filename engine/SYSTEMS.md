@@ -4,6 +4,14 @@ Everything is a pure function of time: the same second always draws the same fra
 
 | System | Where | In one line |
 |---|---|---|
+| **Episode tool and template** | `engine/episode/ep.sh`, guide `engine/episode/README.md` | One tool from an approved voice to a checked film. `new` copies the template. No step calls a paid service |
+| **Beats** | `engine/episode/beats.mjs` + a film's `beats.txt` | Events tied to word numbers: a new take of the voice moves the picture and the sound with it, and the script stays private |
+| **Word times of any recording** | `engine/audio/align.py voice.m4a script.txt words.json` | Finds when each word is said. The recording is not changed |
+| **Captions as one layer** | `engine/captions/captions.py` | One short phrase at a time, one line, kept apart from the picture until the export. Also writes the subtitle file |
+| **Sound effects library** | `engine/sound/sfx.py`, `CATALOGUE.md` | 40 sounds made in code. No samples, no fees |
+| **Sound cue sheet and mix** | `engine/sound/cues.mjs`, `mix.py`, `mix.json`, guide `engine/sound/README.md` | Cues name events of the picture. The voice is never touched. Checks itself |
+| **Draw only what changed** | `engine/stage/stale.mjs page.html parts/` | Compares small fingerprints of each five-second part and removes only the parts that differ |
+| **Last gate** | `engine/qa/final.py` | The exported file against the clean picture, the approved voice, the mix and the caption layer |
 | Character rig, poses, hands, faces, costumes, walk and run | `characters/<name>/` | See that character's sheet |
 | **V3 character engine** | `engine/stage/rig3.js motion3.js toon3.js kit3.js` + `characters/<name>/v07/` | One solid body, joint limits, real motion or keyed acting, drawn flat in ink. Start from `hero(pose, state)`. Guide: `characters/conan/v07/GUIDE.md` |
 | **Performance 7: acting with weight** | `engine/stage/perform7.js`, guide `engine/PERFORMANCE.md` | Eyes first, fingers last, counter-move, overshoot, planted feet, breathing. Use this for all new acting |

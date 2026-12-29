@@ -15,3 +15,6 @@ productions/MB001-TimeStops/audio/voices/v10_fenrir/vo.wav
 productions/*/final/*.mp4
 productions/*/final/*.wav
 productions/MB001-TimeStops/previews/MB001_V9-V10_*.mp4
+# approved recordings, scripts and word times that must never reach this public repository. See engine/episode/README.md
+productions/*/private/
+productions/*/cache/

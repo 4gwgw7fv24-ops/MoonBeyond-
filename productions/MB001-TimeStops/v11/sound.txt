@@ -1,0 +1,140 @@
+# MB001 sound cue sheet. Format: see engine/sound/cues.mjs. Sounds: engine/sound/CATALOGUE.md
+# The idea: the world makes a sound only while time is running. When it stops, the room, the street and the string stop with it, and only YOU can be heard.
+# Levels are the loudest 100 ms in LUFS before ducking; the voice sits near -16.
+
+# 1. A bedroom, one second before the alarm. The desk cradle counts; the click that should come next never does.
+0                 room_air    -45  to=TF cut=TF seed=11
+.201              steel_click -28  pan=.35 hit=1                      # ball meets ball
+.761              steel_click -28  pan=.35 pitch=.99 hit=1
+1.321             steel_click -27  pan=.35 hit=1
+TF-.95            cloth       -36  d=.5 pan=-.1                       # the arm that will not reach
+TF                time_stop   -20  duck=0                             # the clock stops
+S1.PT             paper       -31  d=.5 pan=-.3                       # the reminder is pushed away
+B7.late+.55       cloth       -33  d=.8 pan=-.2                       # he lies back
+# the brain
+S1b.A+.1          synapse     -32  d=1.6 n=22                         # busy
+S1b.ST            power_down  -25  d=1.3                              # off
+S1b.X0+.02        switch_on   -26  note=69                            # let back in: you are the exception
+
+# 2. Light
+S2.A+.35          cloth       -35  d=.4                               # he points at the apple
+12.94             suspended   -40  d=3.54 low=55                      # light hangs in the air
+13.05             photon      -38  note=81 soft=1 pan=-.4
+13.32             photon      -38  note=88 soft=1 pan=.3
+13.58             photon      -39  note=85 soft=1 pan=0
+16.48             time_start  -26                                     # the room runs again
+16.5              room_air    -46  to=S2.IN seed=12
+S2.TB             photon      -28  note=88 pan=.3 hit=1               # one photon leaves the apple
+S2.TB+.15         light_travel -36 d=4.9 note=69 to=7 pan0=.4 pan1=-.2  # and is followed all the way to the eye
+S2.IN-.05         air_pass    -31  d=.9 lo=70 hi=420 peak=.6 pan0=0 pan1=0  # into the pupil
+S2.RC+.12         photon      -30  note=83 pan=.4 hit=1               # light in
+S2.RC+.42         synapse     -32  d=1.9 n=26 pitch=.8                # electrical signals out
+B7.pic            switch_on   -29  note=72                            # the picture arrives
+S2.PV             go_dark     -25  d=1.4                              # and everything goes dark
+B7.great+.02      cloth       -31  d=.4 pan=-.4                       # feeling about in the dark
+B7.great+.60      tap         -27  pan=.45 pitch=.8                   # something that is not where it should be
+
+# 3. Sound
+S3.A              room_air    -45  to=S3.FZ cut=S3.FZ seed=13
+S3.PL             string      -26  note=45 d=6 damp=.9993 cut=S3.FZ muffle=1300 hit=1   # one note, seen as a wave
+S3.FZ             air_sets    -21                                     # the air freezes and the note is gone
+S3.SO+.15         cloth       -35  d=.4
+S3.SO+1.35        cloth       -34  d=.35 pan=.2                       # the arm goes up. Nothing after this
+mute 41.85 45.10                                                      # the best solo of your life
+
+# 4. Air
+S3.LG-.55         tap         -31  pitch=.7 pan=-.3                   # guitar put down
+S3.LG             breath_in   -26  d=1.1
+B7.flows          air_flow    -28  d=1.1 pan0=0 pan1=0                # air flows in
+S4.UN-.75         breath_out  -31  d=.65
+S4.UN             air_sets    -23  seed=5                             # the air sets
+S4.ST+.78         blocked_suck -25 d=.65                              # a straw is no help
+
+# 5. A run at frozen air
+S5.A+.5           cloth       -32  d=.45                              # down into the start
+S5.GO+.05         step        -25  pan=-.35 weight=.9 hit=1
+60.75             step        -24  pan=-.15 hit=1
+61.25             step        -23  pan=.05 weight=1.1 hit=1
+S5.HIT            body_hit    -14  duck=0 hit=1                       # the atmosphere
+S5.CS+.05         skin_slide  -28  d=.55                              # a slow slide down it
+S5.POP            pop         -23  duck=0 hit=1                       # his face comes off
+S5.PL             cloth       -29  d=.5 weight=1.2                    # pulling at the cap
+S5.PL+.18         label       -30                                     # SCIENCE FICTION
+S5.AIR            time_start  -27  d=1.1 seed=4                       # air moves again and lets go of the cap
+S5.AIR            open_air    -38  to=S5.FALL cut=S5.FALL
+S5.AIR+.03        pop         -28  pitch=1.35
+
+# 6. A ship
+SHIP.A+.12        soft_land   -20                             # into the seat
+SHIP.A            ship_hum    -38  to=SHIP.B seed=21
+SHIP.PR           button      -20  duck=0 hit=1                       # real physics
+SHIP.PR+.06       engines     -24  d=2.4 peak=.4
+
+# 7. A clock made of light. One pitch for the lower mirror, one for the upper, and a tick only when a journey is complete
+S7.M0             photon      -29  note=78 hit=1
+73.66             photon      -29  note=85 hit=1
+S7.tickA[0]       clock_tick  -25  hit=1                              # one tick
+S7.tickA[0]       photon      -31  note=78 seed=9
+S7.V1             ship_hum    -42  to=S7.V2 seed=22
+S7.tickB[0]       photon      -32  note=78 seed=3
+S7.tickB[0]+.98   photon      -32  note=85 seed=3
+S7.tickB[0]+1.96  photon      -32  note=78 seed=4
+S7.M2             photon      -30  note=78 seed=5 pan=-.6 hit=1       # the same trip seen from Earth, moving across
+S7.M2+.05         light_travel -37 d=2.5 note=66 pan0=-.6 pan1=.6
+S7.M2+S7.T1       photon      -30  note=85 seed=5 pan=0 hit=1
+S7.tickO[0]       photon      -30  note=78 seed=6 pan=.6 hit=1
+S7.tickO[0]       clock_tick  -27  tock=1 pan=.6
+S7.tickE[0]       clock_tick  -26  pan=-.4 hit=1                      # the short path is home
+S7.tickS[0]       clock_tick  -26  tock=1 pan=.4 hit=1                # the long one, later
+# two clocks counted together: five against three. The sound is the explanation
+S7.cntE[0]        clock_tick  -27  pan=-.5 pitch=1.12
+S7.cntE[1]        clock_tick  -27  pan=-.5 pitch=1.12
+S7.cntE[2]        clock_tick  -27  pan=-.5 pitch=1.12
+S7.cntE[3]        clock_tick  -27  pan=-.5 pitch=1.12
+S7.cntE[4]        clock_tick  -27  pan=-.5 pitch=1.12
+S7.cntS[0]        clock_tick  -26  pan=.5 pitch=.8 tock=1
+S7.cntS[1]        clock_tick  -26  pan=.5 pitch=.8 tock=1
+S7.cntS[2]        clock_tick  -26  pan=.5 pitch=.8 tock=1
+B7.td             reveal      -22  note=38                            # time dilation
+SHIP.XS           ship_hum    -41  to=SHIP.X1 seed=23
+SHIP.BITE         bite        -26  hit=1                              # completely normal
+
+# 8. 1971
+S8.A+.15          jet_far     -35  d=4.4 muffle=1100 pan0=-.6 pan1=.6
+S8.RT             room_air    -45  to=S8.E5 seed=31
+S8.Q1             clock_tick  -25  pan=-.3 pitch=1.05 hit=1           # they disagreed
+S8.Q2             clock_tick  -26  pan=.3 pitch=.97 hit=1
+S8.E5             jet_far     -37  d=3.6 muffle=1100 pan0=.6 pan1=-.5 seed=8
+B7.speed8         label       -31  pan=-.3
+B7.grav8          label       -31  pan=.3 pitch=.85
+
+# 9. Gravity
+B7.fast9          marker      -31  note=74 pan=.2                     # higher up, faster
+B7.slow9          marker      -31  note=67 pan=.2                     # lower down, slower
+S9.LB             room_air    -45  to=S9.Z seed=32
+B7.cm             marker      -28  note=69                            # 33 centimetres
+S9.LIE            cloth       -31  d=.6
+S9.LAND           soft_land   -25  weight=.8                          # he is down
+S9.LAND+.2        breath_out  -31  d=.7
+
+# 10. Ten years
+SHIP.C            ship_hum    -40  to=S10.A seed=24
+SHIP.BLOW         blow        -27  hit=1                              # one candle
+S10.YR[0]         clock_tick  -31  pan=.3 pitch=.9                    # a page of the calendar each: they come faster, then slow
+S10.YR[1]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[2]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[3]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[4]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[5]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[6]         clock_tick  -30  pan=.3 pitch=.9
+S10.YR[7]         clock_tick  -29  pan=.3 pitch=.9
+S10.FULL          reveal      -23  note=36                            # ten years
+S10.HM            room_air    -46  to=S10.PU seed=33
+S10.WIN-.5        servo       -34  d=.5 pan=.4                        # the robot has waited ten years for this move
+S10.WIN           tap         -26  pan=.4 hit=1
+S10.US+.5         cloth       -33  d=.5                               # what can you do
+S10.PU+.1         air_pass    -31  d=1.1 lo=80 hi=480 peak=.7 pan0=.2 pan1=0   # back to the clock
+# the last frame is the first frame: the room and the cradle run on across the join
+S10.LOOP          room_air    -45  d=1.1 seed=14 wrap=1
+143.379           steel_click -29  pan=.35 pitch=.99
+143.941           steel_click -28  pan=.35

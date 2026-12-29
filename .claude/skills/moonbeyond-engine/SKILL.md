@@ -5,6 +5,8 @@ description: Build, render and check MoonBeyond Shorts with this repository's en
 
 # MoonBeyond engine
 
+**New episode, or a change to a film with a `film.env`: read `engine/episode/README.md` first and use `engine/episode/ep.sh`.** Sound effects: `engine/sound/README.md`. Private voice, script and finished films stay in `private/`, never in Git.
+
 Read `engine/README.md` for commands. Read the production's `BRIEF.md` and `script/SCRIPT.md` before changing a picture.
 
 ## House rules

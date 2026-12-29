@@ -9,6 +9,8 @@ For MoonBeyond and MoonChronicles. The engine, checks and methods are shared. **
 | Sound | Sound maker, mixer | Voice, musical themes |
 | Rules | Movement, narration, checks, sourcing | Tone and humour, in its own standard |
 
+**The quick way:** `engine/episode/README.md` has one tool that runs most of what follows, and a template folder. This list is for judging the result.
+
 ## 1. Script (the owner approves this)
 
 - [ ] One question. One surprising true answer. 45 to 90 seconds

@@ -1,0 +1,16 @@
+// Turns a sound cue sheet into numbers. Every time in the sheet may name an event of the film (S5.HIT, B7.stop+.05), and is read out of the built page, so the sound cannot drift from the picture.
+// usage: node engine/sound/cues.mjs page.html sheet.txt out.json          plain numbers need no page: pass - as the page
+// sheet, one cue a line:   when  sound  level  [option=value ...]   # why
+//   when    seconds, or an expression without spaces that the page can evaluate
+//   level   loudest 100 ms in LUFS, before ducking. The approved voice sits near -16
+//   options pan= (-1 left, 1 right)  seed=  duck=0 (leave it alone under the voice)  to=WHEN (a bed that lasts until then)  cut=WHEN (stopped dead, as when time stops)  muffle=HZ (heard through something)  hit=1 (its first moment must fall on the event: checked)  wrap=1 (runs over the end of the film into the start, for a loop)
+//           anything else goes to the sound itself: see engine/sound/CATALOGUE.md
+//   mute FROM TO    nothing at all but the voice between these times
+import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { pathToFileURL } from 'node:url';
+const [page, sheet, out] = process.argv.slice(2), rows = fs.readFileSync(sheet, 'utf8').split('\n').map((s, i) => [s.replace(/\s#.*$|^#.*$/, '').trim(), i + 1, (s.match(/\s#\s*(.*)$/) || [])[1] || '']).filter(r => r[0]);
+const num = v => v !== '' && isFinite(+v), WHEN = new Set(['to', 'cut']), need = new Set(), cues = rows.map(([s, line, why]) => { const [when, sound, level, ...o] = s.split(/\s+/); if (when === 'mute') { need.add(sound); need.add(level); return { mute: [sound, level], line, why }; } need.add(when); const opt = Object.fromEntries(o.map(q => { const [k, v] = q.split('='); if (WHEN.has(k)) need.add(v); return [k, v]; })); if (!num(level)) throw Error(`line ${line}: "${level}" is not a level`); return { when, sound, level: +level, opt, line, why }; });
+const ask = [...need].filter(q => !num(q)), val = {}; if (ask.length) { const pw = createRequire('/opt/node22/lib/node_modules/x.js')('playwright'), b = await pw.chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files'] }), p = await b.newPage(); await p.goto(pathToFileURL(path.resolve(page)).href + '?clean=1'); await p.waitForFunction('window.OPENER && OPENER.ready', { timeout: 60000 });
+  Object.assign(val, await p.evaluate(`(() => { const o = {}; for (const q of ${JSON.stringify(ask)}) { try { o[q] = eval(q); } catch (e) { o[q] = String(e); } } return o; })()`)); await b.close(); }
+const at = q => { const v = num(q) ? +q : val[q]; if (typeof v !== 'number' || !isFinite(v)) throw Error(`"${q}" is not a time in this film: ${v}`); return +v.toFixed(4); };
+const R = cues.map(c => c.mute ? { mute: c.mute.map(at), why: c.why } : { t: at(c.when), event: num(c.when) ? '' : c.when, sound: c.sound, level: c.level, ...Object.fromEntries(Object.entries(c.opt).map(([k, v]) => [k, WHEN.has(k) ? at(v) : +v])), why: c.why }).sort((a, b) => (a.t ?? a.mute[0]) - (b.t ?? b.mute[0]));
+fs.writeFileSync(out, '[\n' + R.map(r => JSON.stringify(r)).join(',\n') + '\n]\n'); console.log(R.filter(r => r.sound).length, 'cues,', new Set(R.map(r => r.sound).filter(Boolean)).size, 'different sounds ->', out);

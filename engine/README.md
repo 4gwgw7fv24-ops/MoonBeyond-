@@ -15,6 +15,8 @@ Three ways of making pictures that share one clock, one narration and one colour
 | `revoice.py` | **Changes the voice of a finished film**: captions, mix and encode over a caption-free picture master. No picture rendering | all |
 | `qa/qa.py` | Pass/fail gate on the finished MP4 | all |
 
+**Starting a new episode?** Use [`episode/README.md`](episode/README.md): one command line tool from an approved voice to a checked film, with a template to copy. Sound effects and mixing: [`sound/README.md`](sound/README.md). The table above and the commands below are the older, separate parts.
+
 ## Set up
 
 Node 22, FFmpeg and Chromium must be present. Nothing here calls a paid service.

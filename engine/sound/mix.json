@@ -1,0 +1,24 @@
+{
+  "voice_gain_db": 0,
+  "sfx_gain_db": 0,
+  "duck_db": 4,
+  "pocket_db": 5,
+  "pocket_hz": [900, 4200],
+  "duck_attack_s": 0.06,
+  "duck_hold_s": 0.3,
+  "duck_release_s": 0.25,
+  "ceiling_dbtp": -1.0,
+  "highpass_hz": 32,
+  "mute_fade_s": 0.05,
+  "limits": {
+    "voice_over_sfx_db": 14,
+    "voice_over_sfx_share": 0.98,
+    "same_sound_gap_s": 8,
+    "air_pass_per_film": 3,
+    "reveal_per_film": 3,
+    "heard_db": -8,
+    "covered_share": 0.08,
+    "loudness_change_lu": 0.5,
+    "sync_ms": 34
+  }
+}
